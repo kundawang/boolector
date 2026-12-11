@@ -1,0 +1,63 @@
+Running main() from /home/life666/feedback/uid43/build-test/deps/src/GTest-EP/googletest/src/gtest_main.cc
+[==========] Running 27 tests from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 27 tests from TestModelGenSMT2
+[ RUN      ] TestModelGenSMT2.modelgensmt21
+[       OK ] TestModelGenSMT2.modelgensmt21 (6 ms)
+[ RUN      ] TestModelGenSMT2.modelgensmt22
+[       OK ] TestModelGenSMT2.modelgensmt22 (5 ms)
+[ RUN      ] TestModelGenSMT2.modelgensmt23
+[       OK ] TestModelGenSMT2.modelgensmt23 (5 ms)
+[ RUN      ] TestModelGenSMT2.modelgensmt24
+[       OK ] TestModelGenSMT2.modelgensmt24 (5 ms)
+[ RUN      ] TestModelGenSMT2.modelgensmt25
+[       OK ] TestModelGenSMT2.modelgensmt25 (5 ms)
+[ RUN      ] TestModelGenSMT2.modelgensmt26
+[       OK ] TestModelGenSMT2.modelgensmt26 (5 ms)
+[ RUN      ] TestModelGenSMT2.modelgensmt27
+[       OK ] TestModelGenSMT2.modelgensmt27 (5 ms)
+[ RUN      ] TestModelGenSMT2.modelgensmt28
+[       OK ] TestModelGenSMT2.modelgensmt28 (5 ms)
+[ RUN      ] TestModelGenSMT2.modelgensmt29
+[       OK ] TestModelGenSMT2.modelgensmt29 (5 ms)
+[ RUN      ] TestModelGenSMT2.modelgensmt210
+[       OK ] TestModelGenSMT2.modelgensmt210 (6 ms)
+[ RUN      ] TestModelGenSMT2.modelgensmt211
+[       OK ] TestModelGenSMT2.modelgensmt211 (5 ms)
+[ RUN      ] TestModelGenSMT2.modelgensmt212
+[       OK ] TestModelGenSMT2.modelgensmt212 (5 ms)
+[ RUN      ] TestModelGenSMT2.modelgensmt213
+[       OK ] TestModelGenSMT2.modelgensmt213 (5 ms)
+[ RUN      ] TestModelGenSMT2.modelgensmt214
+[       OK ] TestModelGenSMT2.modelgensmt214 (5 ms)
+[ RUN      ] TestModelGenSMT2.modelgensmt215
+[       OK ] TestModelGenSMT2.modelgensmt215 (6 ms)
+[ RUN      ] TestModelGenSMT2.modelgensmt216
+[       OK ] TestModelGenSMT2.modelgensmt216 (5 ms)
+[ RUN      ] TestModelGenSMT2.modelgensmt217
+[       OK ] TestModelGenSMT2.modelgensmt217 (6 ms)
+[ RUN      ] TestModelGenSMT2.modelgensmt218
+[       OK ] TestModelGenSMT2.modelgensmt218 (5 ms)
+[ RUN      ] TestModelGenSMT2.modelgensmt219
+[       OK ] TestModelGenSMT2.modelgensmt219 (5 ms)
+[ RUN      ] TestModelGenSMT2.modelgensmt220
+[       OK ] TestModelGenSMT2.modelgensmt220 (5 ms)
+[ RUN      ] TestModelGenSMT2.modelgensmt221
+[       OK ] TestModelGenSMT2.modelgensmt221 (5 ms)
+[ RUN      ] TestModelGenSMT2.modelgensmt222
+[       OK ] TestModelGenSMT2.modelgensmt222 (5 ms)
+[ RUN      ] TestModelGenSMT2.modelgensmt223
+[       OK ] TestModelGenSMT2.modelgensmt223 (5 ms)
+[ RUN      ] TestModelGenSMT2.modelgensmt224
+[       OK ] TestModelGenSMT2.modelgensmt224 (5 ms)
+[ RUN      ] TestModelGenSMT2.modelgensmt225
+[       OK ] TestModelGenSMT2.modelgensmt225 (5 ms)
+[ RUN      ] TestModelGenSMT2.modelgensmt226
+[       OK ] TestModelGenSMT2.modelgensmt226 (5 ms)
+[ RUN      ] TestModelGenSMT2.modelgensmt227
+[       OK ] TestModelGenSMT2.modelgensmt227 (5 ms)
+[----------] 27 tests from TestModelGenSMT2 (152 ms total)
+
+[----------] Global test environment tear-down
+[==========] 27 tests from 1 test suite ran. (152 ms total)
+[  PASSED  ] 27 tests.

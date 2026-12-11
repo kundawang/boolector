@@ -1,0 +1,1 @@
+/usr/bin/c++  -std=gnu++11 -W -Wall -Wextra -Wredundant-decls -O3 -O3 -DNDEBUG -rdynamic CMakeFiles/selectionsort.dir/selectionsort/selectionsort.c.o -o ../../../bin/examples/api/c/selectionsort/selectionsort  ../../../lib/libboolector.a /home/life666/feedback/uid43/deps/install/lib/libbtor2parser.a /home/life666/feedback/uid43/deps/install/lib/libcadical.a 

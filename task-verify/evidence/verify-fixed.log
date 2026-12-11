@@ -1,0 +1,18 @@
+== task-verify/fixtures/det_nested_array.smt2
+   note: semantic check: z3 (1 block(s))
+   note: runs=5 seed=42 raw_unique=1 blocks=1 symbols/block=[6]
+   PASS
+== task-verify/fixtures/unused_array.smt2
+   note: semantic check: z3 (1 block(s))
+   note: runs=5 seed=42 raw_unique=1 blocks=1 symbols/block=[3]
+   PASS
+== task-verify/fixtures/second_check_coverage.smt2
+   note: semantic check: z3 (2 block(s))
+   note: runs=5 seed=42 raw_unique=1 blocks=2 symbols/block=[4, 7]
+   PASS
+== task-verify/fixtures/after_failed_check.smt2
+   note: semantic check: z3 (2 block(s))
+   note: runs=5 seed=42 raw_unique=1 blocks=2 symbols/block=[4, 4]
+   PASS
+
+RESULT: PASS (all model-output gates satisfied)

@@ -1,0 +1,45 @@
+Running main() from /home/life666/feedback/uid43/build-test/deps/src/GTest-EP/googletest/src/gtest_main.cc
+[==========] Running 18 tests from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 18 tests from TestInc
+[ RUN      ] TestInc.true_false
+[       OK ] TestInc.true_false (0 ms)
+[ RUN      ] TestInc.count1
+[       OK ] TestInc.count1 (0 ms)
+[ RUN      ] TestInc.count2
+[       OK ] TestInc.count2 (0 ms)
+[ RUN      ] TestInc.count3
+[       OK ] TestInc.count3 (0 ms)
+[ RUN      ] TestInc.count4
+[       OK ] TestInc.count4 (0 ms)
+[ RUN      ] TestInc.count8
+[       OK ] TestInc.count8 (1 ms)
+[ RUN      ] TestInc.count1nondet
+[       OK ] TestInc.count1nondet (0 ms)
+[ RUN      ] TestInc.count2nondet
+[       OK ] TestInc.count2nondet (0 ms)
+[ RUN      ] TestInc.count3nondet
+[       OK ] TestInc.count3nondet (0 ms)
+[ RUN      ] TestInc.count4nondet
+[       OK ] TestInc.count4nondet (0 ms)
+[ RUN      ] TestInc.count8nondet
+[       OK ] TestInc.count8nondet (341 ms)
+[ RUN      ] TestInc.lt1
+[       OK ] TestInc.lt1 (0 ms)
+[ RUN      ] TestInc.lt2
+[       OK ] TestInc.lt2 (0 ms)
+[ RUN      ] TestInc.lt3
+[       OK ] TestInc.lt3 (0 ms)
+[ RUN      ] TestInc.lt4
+[       OK ] TestInc.lt4 (0 ms)
+[ RUN      ] TestInc.lt8
+[       OK ] TestInc.lt8 (117 ms)
+[ RUN      ] TestInc.assume_assert1
+[       OK ] TestInc.assume_assert1 (0 ms)
+[ RUN      ] TestInc.lemmas_on_demand1
+[       OK ] TestInc.lemmas_on_demand1 (0 ms)
+[----------] 18 tests from TestInc (462 ms total)
+
+[----------] Global test environment tear-down
+[==========] 18 tests from 1 test suite ran. (462 ms total)
+[  PASSED  ] 18 tests.

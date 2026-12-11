@@ -1,0 +1,7 @@
+ASAN verification (separate build-asan tree, -DCMAKE_BUILD_TYPE=Debug -DASAN=ON,
+CaDiCaL/Btor2Tools static deps rebuilt with -fPIC for the forced shared lib):
+all four task-verify fixtures run with ASAN_OPTIONS=detect_leaks=1:halt_on_error=1
+returned SAT exit 10 with zero bytes of sanitizer stderr (no AddressSanitizer,
+LeakSanitizer or UBSan report), and the Python harness passed all gates against
+the ASAN binary (2 repetitions, z3 semantic checks).
+The temporary build-asan tree was removed after verification.

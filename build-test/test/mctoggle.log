@@ -1,0 +1,7 @@
+Bad state property satisfied at k = 1:
+
+[ state at time 0 ]
+bit = 0
+
+[ state at time 1 ]
+bit = 1

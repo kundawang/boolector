@@ -1,0 +1,351 @@
+Running main() from /home/life666/feedback/uid43/build-test/deps/src/GTest-EP/googletest/src/gtest_main.cc
+[==========] Running 171 tests from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 171 tests from TestParseError
+[ RUN      ] TestParseError.btorperr000
+[       OK ] TestParseError.btorperr000 (0 ms)
+[ RUN      ] TestParseError.btorperr001
+[       OK ] TestParseError.btorperr001 (0 ms)
+[ RUN      ] TestParseError.btorperr002
+[       OK ] TestParseError.btorperr002 (0 ms)
+[ RUN      ] TestParseError.btorperr003
+[       OK ] TestParseError.btorperr003 (0 ms)
+[ RUN      ] TestParseError.smt2perr000
+[       OK ] TestParseError.smt2perr000 (0 ms)
+[ RUN      ] TestParseError.smt2perr001
+[       OK ] TestParseError.smt2perr001 (0 ms)
+[ RUN      ] TestParseError.smt2perr002
+[       OK ] TestParseError.smt2perr002 (0 ms)
+[ RUN      ] TestParseError.smt2perr003
+[       OK ] TestParseError.smt2perr003 (0 ms)
+[ RUN      ] TestParseError.smt2perr004
+[       OK ] TestParseError.smt2perr004 (0 ms)
+[ RUN      ] TestParseError.smt2perr005
+[       OK ] TestParseError.smt2perr005 (0 ms)
+[ RUN      ] TestParseError.smt2perr006
+[       OK ] TestParseError.smt2perr006 (0 ms)
+[ RUN      ] TestParseError.smt2perr007
+[       OK ] TestParseError.smt2perr007 (0 ms)
+[ RUN      ] TestParseError.smt2perr008
+[       OK ] TestParseError.smt2perr008 (0 ms)
+[ RUN      ] TestParseError.smt2perr009
+[       OK ] TestParseError.smt2perr009 (0 ms)
+[ RUN      ] TestParseError.smt2perr011
+[       OK ] TestParseError.smt2perr011 (0 ms)
+[ RUN      ] TestParseError.smt2perr012
+[       OK ] TestParseError.smt2perr012 (0 ms)
+[ RUN      ] TestParseError.smt2perr013
+[       OK ] TestParseError.smt2perr013 (0 ms)
+[ RUN      ] TestParseError.smt2perr014
+[       OK ] TestParseError.smt2perr014 (0 ms)
+[ RUN      ] TestParseError.smt2perr015
+[       OK ] TestParseError.smt2perr015 (0 ms)
+[ RUN      ] TestParseError.smt2perr016
+[       OK ] TestParseError.smt2perr016 (0 ms)
+[ RUN      ] TestParseError.smt2perr017
+[       OK ] TestParseError.smt2perr017 (0 ms)
+[ RUN      ] TestParseError.smt2perr018
+[       OK ] TestParseError.smt2perr018 (0 ms)
+[ RUN      ] TestParseError.smt2perr019
+[       OK ] TestParseError.smt2perr019 (0 ms)
+[ RUN      ] TestParseError.smt2perr020
+[       OK ] TestParseError.smt2perr020 (0 ms)
+[ RUN      ] TestParseError.smt2perr021
+[       OK ] TestParseError.smt2perr021 (0 ms)
+[ RUN      ] TestParseError.smt2perr022
+[       OK ] TestParseError.smt2perr022 (0 ms)
+[ RUN      ] TestParseError.smt2perr023
+[       OK ] TestParseError.smt2perr023 (0 ms)
+[ RUN      ] TestParseError.smt2perr024
+[       OK ] TestParseError.smt2perr024 (0 ms)
+[ RUN      ] TestParseError.smt2perr025
+[       OK ] TestParseError.smt2perr025 (0 ms)
+[ RUN      ] TestParseError.smt2perr026
+[       OK ] TestParseError.smt2perr026 (0 ms)
+[ RUN      ] TestParseError.smt2perr027
+[       OK ] TestParseError.smt2perr027 (0 ms)
+[ RUN      ] TestParseError.smt2perr028
+[       OK ] TestParseError.smt2perr028 (0 ms)
+[ RUN      ] TestParseError.smt2perr029
+[       OK ] TestParseError.smt2perr029 (0 ms)
+[ RUN      ] TestParseError.smt2perr030
+[       OK ] TestParseError.smt2perr030 (0 ms)
+[ RUN      ] TestParseError.smt2perr031
+[       OK ] TestParseError.smt2perr031 (0 ms)
+[ RUN      ] TestParseError.smt2perr032
+[       OK ] TestParseError.smt2perr032 (0 ms)
+[ RUN      ] TestParseError.smt2perr033
+[       OK ] TestParseError.smt2perr033 (0 ms)
+[ RUN      ] TestParseError.smt2perr034
+[       OK ] TestParseError.smt2perr034 (0 ms)
+[ RUN      ] TestParseError.smt2perr035
+[       OK ] TestParseError.smt2perr035 (0 ms)
+[ RUN      ] TestParseError.smt2perr036
+[       OK ] TestParseError.smt2perr036 (0 ms)
+[ RUN      ] TestParseError.smt2perr037
+[       OK ] TestParseError.smt2perr037 (0 ms)
+[ RUN      ] TestParseError.smt2perr038
+[       OK ] TestParseError.smt2perr038 (0 ms)
+[ RUN      ] TestParseError.smt2perr039
+[       OK ] TestParseError.smt2perr039 (0 ms)
+[ RUN      ] TestParseError.smt2perr040
+[       OK ] TestParseError.smt2perr040 (0 ms)
+[ RUN      ] TestParseError.smt2perr041
+[       OK ] TestParseError.smt2perr041 (0 ms)
+[ RUN      ] TestParseError.smt2perr042
+[       OK ] TestParseError.smt2perr042 (0 ms)
+[ RUN      ] TestParseError.smt2perr043
+[       OK ] TestParseError.smt2perr043 (0 ms)
+[ RUN      ] TestParseError.smt2perr044
+[       OK ] TestParseError.smt2perr044 (0 ms)
+[ RUN      ] TestParseError.smt2perr045
+[       OK ] TestParseError.smt2perr045 (0 ms)
+[ RUN      ] TestParseError.smt2perr046
+[       OK ] TestParseError.smt2perr046 (0 ms)
+[ RUN      ] TestParseError.smt2perr047
+[       OK ] TestParseError.smt2perr047 (0 ms)
+[ RUN      ] TestParseError.smt2perr048
+[       OK ] TestParseError.smt2perr048 (0 ms)
+[ RUN      ] TestParseError.smt2perr049
+[       OK ] TestParseError.smt2perr049 (0 ms)
+[ RUN      ] TestParseError.smt2perr050
+[       OK ] TestParseError.smt2perr050 (0 ms)
+[ RUN      ] TestParseError.smt2perr051
+[       OK ] TestParseError.smt2perr051 (0 ms)
+[ RUN      ] TestParseError.smt2perr052
+[       OK ] TestParseError.smt2perr052 (0 ms)
+[ RUN      ] TestParseError.smt2perr053
+[       OK ] TestParseError.smt2perr053 (0 ms)
+[ RUN      ] TestParseError.smt2perr054
+[       OK ] TestParseError.smt2perr054 (0 ms)
+[ RUN      ] TestParseError.smt2perr055
+[       OK ] TestParseError.smt2perr055 (0 ms)
+[ RUN      ] TestParseError.smt2perr056
+[       OK ] TestParseError.smt2perr056 (0 ms)
+[ RUN      ] TestParseError.smt2perr057
+[       OK ] TestParseError.smt2perr057 (0 ms)
+[ RUN      ] TestParseError.smt2perr058
+[       OK ] TestParseError.smt2perr058 (0 ms)
+[ RUN      ] TestParseError.smt2perr059
+[       OK ] TestParseError.smt2perr059 (0 ms)
+[ RUN      ] TestParseError.smt2perr060
+[       OK ] TestParseError.smt2perr060 (0 ms)
+[ RUN      ] TestParseError.smt2perr061
+[       OK ] TestParseError.smt2perr061 (0 ms)
+[ RUN      ] TestParseError.smt2perr062
+[       OK ] TestParseError.smt2perr062 (0 ms)
+[ RUN      ] TestParseError.smt2perr063
+[       OK ] TestParseError.smt2perr063 (0 ms)
+[ RUN      ] TestParseError.smt2perr064
+[       OK ] TestParseError.smt2perr064 (0 ms)
+[ RUN      ] TestParseError.smt2perr065
+[       OK ] TestParseError.smt2perr065 (0 ms)
+[ RUN      ] TestParseError.smt2perr066
+[       OK ] TestParseError.smt2perr066 (0 ms)
+[ RUN      ] TestParseError.smt2perr067
+[       OK ] TestParseError.smt2perr067 (0 ms)
+[ RUN      ] TestParseError.smt2perr068
+[       OK ] TestParseError.smt2perr068 (0 ms)
+[ RUN      ] TestParseError.smt2perr069
+[       OK ] TestParseError.smt2perr069 (0 ms)
+[ RUN      ] TestParseError.smt2perr070
+[       OK ] TestParseError.smt2perr070 (0 ms)
+[ RUN      ] TestParseError.smt2perr071
+[       OK ] TestParseError.smt2perr071 (0 ms)
+[ RUN      ] TestParseError.smt2perr072
+[       OK ] TestParseError.smt2perr072 (0 ms)
+[ RUN      ] TestParseError.smt2perr073
+[       OK ] TestParseError.smt2perr073 (0 ms)
+[ RUN      ] TestParseError.smt2perr074
+[       OK ] TestParseError.smt2perr074 (0 ms)
+[ RUN      ] TestParseError.smt2perr075
+[       OK ] TestParseError.smt2perr075 (0 ms)
+[ RUN      ] TestParseError.smt2perr076
+[       OK ] TestParseError.smt2perr076 (0 ms)
+[ RUN      ] TestParseError.smt2perr077
+[       OK ] TestParseError.smt2perr077 (0 ms)
+[ RUN      ] TestParseError.smt2perr078
+[       OK ] TestParseError.smt2perr078 (0 ms)
+[ RUN      ] TestParseError.smt2perr079
+[       OK ] TestParseError.smt2perr079 (0 ms)
+[ RUN      ] TestParseError.smt2perr080
+[       OK ] TestParseError.smt2perr080 (0 ms)
+[ RUN      ] TestParseError.smt2perr081
+[       OK ] TestParseError.smt2perr081 (0 ms)
+[ RUN      ] TestParseError.smt2perr082
+[       OK ] TestParseError.smt2perr082 (0 ms)
+[ RUN      ] TestParseError.smt2perr083
+[       OK ] TestParseError.smt2perr083 (0 ms)
+[ RUN      ] TestParseError.smt2perr084
+[       OK ] TestParseError.smt2perr084 (0 ms)
+[ RUN      ] TestParseError.smt2perr085
+[       OK ] TestParseError.smt2perr085 (0 ms)
+[ RUN      ] TestParseError.smt2perr086
+[       OK ] TestParseError.smt2perr086 (0 ms)
+[ RUN      ] TestParseError.smt2perr087
+[       OK ] TestParseError.smt2perr087 (0 ms)
+[ RUN      ] TestParseError.smt2perr088
+[       OK ] TestParseError.smt2perr088 (0 ms)
+[ RUN      ] TestParseError.smt2perr089
+[       OK ] TestParseError.smt2perr089 (0 ms)
+[ RUN      ] TestParseError.smt2perr090
+[       OK ] TestParseError.smt2perr090 (0 ms)
+[ RUN      ] TestParseError.smt2perr091
+[       OK ] TestParseError.smt2perr091 (0 ms)
+[ RUN      ] TestParseError.smt2perr092
+[       OK ] TestParseError.smt2perr092 (0 ms)
+[ RUN      ] TestParseError.smt2perr093
+[       OK ] TestParseError.smt2perr093 (0 ms)
+[ RUN      ] TestParseError.smt2perr094
+[       OK ] TestParseError.smt2perr094 (0 ms)
+[ RUN      ] TestParseError.smt2perr095
+[       OK ] TestParseError.smt2perr095 (0 ms)
+[ RUN      ] TestParseError.smt2perr096
+[       OK ] TestParseError.smt2perr096 (0 ms)
+[ RUN      ] TestParseError.smt2perr097
+[       OK ] TestParseError.smt2perr097 (0 ms)
+[ RUN      ] TestParseError.smt2perr098
+[       OK ] TestParseError.smt2perr098 (0 ms)
+[ RUN      ] TestParseError.smt2perr099
+[       OK ] TestParseError.smt2perr099 (0 ms)
+[ RUN      ] TestParseError.smt2perr100
+[       OK ] TestParseError.smt2perr100 (0 ms)
+[ RUN      ] TestParseError.smt2perr101
+[       OK ] TestParseError.smt2perr101 (0 ms)
+[ RUN      ] TestParseError.smt2perr102
+[       OK ] TestParseError.smt2perr102 (0 ms)
+[ RUN      ] TestParseError.smt2perr103
+[       OK ] TestParseError.smt2perr103 (0 ms)
+[ RUN      ] TestParseError.smt2perr104
+[       OK ] TestParseError.smt2perr104 (0 ms)
+[ RUN      ] TestParseError.smt2perr105
+[       OK ] TestParseError.smt2perr105 (0 ms)
+[ RUN      ] TestParseError.smt2perr106
+[       OK ] TestParseError.smt2perr106 (0 ms)
+[ RUN      ] TestParseError.smt2perr107
+[       OK ] TestParseError.smt2perr107 (0 ms)
+[ RUN      ] TestParseError.smt2perr108
+[       OK ] TestParseError.smt2perr108 (0 ms)
+[ RUN      ] TestParseError.smt2perr109
+[       OK ] TestParseError.smt2perr109 (0 ms)
+[ RUN      ] TestParseError.smt2perr110
+[       OK ] TestParseError.smt2perr110 (0 ms)
+[ RUN      ] TestParseError.smt2perr111
+[       OK ] TestParseError.smt2perr111 (0 ms)
+[ RUN      ] TestParseError.smt2perr112
+[       OK ] TestParseError.smt2perr112 (0 ms)
+[ RUN      ] TestParseError.smt2perr113
+[       OK ] TestParseError.smt2perr113 (0 ms)
+[ RUN      ] TestParseError.smt2perr114
+[       OK ] TestParseError.smt2perr114 (0 ms)
+[ RUN      ] TestParseError.smt2perr115
+[       OK ] TestParseError.smt2perr115 (0 ms)
+[ RUN      ] TestParseError.smt2perr116
+[       OK ] TestParseError.smt2perr116 (0 ms)
+[ RUN      ] TestParseError.smt2perr117
+[       OK ] TestParseError.smt2perr117 (0 ms)
+[ RUN      ] TestParseError.smt2perr118
+[       OK ] TestParseError.smt2perr118 (0 ms)
+[ RUN      ] TestParseError.smt2perr119
+[       OK ] TestParseError.smt2perr119 (0 ms)
+[ RUN      ] TestParseError.smt2perr120
+[       OK ] TestParseError.smt2perr120 (0 ms)
+[ RUN      ] TestParseError.smt2perr121
+[       OK ] TestParseError.smt2perr121 (0 ms)
+[ RUN      ] TestParseError.smt2perr122
+[       OK ] TestParseError.smt2perr122 (0 ms)
+[ RUN      ] TestParseError.smt2perr123
+[       OK ] TestParseError.smt2perr123 (0 ms)
+[ RUN      ] TestParseError.smt2perr124
+[       OK ] TestParseError.smt2perr124 (0 ms)
+[ RUN      ] TestParseError.smt2perr125
+[       OK ] TestParseError.smt2perr125 (0 ms)
+[ RUN      ] TestParseError.smt2perr126
+[       OK ] TestParseError.smt2perr126 (0 ms)
+[ RUN      ] TestParseError.smt2perr127
+[       OK ] TestParseError.smt2perr127 (0 ms)
+[ RUN      ] TestParseError.smt2perr128
+[       OK ] TestParseError.smt2perr128 (0 ms)
+[ RUN      ] TestParseError.smt2perr129
+[       OK ] TestParseError.smt2perr129 (0 ms)
+[ RUN      ] TestParseError.smt2perr130
+[       OK ] TestParseError.smt2perr130 (0 ms)
+[ RUN      ] TestParseError.smt2perr131
+[       OK ] TestParseError.smt2perr131 (0 ms)
+[ RUN      ] TestParseError.smt2perr132
+[       OK ] TestParseError.smt2perr132 (0 ms)
+[ RUN      ] TestParseError.smt2perr133
+[       OK ] TestParseError.smt2perr133 (0 ms)
+[ RUN      ] TestParseError.smt2perr134
+[       OK ] TestParseError.smt2perr134 (0 ms)
+[ RUN      ] TestParseError.smt2perr135
+[       OK ] TestParseError.smt2perr135 (0 ms)
+[ RUN      ] TestParseError.smt2perr136
+[       OK ] TestParseError.smt2perr136 (0 ms)
+[ RUN      ] TestParseError.smt2perr137
+[       OK ] TestParseError.smt2perr137 (0 ms)
+[ RUN      ] TestParseError.smt2perr138
+[       OK ] TestParseError.smt2perr138 (0 ms)
+[ RUN      ] TestParseError.smt2perr139
+[       OK ] TestParseError.smt2perr139 (0 ms)
+[ RUN      ] TestParseError.smt2perr140
+[       OK ] TestParseError.smt2perr140 (0 ms)
+[ RUN      ] TestParseError.smt2perr141
+[       OK ] TestParseError.smt2perr141 (0 ms)
+[ RUN      ] TestParseError.smt2perr142
+[       OK ] TestParseError.smt2perr142 (0 ms)
+[ RUN      ] TestParseError.smt2perr143
+[       OK ] TestParseError.smt2perr143 (0 ms)
+[ RUN      ] TestParseError.smt2perr144
+[       OK ] TestParseError.smt2perr144 (0 ms)
+[ RUN      ] TestParseError.smt2perr145
+[       OK ] TestParseError.smt2perr145 (0 ms)
+[ RUN      ] TestParseError.smt2perr146
+[       OK ] TestParseError.smt2perr146 (0 ms)
+[ RUN      ] TestParseError.smt2perr147
+[       OK ] TestParseError.smt2perr147 (0 ms)
+[ RUN      ] TestParseError.smt2perr148
+[       OK ] TestParseError.smt2perr148 (0 ms)
+[ RUN      ] TestParseError.smt2perr149
+[       OK ] TestParseError.smt2perr149 (0 ms)
+[ RUN      ] TestParseError.smt2perr150
+[       OK ] TestParseError.smt2perr150 (0 ms)
+[ RUN      ] TestParseError.smt2perr151
+[       OK ] TestParseError.smt2perr151 (0 ms)
+[ RUN      ] TestParseError.smt2perr152
+[       OK ] TestParseError.smt2perr152 (0 ms)
+[ RUN      ] TestParseError.smt2perr153
+[       OK ] TestParseError.smt2perr153 (0 ms)
+[ RUN      ] TestParseError.smt2perr155
+[       OK ] TestParseError.smt2perr155 (0 ms)
+[ RUN      ] TestParseError.smt2perr156
+[       OK ] TestParseError.smt2perr156 (0 ms)
+[ RUN      ] TestParseError.smt2perr157
+[       OK ] TestParseError.smt2perr157 (0 ms)
+[ RUN      ] TestParseError.smt2perr158
+[       OK ] TestParseError.smt2perr158 (0 ms)
+[ RUN      ] TestParseError.smt2perr159
+[       OK ] TestParseError.smt2perr159 (0 ms)
+[ RUN      ] TestParseError.smt2perr160
+[       OK ] TestParseError.smt2perr160 (0 ms)
+[ RUN      ] TestParseError.smt2perr161
+[       OK ] TestParseError.smt2perr161 (0 ms)
+[ RUN      ] TestParseError.smt2perr162
+[       OK ] TestParseError.smt2perr162 (0 ms)
+[ RUN      ] TestParseError.smt2perr163
+[       OK ] TestParseError.smt2perr163 (0 ms)
+[ RUN      ] TestParseError.smt2perr164
+[       OK ] TestParseError.smt2perr164 (0 ms)
+[ RUN      ] TestParseError.smt2perr165
+[       OK ] TestParseError.smt2perr165 (0 ms)
+[ RUN      ] TestParseError.smt2perr166
+[       OK ] TestParseError.smt2perr166 (0 ms)
+[ RUN      ] TestParseError.smt2perr167
+[       OK ] TestParseError.smt2perr167 (0 ms)
+[ RUN      ] TestParseError.smt2perr168
+[       OK ] TestParseError.smt2perr168 (0 ms)
+[----------] 171 tests from TestParseError (15 ms total)
+
+[----------] Global test environment tear-down
+[==========] 171 tests from 1 test suite ran. (15 ms total)
+[  PASSED  ] 171 tests.

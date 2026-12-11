@@ -1,0 +1,22 @@
+; Deterministic model-output fixture: bit-vectors + arrays + multi-level
+; selects. All declared symbols are constrained and must appear in the model.
+; Run: boolector --seed=42 det_nested_array.smt2
+(set-logic QF_AUFBV)
+(set-option :produce-models true)
+(declare-fun x () (_ BitVec 8))
+(declare-fun y () (_ BitVec 16))
+(declare-fun z () (_ BitVec 32))
+(declare-fun flag () Bool)
+(declare-fun a () (Array (_ BitVec 8) (_ BitVec 32)))
+(declare-fun m () (Array (_ BitVec 16) (_ BitVec 8)))
+(assert (= x #x2a))
+(assert (= y (bvadd #x0001 (concat #x00 x))))
+(assert (= z (bvadd ((_ zero_extend 16) y) #x00000007)))
+(assert (= flag true))
+(assert (= (select m y) #x55))
+(assert (= (select a (select m y)) z))
+(assert (= (select a #x01) #xdeadbeef))
+(assert (= (select (store a #x02 z) #x02) z))
+(check-sat)
+(get-model)
+(exit)

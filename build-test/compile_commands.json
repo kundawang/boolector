@@ -1,0 +1,962 @@
+[
+{
+  "directory": "/home/life666/feedback/uid43/build-test/src",
+  "command": "/usr/bin/cc -DBTOR_HAVE_PTHREADS -DBTOR_HAVE_SIGNALS -DBTOR_USE_CADICAL -DNBTORLOG -DNDEBUG -I/home/life666/feedback/uid43/src -I/home/life666/feedback/uid43/build-test/src -I/home/life666/feedback/uid43/deps/install/include  -std=gnu99 -W -Wall -Wextra -Wredundant-decls -O3 -O3 -DNDEBUG -o CMakeFiles/boolector.dir/aigprop.c.o -c /home/life666/feedback/uid43/src/aigprop.c",
+  "file": "/home/life666/feedback/uid43/src/aigprop.c",
+  "output": "src/CMakeFiles/boolector.dir/aigprop.c.o"
+},
+{
+  "directory": "/home/life666/feedback/uid43/build-test/src",
+  "command": "/usr/bin/cc -DBTOR_HAVE_PTHREADS -DBTOR_HAVE_SIGNALS -DBTOR_USE_CADICAL -DNBTORLOG -DNDEBUG -I/home/life666/feedback/uid43/src -I/home/life666/feedback/uid43/build-test/src -I/home/life666/feedback/uid43/deps/install/include  -std=gnu99 -W -Wall -Wextra -Wredundant-decls -O3 -O3 -DNDEBUG -o CMakeFiles/boolector.dir/boolector.c.o -c /home/life666/feedback/uid43/src/boolector.c",
+  "file": "/home/life666/feedback/uid43/src/boolector.c",
+  "output": "src/CMakeFiles/boolector.dir/boolector.c.o"
+},
+{
+  "directory": "/home/life666/feedback/uid43/build-test/src",
+  "command": "/usr/bin/cc -DBTOR_HAVE_PTHREADS -DBTOR_HAVE_SIGNALS -DBTOR_USE_CADICAL -DNBTORLOG -DNDEBUG -I/home/life666/feedback/uid43/src -I/home/life666/feedback/uid43/build-test/src -I/home/life666/feedback/uid43/deps/install/include  -std=gnu99 -W -Wall -Wextra -Wredundant-decls -O3 -O3 -DNDEBUG -o CMakeFiles/boolector.dir/boolectormc.c.o -c /home/life666/feedback/uid43/src/boolectormc.c",
+  "file": "/home/life666/feedback/uid43/src/boolectormc.c",
+  "output": "src/CMakeFiles/boolector.dir/boolectormc.c.o"
+},
+{
+  "directory": "/home/life666/feedback/uid43/build-test/src",
+  "command": "/usr/bin/cc -DBTOR_HAVE_PTHREADS -DBTOR_HAVE_SIGNALS -DBTOR_USE_CADICAL -DNBTORLOG -DNDEBUG -I/home/life666/feedback/uid43/src -I/home/life666/feedback/uid43/build-test/src -I/home/life666/feedback/uid43/deps/install/include  -std=gnu99 -W -Wall -Wextra -Wredundant-decls -O3 -O3 -DNDEBUG -o CMakeFiles/boolector.dir/btorabort.c.o -c /home/life666/feedback/uid43/src/btorabort.c",
+  "file": "/home/life666/feedback/uid43/src/btorabort.c",
+  "output": "src/CMakeFiles/boolector.dir/btorabort.c.o"
+},
+{
+  "directory": "/home/life666/feedback/uid43/build-test/src",
+  "command": "/usr/bin/cc -DBTOR_HAVE_PTHREADS -DBTOR_HAVE_SIGNALS -DBTOR_USE_CADICAL -DNBTORLOG -DNDEBUG -I/home/life666/feedback/uid43/src -I/home/life666/feedback/uid43/build-test/src -I/home/life666/feedback/uid43/deps/install/include  -std=gnu99 -W -Wall -Wextra -Wredundant-decls -O3 -O3 -DNDEBUG -o CMakeFiles/boolector.dir/btoraig.c.o -c /home/life666/feedback/uid43/src/btoraig.c",
+  "file": "/home/life666/feedback/uid43/src/btoraig.c",
+  "output": "src/CMakeFiles/boolector.dir/btoraig.c.o"
+},
+{
+  "directory": "/home/life666/feedback/uid43/build-test/src",
+  "command": "/usr/bin/cc -DBTOR_HAVE_PTHREADS -DBTOR_HAVE_SIGNALS -DBTOR_USE_CADICAL -DNBTORLOG -DNDEBUG -I/home/life666/feedback/uid43/src -I/home/life666/feedback/uid43/build-test/src -I/home/life666/feedback/uid43/deps/install/include  -std=gnu99 -W -Wall -Wextra -Wredundant-decls -O3 -O3 -DNDEBUG -o CMakeFiles/boolector.dir/btoraigvec.c.o -c /home/life666/feedback/uid43/src/btoraigvec.c",
+  "file": "/home/life666/feedback/uid43/src/btoraigvec.c",
+  "output": "src/CMakeFiles/boolector.dir/btoraigvec.c.o"
+},
+{
+  "directory": "/home/life666/feedback/uid43/build-test/src",
+  "command": "/usr/bin/cc -DBTOR_HAVE_PTHREADS -DBTOR_HAVE_SIGNALS -DBTOR_USE_CADICAL -DNBTORLOG -DNDEBUG -I/home/life666/feedback/uid43/src -I/home/life666/feedback/uid43/build-test/src -I/home/life666/feedback/uid43/deps/install/include  -std=gnu99 -W -Wall -Wextra -Wredundant-decls -O3 -O3 -DNDEBUG -o CMakeFiles/boolector.dir/btorass.c.o -c /home/life666/feedback/uid43/src/btorass.c",
+  "file": "/home/life666/feedback/uid43/src/btorass.c",
+  "output": "src/CMakeFiles/boolector.dir/btorass.c.o"
+},
+{
+  "directory": "/home/life666/feedback/uid43/build-test/src",
+  "command": "/usr/bin/cc -DBTOR_HAVE_PTHREADS -DBTOR_HAVE_SIGNALS -DBTOR_USE_CADICAL -DNBTORLOG -DNDEBUG -I/home/life666/feedback/uid43/src -I/home/life666/feedback/uid43/build-test/src -I/home/life666/feedback/uid43/deps/install/include  -std=gnu99 -W -Wall -Wextra -Wredundant-decls -O3 -O3 -DNDEBUG -o CMakeFiles/boolector.dir/btorbeta.c.o -c /home/life666/feedback/uid43/src/btorbeta.c",
+  "file": "/home/life666/feedback/uid43/src/btorbeta.c",
+  "output": "src/CMakeFiles/boolector.dir/btorbeta.c.o"
+},
+{
+  "directory": "/home/life666/feedback/uid43/build-test/src",
+  "command": "/usr/bin/cc -DBTOR_HAVE_PTHREADS -DBTOR_HAVE_SIGNALS -DBTOR_USE_CADICAL -DNBTORLOG -DNDEBUG -I/home/life666/feedback/uid43/src -I/home/life666/feedback/uid43/build-test/src -I/home/life666/feedback/uid43/deps/install/include  -std=gnu99 -W -Wall -Wextra -Wredundant-decls -O3 -O3 -DNDEBUG -o CMakeFiles/boolector.dir/btorbv.c.o -c /home/life666/feedback/uid43/src/btorbv.c",
+  "file": "/home/life666/feedback/uid43/src/btorbv.c",
+  "output": "src/CMakeFiles/boolector.dir/btorbv.c.o"
+},
+{
+  "directory": "/home/life666/feedback/uid43/build-test/src",
+  "command": "/usr/bin/cc -DBTOR_HAVE_PTHREADS -DBTOR_HAVE_SIGNALS -DBTOR_USE_CADICAL -DNBTORLOG -DNDEBUG -I/home/life666/feedback/uid43/src -I/home/life666/feedback/uid43/build-test/src -I/home/life666/feedback/uid43/deps/install/include  -std=gnu99 -W -Wall -Wextra -Wredundant-decls -O3 -O3 -DNDEBUG -o CMakeFiles/boolector.dir/btorchkclone.c.o -c /home/life666/feedback/uid43/src/btorchkclone.c",
+  "file": "/home/life666/feedback/uid43/src/btorchkclone.c",
+  "output": "src/CMakeFiles/boolector.dir/btorchkclone.c.o"
+},
+{
+  "directory": "/home/life666/feedback/uid43/build-test/src",
+  "command": "/usr/bin/cc -DBTOR_HAVE_PTHREADS -DBTOR_HAVE_SIGNALS -DBTOR_USE_CADICAL -DNBTORLOG -DNDEBUG -I/home/life666/feedback/uid43/src -I/home/life666/feedback/uid43/build-test/src -I/home/life666/feedback/uid43/deps/install/include  -std=gnu99 -W -Wall -Wextra -Wredundant-decls -O3 -O3 -DNDEBUG -o CMakeFiles/boolector.dir/btorchkmodel.c.o -c /home/life666/feedback/uid43/src/btorchkmodel.c",
+  "file": "/home/life666/feedback/uid43/src/btorchkmodel.c",
+  "output": "src/CMakeFiles/boolector.dir/btorchkmodel.c.o"
+},
+{
+  "directory": "/home/life666/feedback/uid43/build-test/src",
+  "command": "/usr/bin/cc -DBTOR_HAVE_PTHREADS -DBTOR_HAVE_SIGNALS -DBTOR_USE_CADICAL -DNBTORLOG -DNDEBUG -I/home/life666/feedback/uid43/src -I/home/life666/feedback/uid43/build-test/src -I/home/life666/feedback/uid43/deps/install/include  -std=gnu99 -W -Wall -Wextra -Wredundant-decls -O3 -O3 -DNDEBUG -o CMakeFiles/boolector.dir/btorchkfailed.c.o -c /home/life666/feedback/uid43/src/btorchkfailed.c",
+  "file": "/home/life666/feedback/uid43/src/btorchkfailed.c",
+  "output": "src/CMakeFiles/boolector.dir/btorchkfailed.c.o"
+},
+{
+  "directory": "/home/life666/feedback/uid43/build-test/src",
+  "command": "/usr/bin/cc -DBTOR_HAVE_PTHREADS -DBTOR_HAVE_SIGNALS -DBTOR_USE_CADICAL -DNBTORLOG -DNDEBUG -I/home/life666/feedback/uid43/src -I/home/life666/feedback/uid43/build-test/src -I/home/life666/feedback/uid43/deps/install/include  -std=gnu99 -W -Wall -Wextra -Wredundant-decls -O3 -O3 -DNDEBUG -o CMakeFiles/boolector.dir/btorclone.c.o -c /home/life666/feedback/uid43/src/btorclone.c",
+  "file": "/home/life666/feedback/uid43/src/btorclone.c",
+  "output": "src/CMakeFiles/boolector.dir/btorclone.c.o"
+},
+{
+  "directory": "/home/life666/feedback/uid43/build-test/src",
+  "command": "/usr/bin/cc -DBTOR_HAVE_PTHREADS -DBTOR_HAVE_SIGNALS -DBTOR_USE_CADICAL -DNBTORLOG -DNDEBUG -I/home/life666/feedback/uid43/src -I/home/life666/feedback/uid43/build-test/src -I/home/life666/feedback/uid43/deps/install/include  -std=gnu99 -W -Wall -Wextra -Wredundant-decls -O3 -O3 -DNDEBUG -o CMakeFiles/boolector.dir/btorcore.c.o -c /home/life666/feedback/uid43/src/btorcore.c",
+  "file": "/home/life666/feedback/uid43/src/btorcore.c",
+  "output": "src/CMakeFiles/boolector.dir/btorcore.c.o"
+},
+{
+  "directory": "/home/life666/feedback/uid43/build-test/src",
+  "command": "/usr/bin/cc -DBTOR_HAVE_PTHREADS -DBTOR_HAVE_SIGNALS -DBTOR_USE_CADICAL -DNBTORLOG -DNDEBUG -I/home/life666/feedback/uid43/src -I/home/life666/feedback/uid43/build-test/src -I/home/life666/feedback/uid43/deps/install/include  -std=gnu99 -W -Wall -Wextra -Wredundant-decls -O3 -O3 -DNDEBUG -o CMakeFiles/boolector.dir/btordbg.c.o -c /home/life666/feedback/uid43/src/btordbg.c",
+  "file": "/home/life666/feedback/uid43/src/btordbg.c",
+  "output": "src/CMakeFiles/boolector.dir/btordbg.c.o"
+},
+{
+  "directory": "/home/life666/feedback/uid43/build-test/src",
+  "command": "/usr/bin/cc -DBTOR_HAVE_PTHREADS -DBTOR_HAVE_SIGNALS -DBTOR_USE_CADICAL -DNBTORLOG -DNDEBUG -I/home/life666/feedback/uid43/src -I/home/life666/feedback/uid43/build-test/src -I/home/life666/feedback/uid43/deps/install/include  -std=gnu99 -W -Wall -Wextra -Wredundant-decls -O3 -O3 -DNDEBUG -o CMakeFiles/boolector.dir/btordcr.c.o -c /home/life666/feedback/uid43/src/btordcr.c",
+  "file": "/home/life666/feedback/uid43/src/btordcr.c",
+  "output": "src/CMakeFiles/boolector.dir/btordcr.c.o"
+},
+{
+  "directory": "/home/life666/feedback/uid43/build-test/src",
+  "command": "/usr/bin/cc -DBTOR_HAVE_PTHREADS -DBTOR_HAVE_SIGNALS -DBTOR_USE_CADICAL -DNBTORLOG -DNDEBUG -I/home/life666/feedback/uid43/src -I/home/life666/feedback/uid43/build-test/src -I/home/life666/feedback/uid43/deps/install/include  -std=gnu99 -W -Wall -Wextra -Wredundant-decls -O3 -O3 -DNDEBUG -o CMakeFiles/boolector.dir/btorexp.c.o -c /home/life666/feedback/uid43/src/btorexp.c",
+  "file": "/home/life666/feedback/uid43/src/btorexp.c",
+  "output": "src/CMakeFiles/boolector.dir/btorexp.c.o"
+},
+{
+  "directory": "/home/life666/feedback/uid43/build-test/src",
+  "command": "/usr/bin/cc -DBTOR_HAVE_PTHREADS -DBTOR_HAVE_SIGNALS -DBTOR_USE_CADICAL -DNBTORLOG -DNDEBUG -I/home/life666/feedback/uid43/src -I/home/life666/feedback/uid43/build-test/src -I/home/life666/feedback/uid43/deps/install/include  -std=gnu99 -W -Wall -Wextra -Wredundant-decls -O3 -O3 -DNDEBUG -o CMakeFiles/boolector.dir/btorlsutils.c.o -c /home/life666/feedback/uid43/src/btorlsutils.c",
+  "file": "/home/life666/feedback/uid43/src/btorlsutils.c",
+  "output": "src/CMakeFiles/boolector.dir/btorlsutils.c.o"
+},
+{
+  "directory": "/home/life666/feedback/uid43/build-test/src",
+  "command": "/usr/bin/cc -DBTOR_HAVE_PTHREADS -DBTOR_HAVE_SIGNALS -DBTOR_USE_CADICAL -DNBTORLOG -DNDEBUG -I/home/life666/feedback/uid43/src -I/home/life666/feedback/uid43/build-test/src -I/home/life666/feedback/uid43/deps/install/include  -std=gnu99 -W -Wall -Wextra -Wredundant-decls -O3 -O3 -DNDEBUG -o CMakeFiles/boolector.dir/btormc.c.o -c /home/life666/feedback/uid43/src/btormc.c",
+  "file": "/home/life666/feedback/uid43/src/btormc.c",
+  "output": "src/CMakeFiles/boolector.dir/btormc.c.o"
+},
+{
+  "directory": "/home/life666/feedback/uid43/build-test/src",
+  "command": "/usr/bin/cc -DBTOR_HAVE_PTHREADS -DBTOR_HAVE_SIGNALS -DBTOR_USE_CADICAL -DNBTORLOG -DNDEBUG -I/home/life666/feedback/uid43/src -I/home/life666/feedback/uid43/build-test/src -I/home/life666/feedback/uid43/deps/install/include  -std=gnu99 -W -Wall -Wextra -Wredundant-decls -O3 -O3 -DNDEBUG -o CMakeFiles/boolector.dir/btormodel.c.o -c /home/life666/feedback/uid43/src/btormodel.c",
+  "file": "/home/life666/feedback/uid43/src/btormodel.c",
+  "output": "src/CMakeFiles/boolector.dir/btormodel.c.o"
+},
+{
+  "directory": "/home/life666/feedback/uid43/build-test/src",
+  "command": "/usr/bin/cc -DBTOR_HAVE_PTHREADS -DBTOR_HAVE_SIGNALS -DBTOR_USE_CADICAL -DNBTORLOG -DNDEBUG -I/home/life666/feedback/uid43/src -I/home/life666/feedback/uid43/build-test/src -I/home/life666/feedback/uid43/deps/install/include  -std=gnu99 -W -Wall -Wextra -Wredundant-decls -O3 -O3 -DNDEBUG -o CMakeFiles/boolector.dir/btormsg.c.o -c /home/life666/feedback/uid43/src/btormsg.c",
+  "file": "/home/life666/feedback/uid43/src/btormsg.c",
+  "output": "src/CMakeFiles/boolector.dir/btormsg.c.o"
+},
+{
+  "directory": "/home/life666/feedback/uid43/build-test/src",
+  "command": "/usr/bin/cc -DBTOR_HAVE_PTHREADS -DBTOR_HAVE_SIGNALS -DBTOR_USE_CADICAL -DNBTORLOG -DNDEBUG -I/home/life666/feedback/uid43/src -I/home/life666/feedback/uid43/build-test/src -I/home/life666/feedback/uid43/deps/install/include  -std=gnu99 -W -Wall -Wextra -Wredundant-decls -O3 -O3 -DNDEBUG -o CMakeFiles/boolector.dir/btornode.c.o -c /home/life666/feedback/uid43/src/btornode.c",
+  "file": "/home/life666/feedback/uid43/src/btornode.c",
+  "output": "src/CMakeFiles/boolector.dir/btornode.c.o"
+},
+{
+  "directory": "/home/life666/feedback/uid43/build-test/src",
+  "command": "/usr/bin/cc -DBTOR_HAVE_PTHREADS -DBTOR_HAVE_SIGNALS -DBTOR_USE_CADICAL -DNBTORLOG -DNDEBUG -I/home/life666/feedback/uid43/src -I/home/life666/feedback/uid43/build-test/src -I/home/life666/feedback/uid43/deps/install/include  -std=gnu99 -W -Wall -Wextra -Wredundant-decls -O3 -O3 -DNDEBUG -o CMakeFiles/boolector.dir/btoropt.c.o -c /home/life666/feedback/uid43/src/btoropt.c",
+  "file": "/home/life666/feedback/uid43/src/btoropt.c",
+  "output": "src/CMakeFiles/boolector.dir/btoropt.c.o"
+},
+{
+  "directory": "/home/life666/feedback/uid43/build-test/src",
+  "command": "/usr/bin/cc -DBTOR_HAVE_PTHREADS -DBTOR_HAVE_SIGNALS -DBTOR_USE_CADICAL -DNBTORLOG -DNDEBUG -I/home/life666/feedback/uid43/src -I/home/life666/feedback/uid43/build-test/src -I/home/life666/feedback/uid43/deps/install/include  -std=gnu99 -W -Wall -Wextra -Wredundant-decls -O3 -O3 -DNDEBUG -o CMakeFiles/boolector.dir/btorparse.c.o -c /home/life666/feedback/uid43/src/btorparse.c",
+  "file": "/home/life666/feedback/uid43/src/btorparse.c",
+  "output": "src/CMakeFiles/boolector.dir/btorparse.c.o"
+},
+{
+  "directory": "/home/life666/feedback/uid43/build-test/src",
+  "command": "/usr/bin/cc -DBTOR_HAVE_PTHREADS -DBTOR_HAVE_SIGNALS -DBTOR_USE_CADICAL -DNBTORLOG -DNDEBUG -I/home/life666/feedback/uid43/src -I/home/life666/feedback/uid43/build-test/src -I/home/life666/feedback/uid43/deps/install/include  -std=gnu99 -W -Wall -Wextra -Wredundant-decls -O3 -O3 -DNDEBUG -o CMakeFiles/boolector.dir/btorprintmodel.c.o -c /home/life666/feedback/uid43/src/btorprintmodel.c",
+  "file": "/home/life666/feedback/uid43/src/btorprintmodel.c",
+  "output": "src/CMakeFiles/boolector.dir/btorprintmodel.c.o"
+},
+{
+  "directory": "/home/life666/feedback/uid43/build-test/src",
+  "command": "/usr/bin/cc -DBTOR_HAVE_PTHREADS -DBTOR_HAVE_SIGNALS -DBTOR_USE_CADICAL -DNBTORLOG -DNDEBUG -I/home/life666/feedback/uid43/src -I/home/life666/feedback/uid43/build-test/src -I/home/life666/feedback/uid43/deps/install/include  -std=gnu99 -W -Wall -Wextra -Wredundant-decls -O3 -O3 -DNDEBUG -o CMakeFiles/boolector.dir/btorproputils.c.o -c /home/life666/feedback/uid43/src/btorproputils.c",
+  "file": "/home/life666/feedback/uid43/src/btorproputils.c",
+  "output": "src/CMakeFiles/boolector.dir/btorproputils.c.o"
+},
+{
+  "directory": "/home/life666/feedback/uid43/build-test/src",
+  "command": "/usr/bin/cc -DBTOR_HAVE_PTHREADS -DBTOR_HAVE_SIGNALS -DBTOR_USE_CADICAL -DNBTORLOG -DNDEBUG -I/home/life666/feedback/uid43/src -I/home/life666/feedback/uid43/build-test/src -I/home/life666/feedback/uid43/deps/install/include  -std=gnu99 -W -Wall -Wextra -Wredundant-decls -O3 -O3 -DNDEBUG -o CMakeFiles/boolector.dir/btorrewrite.c.o -c /home/life666/feedback/uid43/src/btorrewrite.c",
+  "file": "/home/life666/feedback/uid43/src/btorrewrite.c",
+  "output": "src/CMakeFiles/boolector.dir/btorrewrite.c.o"
+},
+{
+  "directory": "/home/life666/feedback/uid43/build-test/src",
+  "command": "/usr/bin/cc -DBTOR_HAVE_PTHREADS -DBTOR_HAVE_SIGNALS -DBTOR_USE_CADICAL -DNBTORLOG -DNDEBUG -I/home/life666/feedback/uid43/src -I/home/life666/feedback/uid43/build-test/src -I/home/life666/feedback/uid43/deps/install/include  -std=gnu99 -W -Wall -Wextra -Wredundant-decls -O3 -O3 -DNDEBUG -o CMakeFiles/boolector.dir/btorrwcache.c.o -c /home/life666/feedback/uid43/src/btorrwcache.c",
+  "file": "/home/life666/feedback/uid43/src/btorrwcache.c",
+  "output": "src/CMakeFiles/boolector.dir/btorrwcache.c.o"
+},
+{
+  "directory": "/home/life666/feedback/uid43/build-test/src",
+  "command": "/usr/bin/cc -DBTOR_HAVE_PTHREADS -DBTOR_HAVE_SIGNALS -DBTOR_USE_CADICAL -DNBTORLOG -DNDEBUG -I/home/life666/feedback/uid43/src -I/home/life666/feedback/uid43/build-test/src -I/home/life666/feedback/uid43/deps/install/include  -std=gnu99 -W -Wall -Wextra -Wredundant-decls -O3 -O3 -DNDEBUG -o CMakeFiles/boolector.dir/btorsat.c.o -c /home/life666/feedback/uid43/src/btorsat.c",
+  "file": "/home/life666/feedback/uid43/src/btorsat.c",
+  "output": "src/CMakeFiles/boolector.dir/btorsat.c.o"
+},
+{
+  "directory": "/home/life666/feedback/uid43/build-test/src",
+  "command": "/usr/bin/cc -DBTOR_HAVE_PTHREADS -DBTOR_HAVE_SIGNALS -DBTOR_USE_CADICAL -DNBTORLOG -DNDEBUG -I/home/life666/feedback/uid43/src -I/home/life666/feedback/uid43/build-test/src -I/home/life666/feedback/uid43/deps/install/include  -std=gnu99 -W -Wall -Wextra -Wredundant-decls -O3 -O3 -DNDEBUG -o CMakeFiles/boolector.dir/btorslsutils.c.o -c /home/life666/feedback/uid43/src/btorslsutils.c",
+  "file": "/home/life666/feedback/uid43/src/btorslsutils.c",
+  "output": "src/CMakeFiles/boolector.dir/btorslsutils.c.o"
+},
+{
+  "directory": "/home/life666/feedback/uid43/build-test/src",
+  "command": "/usr/bin/cc -DBTOR_HAVE_PTHREADS -DBTOR_HAVE_SIGNALS -DBTOR_USE_CADICAL -DNBTORLOG -DNDEBUG -I/home/life666/feedback/uid43/src -I/home/life666/feedback/uid43/build-test/src -I/home/life666/feedback/uid43/deps/install/include  -std=gnu99 -W -Wall -Wextra -Wredundant-decls -O3 -O3 -DNDEBUG -o CMakeFiles/boolector.dir/btorslvaigprop.c.o -c /home/life666/feedback/uid43/src/btorslvaigprop.c",
+  "file": "/home/life666/feedback/uid43/src/btorslvaigprop.c",
+  "output": "src/CMakeFiles/boolector.dir/btorslvaigprop.c.o"
+},
+{
+  "directory": "/home/life666/feedback/uid43/build-test/src",
+  "command": "/usr/bin/cc -DBTOR_HAVE_PTHREADS -DBTOR_HAVE_SIGNALS -DBTOR_USE_CADICAL -DNBTORLOG -DNDEBUG -I/home/life666/feedback/uid43/src -I/home/life666/feedback/uid43/build-test/src -I/home/life666/feedback/uid43/deps/install/include  -std=gnu99 -W -Wall -Wextra -Wredundant-decls -O3 -O3 -DNDEBUG -o CMakeFiles/boolector.dir/btorslvfun.c.o -c /home/life666/feedback/uid43/src/btorslvfun.c",
+  "file": "/home/life666/feedback/uid43/src/btorslvfun.c",
+  "output": "src/CMakeFiles/boolector.dir/btorslvfun.c.o"
+},
+{
+  "directory": "/home/life666/feedback/uid43/build-test/src",
+  "command": "/usr/bin/cc -DBTOR_HAVE_PTHREADS -DBTOR_HAVE_SIGNALS -DBTOR_USE_CADICAL -DNBTORLOG -DNDEBUG -I/home/life666/feedback/uid43/src -I/home/life666/feedback/uid43/build-test/src -I/home/life666/feedback/uid43/deps/install/include  -std=gnu99 -W -Wall -Wextra -Wredundant-decls -O3 -O3 -DNDEBUG -o CMakeFiles/boolector.dir/btorslvprop.c.o -c /home/life666/feedback/uid43/src/btorslvprop.c",
+  "file": "/home/life666/feedback/uid43/src/btorslvprop.c",
+  "output": "src/CMakeFiles/boolector.dir/btorslvprop.c.o"
+},
+{
+  "directory": "/home/life666/feedback/uid43/build-test/src",
+  "command": "/usr/bin/cc -DBTOR_HAVE_PTHREADS -DBTOR_HAVE_SIGNALS -DBTOR_USE_CADICAL -DNBTORLOG -DNDEBUG -I/home/life666/feedback/uid43/src -I/home/life666/feedback/uid43/build-test/src -I/home/life666/feedback/uid43/deps/install/include  -std=gnu99 -W -Wall -Wextra -Wredundant-decls -O3 -O3 -DNDEBUG -o CMakeFiles/boolector.dir/btorslvquant.c.o -c /home/life666/feedback/uid43/src/btorslvquant.c",
+  "file": "/home/life666/feedback/uid43/src/btorslvquant.c",
+  "output": "src/CMakeFiles/boolector.dir/btorslvquant.c.o"
+},
+{
+  "directory": "/home/life666/feedback/uid43/build-test/src",
+  "command": "/usr/bin/cc -DBTOR_HAVE_PTHREADS -DBTOR_HAVE_SIGNALS -DBTOR_USE_CADICAL -DNBTORLOG -DNDEBUG -I/home/life666/feedback/uid43/src -I/home/life666/feedback/uid43/build-test/src -I/home/life666/feedback/uid43/deps/install/include  -std=gnu99 -W -Wall -Wextra -Wredundant-decls -O3 -O3 -DNDEBUG -o CMakeFiles/boolector.dir/btorslvsls.c.o -c /home/life666/feedback/uid43/src/btorslvsls.c",
+  "file": "/home/life666/feedback/uid43/src/btorslvsls.c",
+  "output": "src/CMakeFiles/boolector.dir/btorslvsls.c.o"
+},
+{
+  "directory": "/home/life666/feedback/uid43/build-test/src",
+  "command": "/usr/bin/cc -DBTOR_HAVE_PTHREADS -DBTOR_HAVE_SIGNALS -DBTOR_USE_CADICAL -DNBTORLOG -DNDEBUG -I/home/life666/feedback/uid43/src -I/home/life666/feedback/uid43/build-test/src -I/home/life666/feedback/uid43/deps/install/include  -std=gnu99 -W -Wall -Wextra -Wredundant-decls -O3 -O3 -DNDEBUG -o CMakeFiles/boolector.dir/btorsort.c.o -c /home/life666/feedback/uid43/src/btorsort.c",
+  "file": "/home/life666/feedback/uid43/src/btorsort.c",
+  "output": "src/CMakeFiles/boolector.dir/btorsort.c.o"
+},
+{
+  "directory": "/home/life666/feedback/uid43/build-test/src",
+  "command": "/usr/bin/cc -DBTOR_HAVE_PTHREADS -DBTOR_HAVE_SIGNALS -DBTOR_USE_CADICAL -DNBTORLOG -DNDEBUG -I/home/life666/feedback/uid43/src -I/home/life666/feedback/uid43/build-test/src -I/home/life666/feedback/uid43/deps/install/include  -std=gnu99 -W -Wall -Wextra -Wredundant-decls -O3 -O3 -DNDEBUG -o CMakeFiles/boolector.dir/btorsubst.c.o -c /home/life666/feedback/uid43/src/btorsubst.c",
+  "file": "/home/life666/feedback/uid43/src/btorsubst.c",
+  "output": "src/CMakeFiles/boolector.dir/btorsubst.c.o"
+},
+{
+  "directory": "/home/life666/feedback/uid43/build-test/src",
+  "command": "/usr/bin/cc -DBTOR_HAVE_PTHREADS -DBTOR_HAVE_SIGNALS -DBTOR_USE_CADICAL -DNBTORLOG -DNDEBUG -I/home/life666/feedback/uid43/src -I/home/life666/feedback/uid43/build-test/src -I/home/life666/feedback/uid43/deps/install/include  -std=gnu99 -W -Wall -Wextra -Wredundant-decls -O3 -O3 -DNDEBUG -o CMakeFiles/boolector.dir/btorsynth.c.o -c /home/life666/feedback/uid43/src/btorsynth.c",
+  "file": "/home/life666/feedback/uid43/src/btorsynth.c",
+  "output": "src/CMakeFiles/boolector.dir/btorsynth.c.o"
+},
+{
+  "directory": "/home/life666/feedback/uid43/build-test/src",
+  "command": "/usr/bin/cc -DBTOR_HAVE_PTHREADS -DBTOR_HAVE_SIGNALS -DBTOR_USE_CADICAL -DNBTORLOG -DNDEBUG -I/home/life666/feedback/uid43/src -I/home/life666/feedback/uid43/build-test/src -I/home/life666/feedback/uid43/deps/install/include  -std=gnu99 -W -Wall -Wextra -Wredundant-decls -O3 -O3 -DNDEBUG -o CMakeFiles/boolector.dir/btortrapi.c.o -c /home/life666/feedback/uid43/src/btortrapi.c",
+  "file": "/home/life666/feedback/uid43/src/btortrapi.c",
+  "output": "src/CMakeFiles/boolector.dir/btortrapi.c.o"
+},
+{
+  "directory": "/home/life666/feedback/uid43/build-test/src",
+  "command": "/usr/bin/cc -DBTOR_HAVE_PTHREADS -DBTOR_HAVE_SIGNALS -DBTOR_USE_CADICAL -DNBTORLOG -DNDEBUG -I/home/life666/feedback/uid43/src -I/home/life666/feedback/uid43/build-test/src -I/home/life666/feedback/uid43/deps/install/include  -std=gnu99 -W -Wall -Wextra -Wredundant-decls -O3 -O3 -DNDEBUG -o CMakeFiles/boolector.dir/dumper/btordumpaig.c.o -c /home/life666/feedback/uid43/src/dumper/btordumpaig.c",
+  "file": "/home/life666/feedback/uid43/src/dumper/btordumpaig.c",
+  "output": "src/CMakeFiles/boolector.dir/dumper/btordumpaig.c.o"
+},
+{
+  "directory": "/home/life666/feedback/uid43/build-test/src",
+  "command": "/usr/bin/cc -DBTOR_HAVE_PTHREADS -DBTOR_HAVE_SIGNALS -DBTOR_USE_CADICAL -DNBTORLOG -DNDEBUG -I/home/life666/feedback/uid43/src -I/home/life666/feedback/uid43/build-test/src -I/home/life666/feedback/uid43/deps/install/include  -std=gnu99 -W -Wall -Wextra -Wredundant-decls -O3 -O3 -DNDEBUG -o CMakeFiles/boolector.dir/dumper/btordumpbtor.c.o -c /home/life666/feedback/uid43/src/dumper/btordumpbtor.c",
+  "file": "/home/life666/feedback/uid43/src/dumper/btordumpbtor.c",
+  "output": "src/CMakeFiles/boolector.dir/dumper/btordumpbtor.c.o"
+},
+{
+  "directory": "/home/life666/feedback/uid43/build-test/src",
+  "command": "/usr/bin/cc -DBTOR_HAVE_PTHREADS -DBTOR_HAVE_SIGNALS -DBTOR_USE_CADICAL -DNBTORLOG -DNDEBUG -I/home/life666/feedback/uid43/src -I/home/life666/feedback/uid43/build-test/src -I/home/life666/feedback/uid43/deps/install/include  -std=gnu99 -W -Wall -Wextra -Wredundant-decls -O3 -O3 -DNDEBUG -o CMakeFiles/boolector.dir/dumper/btordumpsmt.c.o -c /home/life666/feedback/uid43/src/dumper/btordumpsmt.c",
+  "file": "/home/life666/feedback/uid43/src/dumper/btordumpsmt.c",
+  "output": "src/CMakeFiles/boolector.dir/dumper/btordumpsmt.c.o"
+},
+{
+  "directory": "/home/life666/feedback/uid43/build-test/src",
+  "command": "/usr/bin/cc -DBTOR_HAVE_PTHREADS -DBTOR_HAVE_SIGNALS -DBTOR_USE_CADICAL -DNBTORLOG -DNDEBUG -I/home/life666/feedback/uid43/src -I/home/life666/feedback/uid43/build-test/src -I/home/life666/feedback/uid43/deps/install/include  -std=gnu99 -W -Wall -Wextra -Wredundant-decls -O3 -O3 -DNDEBUG -o CMakeFiles/boolector.dir/parser/btorbtor.c.o -c /home/life666/feedback/uid43/src/parser/btorbtor.c",
+  "file": "/home/life666/feedback/uid43/src/parser/btorbtor.c",
+  "output": "src/CMakeFiles/boolector.dir/parser/btorbtor.c.o"
+},
+{
+  "directory": "/home/life666/feedback/uid43/build-test/src",
+  "command": "/usr/bin/cc -DBTOR_HAVE_PTHREADS -DBTOR_HAVE_SIGNALS -DBTOR_USE_CADICAL -DNBTORLOG -DNDEBUG -I/home/life666/feedback/uid43/src -I/home/life666/feedback/uid43/build-test/src -I/home/life666/feedback/uid43/deps/install/include  -std=gnu99 -W -Wall -Wextra -Wredundant-decls -O3 -O3 -DNDEBUG -o CMakeFiles/boolector.dir/parser/btorbtor2.c.o -c /home/life666/feedback/uid43/src/parser/btorbtor2.c",
+  "file": "/home/life666/feedback/uid43/src/parser/btorbtor2.c",
+  "output": "src/CMakeFiles/boolector.dir/parser/btorbtor2.c.o"
+},
+{
+  "directory": "/home/life666/feedback/uid43/build-test/src",
+  "command": "/usr/bin/cc -DBTOR_HAVE_PTHREADS -DBTOR_HAVE_SIGNALS -DBTOR_USE_CADICAL -DNBTORLOG -DNDEBUG -I/home/life666/feedback/uid43/src -I/home/life666/feedback/uid43/build-test/src -I/home/life666/feedback/uid43/deps/install/include  -std=gnu99 -W -Wall -Wextra -Wredundant-decls -O3 -O3 -DNDEBUG -o CMakeFiles/boolector.dir/parser/btorsmt.c.o -c /home/life666/feedback/uid43/src/parser/btorsmt.c",
+  "file": "/home/life666/feedback/uid43/src/parser/btorsmt.c",
+  "output": "src/CMakeFiles/boolector.dir/parser/btorsmt.c.o"
+},
+{
+  "directory": "/home/life666/feedback/uid43/build-test/src",
+  "command": "/usr/bin/cc -DBTOR_HAVE_PTHREADS -DBTOR_HAVE_SIGNALS -DBTOR_USE_CADICAL -DNBTORLOG -DNDEBUG -I/home/life666/feedback/uid43/src -I/home/life666/feedback/uid43/build-test/src -I/home/life666/feedback/uid43/deps/install/include  -std=gnu99 -W -Wall -Wextra -Wredundant-decls -O3 -O3 -DNDEBUG -o CMakeFiles/boolector.dir/parser/btorsmt2.c.o -c /home/life666/feedback/uid43/src/parser/btorsmt2.c",
+  "file": "/home/life666/feedback/uid43/src/parser/btorsmt2.c",
+  "output": "src/CMakeFiles/boolector.dir/parser/btorsmt2.c.o"
+},
+{
+  "directory": "/home/life666/feedback/uid43/build-test/src",
+  "command": "/usr/bin/cc -DBTOR_HAVE_PTHREADS -DBTOR_HAVE_SIGNALS -DBTOR_USE_CADICAL -DNBTORLOG -DNDEBUG -I/home/life666/feedback/uid43/src -I/home/life666/feedback/uid43/build-test/src -I/home/life666/feedback/uid43/deps/install/include  -std=gnu99 -W -Wall -Wextra -Wredundant-decls -O3 -O3 -DNDEBUG -o CMakeFiles/boolector.dir/preprocess/btorpputils.c.o -c /home/life666/feedback/uid43/src/preprocess/btorpputils.c",
+  "file": "/home/life666/feedback/uid43/src/preprocess/btorpputils.c",
+  "output": "src/CMakeFiles/boolector.dir/preprocess/btorpputils.c.o"
+},
+{
+  "directory": "/home/life666/feedback/uid43/build-test/src",
+  "command": "/usr/bin/cc -DBTOR_HAVE_PTHREADS -DBTOR_HAVE_SIGNALS -DBTOR_USE_CADICAL -DNBTORLOG -DNDEBUG -I/home/life666/feedback/uid43/src -I/home/life666/feedback/uid43/build-test/src -I/home/life666/feedback/uid43/deps/install/include  -std=gnu99 -W -Wall -Wextra -Wredundant-decls -O3 -O3 -DNDEBUG -o CMakeFiles/boolector.dir/preprocess/btorack.c.o -c /home/life666/feedback/uid43/src/preprocess/btorack.c",
+  "file": "/home/life666/feedback/uid43/src/preprocess/btorack.c",
+  "output": "src/CMakeFiles/boolector.dir/preprocess/btorack.c.o"
+},
+{
+  "directory": "/home/life666/feedback/uid43/build-test/src",
+  "command": "/usr/bin/cc -DBTOR_HAVE_PTHREADS -DBTOR_HAVE_SIGNALS -DBTOR_USE_CADICAL -DNBTORLOG -DNDEBUG -I/home/life666/feedback/uid43/src -I/home/life666/feedback/uid43/build-test/src -I/home/life666/feedback/uid43/deps/install/include  -std=gnu99 -W -Wall -Wextra -Wredundant-decls -O3 -O3 -DNDEBUG -o CMakeFiles/boolector.dir/preprocess/btorder.c.o -c /home/life666/feedback/uid43/src/preprocess/btorder.c",
+  "file": "/home/life666/feedback/uid43/src/preprocess/btorder.c",
+  "output": "src/CMakeFiles/boolector.dir/preprocess/btorder.c.o"
+},
+{
+  "directory": "/home/life666/feedback/uid43/build-test/src",
+  "command": "/usr/bin/cc -DBTOR_HAVE_PTHREADS -DBTOR_HAVE_SIGNALS -DBTOR_USE_CADICAL -DNBTORLOG -DNDEBUG -I/home/life666/feedback/uid43/src -I/home/life666/feedback/uid43/build-test/src -I/home/life666/feedback/uid43/deps/install/include  -std=gnu99 -W -Wall -Wextra -Wredundant-decls -O3 -O3 -DNDEBUG -o CMakeFiles/boolector.dir/preprocess/btorelimapplies.c.o -c /home/life666/feedback/uid43/src/preprocess/btorelimapplies.c",
+  "file": "/home/life666/feedback/uid43/src/preprocess/btorelimapplies.c",
+  "output": "src/CMakeFiles/boolector.dir/preprocess/btorelimapplies.c.o"
+},
+{
+  "directory": "/home/life666/feedback/uid43/build-test/src",
+  "command": "/usr/bin/cc -DBTOR_HAVE_PTHREADS -DBTOR_HAVE_SIGNALS -DBTOR_USE_CADICAL -DNBTORLOG -DNDEBUG -I/home/life666/feedback/uid43/src -I/home/life666/feedback/uid43/build-test/src -I/home/life666/feedback/uid43/deps/install/include  -std=gnu99 -W -Wall -Wextra -Wredundant-decls -O3 -O3 -DNDEBUG -o CMakeFiles/boolector.dir/preprocess/btorelimslices.c.o -c /home/life666/feedback/uid43/src/preprocess/btorelimslices.c",
+  "file": "/home/life666/feedback/uid43/src/preprocess/btorelimslices.c",
+  "output": "src/CMakeFiles/boolector.dir/preprocess/btorelimslices.c.o"
+},
+{
+  "directory": "/home/life666/feedback/uid43/build-test/src",
+  "command": "/usr/bin/cc -DBTOR_HAVE_PTHREADS -DBTOR_HAVE_SIGNALS -DBTOR_USE_CADICAL -DNBTORLOG -DNDEBUG -I/home/life666/feedback/uid43/src -I/home/life666/feedback/uid43/build-test/src -I/home/life666/feedback/uid43/deps/install/include  -std=gnu99 -W -Wall -Wextra -Wredundant-decls -O3 -O3 -DNDEBUG -o CMakeFiles/boolector.dir/preprocess/btorembed.c.o -c /home/life666/feedback/uid43/src/preprocess/btorembed.c",
+  "file": "/home/life666/feedback/uid43/src/preprocess/btorembed.c",
+  "output": "src/CMakeFiles/boolector.dir/preprocess/btorembed.c.o"
+},
+{
+  "directory": "/home/life666/feedback/uid43/build-test/src",
+  "command": "/usr/bin/cc -DBTOR_HAVE_PTHREADS -DBTOR_HAVE_SIGNALS -DBTOR_USE_CADICAL -DNBTORLOG -DNDEBUG -I/home/life666/feedback/uid43/src -I/home/life666/feedback/uid43/build-test/src -I/home/life666/feedback/uid43/deps/install/include  -std=gnu99 -W -Wall -Wextra -Wredundant-decls -O3 -O3 -DNDEBUG -o CMakeFiles/boolector.dir/preprocess/btorextract.c.o -c /home/life666/feedback/uid43/src/preprocess/btorextract.c",
+  "file": "/home/life666/feedback/uid43/src/preprocess/btorextract.c",
+  "output": "src/CMakeFiles/boolector.dir/preprocess/btorextract.c.o"
+},
+{
+  "directory": "/home/life666/feedback/uid43/build-test/src",
+  "command": "/usr/bin/cc -DBTOR_HAVE_PTHREADS -DBTOR_HAVE_SIGNALS -DBTOR_USE_CADICAL -DNBTORLOG -DNDEBUG -I/home/life666/feedback/uid43/src -I/home/life666/feedback/uid43/build-test/src -I/home/life666/feedback/uid43/deps/install/include  -std=gnu99 -W -Wall -Wextra -Wredundant-decls -O3 -O3 -DNDEBUG -o CMakeFiles/boolector.dir/preprocess/btormerge.c.o -c /home/life666/feedback/uid43/src/preprocess/btormerge.c",
+  "file": "/home/life666/feedback/uid43/src/preprocess/btormerge.c",
+  "output": "src/CMakeFiles/boolector.dir/preprocess/btormerge.c.o"
+},
+{
+  "directory": "/home/life666/feedback/uid43/build-test/src",
+  "command": "/usr/bin/cc -DBTOR_HAVE_PTHREADS -DBTOR_HAVE_SIGNALS -DBTOR_USE_CADICAL -DNBTORLOG -DNDEBUG -I/home/life666/feedback/uid43/src -I/home/life666/feedback/uid43/build-test/src -I/home/life666/feedback/uid43/deps/install/include  -std=gnu99 -W -Wall -Wextra -Wredundant-decls -O3 -O3 -DNDEBUG -o CMakeFiles/boolector.dir/preprocess/btorminiscope.c.o -c /home/life666/feedback/uid43/src/preprocess/btorminiscope.c",
+  "file": "/home/life666/feedback/uid43/src/preprocess/btorminiscope.c",
+  "output": "src/CMakeFiles/boolector.dir/preprocess/btorminiscope.c.o"
+},
+{
+  "directory": "/home/life666/feedback/uid43/build-test/src",
+  "command": "/usr/bin/cc -DBTOR_HAVE_PTHREADS -DBTOR_HAVE_SIGNALS -DBTOR_USE_CADICAL -DNBTORLOG -DNDEBUG -I/home/life666/feedback/uid43/src -I/home/life666/feedback/uid43/build-test/src -I/home/life666/feedback/uid43/deps/install/include  -std=gnu99 -W -Wall -Wextra -Wredundant-decls -O3 -O3 -DNDEBUG -o CMakeFiles/boolector.dir/preprocess/btornormadd.c.o -c /home/life666/feedback/uid43/src/preprocess/btornormadd.c",
+  "file": "/home/life666/feedback/uid43/src/preprocess/btornormadd.c",
+  "output": "src/CMakeFiles/boolector.dir/preprocess/btornormadd.c.o"
+},
+{
+  "directory": "/home/life666/feedback/uid43/build-test/src",
+  "command": "/usr/bin/cc -DBTOR_HAVE_PTHREADS -DBTOR_HAVE_SIGNALS -DBTOR_USE_CADICAL -DNBTORLOG -DNDEBUG -I/home/life666/feedback/uid43/src -I/home/life666/feedback/uid43/build-test/src -I/home/life666/feedback/uid43/deps/install/include  -std=gnu99 -W -Wall -Wextra -Wredundant-decls -O3 -O3 -DNDEBUG -o CMakeFiles/boolector.dir/preprocess/btornormquant.c.o -c /home/life666/feedback/uid43/src/preprocess/btornormquant.c",
+  "file": "/home/life666/feedback/uid43/src/preprocess/btornormquant.c",
+  "output": "src/CMakeFiles/boolector.dir/preprocess/btornormquant.c.o"
+},
+{
+  "directory": "/home/life666/feedback/uid43/build-test/src",
+  "command": "/usr/bin/cc -DBTOR_HAVE_PTHREADS -DBTOR_HAVE_SIGNALS -DBTOR_USE_CADICAL -DNBTORLOG -DNDEBUG -I/home/life666/feedback/uid43/src -I/home/life666/feedback/uid43/build-test/src -I/home/life666/feedback/uid43/deps/install/include  -std=gnu99 -W -Wall -Wextra -Wredundant-decls -O3 -O3 -DNDEBUG -o CMakeFiles/boolector.dir/preprocess/btorpreprocess.c.o -c /home/life666/feedback/uid43/src/preprocess/btorpreprocess.c",
+  "file": "/home/life666/feedback/uid43/src/preprocess/btorpreprocess.c",
+  "output": "src/CMakeFiles/boolector.dir/preprocess/btorpreprocess.c.o"
+},
+{
+  "directory": "/home/life666/feedback/uid43/build-test/src",
+  "command": "/usr/bin/cc -DBTOR_HAVE_PTHREADS -DBTOR_HAVE_SIGNALS -DBTOR_USE_CADICAL -DNBTORLOG -DNDEBUG -I/home/life666/feedback/uid43/src -I/home/life666/feedback/uid43/build-test/src -I/home/life666/feedback/uid43/deps/install/include  -std=gnu99 -W -Wall -Wextra -Wredundant-decls -O3 -O3 -DNDEBUG -o CMakeFiles/boolector.dir/preprocess/btorskel.c.o -c /home/life666/feedback/uid43/src/preprocess/btorskel.c",
+  "file": "/home/life666/feedback/uid43/src/preprocess/btorskel.c",
+  "output": "src/CMakeFiles/boolector.dir/preprocess/btorskel.c.o"
+},
+{
+  "directory": "/home/life666/feedback/uid43/build-test/src",
+  "command": "/usr/bin/cc -DBTOR_HAVE_PTHREADS -DBTOR_HAVE_SIGNALS -DBTOR_USE_CADICAL -DNBTORLOG -DNDEBUG -I/home/life666/feedback/uid43/src -I/home/life666/feedback/uid43/build-test/src -I/home/life666/feedback/uid43/deps/install/include  -std=gnu99 -W -Wall -Wextra -Wredundant-decls -O3 -O3 -DNDEBUG -o CMakeFiles/boolector.dir/preprocess/btorskolemize.c.o -c /home/life666/feedback/uid43/src/preprocess/btorskolemize.c",
+  "file": "/home/life666/feedback/uid43/src/preprocess/btorskolemize.c",
+  "output": "src/CMakeFiles/boolector.dir/preprocess/btorskolemize.c.o"
+},
+{
+  "directory": "/home/life666/feedback/uid43/build-test/src",
+  "command": "/usr/bin/cc -DBTOR_HAVE_PTHREADS -DBTOR_HAVE_SIGNALS -DBTOR_USE_CADICAL -DNBTORLOG -DNDEBUG -I/home/life666/feedback/uid43/src -I/home/life666/feedback/uid43/build-test/src -I/home/life666/feedback/uid43/deps/install/include  -std=gnu99 -W -Wall -Wextra -Wredundant-decls -O3 -O3 -DNDEBUG -o CMakeFiles/boolector.dir/preprocess/btorunconstrained.c.o -c /home/life666/feedback/uid43/src/preprocess/btorunconstrained.c",
+  "file": "/home/life666/feedback/uid43/src/preprocess/btorunconstrained.c",
+  "output": "src/CMakeFiles/boolector.dir/preprocess/btorunconstrained.c.o"
+},
+{
+  "directory": "/home/life666/feedback/uid43/build-test/src",
+  "command": "/usr/bin/cc -DBTOR_HAVE_PTHREADS -DBTOR_HAVE_SIGNALS -DBTOR_USE_CADICAL -DNBTORLOG -DNDEBUG -I/home/life666/feedback/uid43/src -I/home/life666/feedback/uid43/build-test/src -I/home/life666/feedback/uid43/deps/install/include  -std=gnu99 -W -Wall -Wextra -Wredundant-decls -O3 -O3 -DNDEBUG -o CMakeFiles/boolector.dir/preprocess/btorvarsubst.c.o -c /home/life666/feedback/uid43/src/preprocess/btorvarsubst.c",
+  "file": "/home/life666/feedback/uid43/src/preprocess/btorvarsubst.c",
+  "output": "src/CMakeFiles/boolector.dir/preprocess/btorvarsubst.c.o"
+},
+{
+  "directory": "/home/life666/feedback/uid43/build-test/src",
+  "command": "/usr/bin/cc -DBTOR_HAVE_PTHREADS -DBTOR_HAVE_SIGNALS -DBTOR_USE_CADICAL -DNBTORLOG -DNDEBUG -I/home/life666/feedback/uid43/src -I/home/life666/feedback/uid43/build-test/src -I/home/life666/feedback/uid43/deps/install/include  -std=gnu99 -W -Wall -Wextra -Wredundant-decls -O3 -O3 -DNDEBUG -o CMakeFiles/boolector.dir/sat/btorcadical.c.o -c /home/life666/feedback/uid43/src/sat/btorcadical.c",
+  "file": "/home/life666/feedback/uid43/src/sat/btorcadical.c",
+  "output": "src/CMakeFiles/boolector.dir/sat/btorcadical.c.o"
+},
+{
+  "directory": "/home/life666/feedback/uid43/build-test/src",
+  "command": "/usr/bin/c++ -DBTOR_HAVE_PTHREADS -DBTOR_HAVE_SIGNALS -DBTOR_USE_CADICAL -DNBTORLOG -DNDEBUG -I/home/life666/feedback/uid43/src -I/home/life666/feedback/uid43/build-test/src -I/home/life666/feedback/uid43/deps/install/include  -std=gnu++11 -W -Wall -Wextra -Wredundant-decls -O3 -O3 -DNDEBUG -o CMakeFiles/boolector.dir/sat/btorcms.cc.o -c /home/life666/feedback/uid43/src/sat/btorcms.cc",
+  "file": "/home/life666/feedback/uid43/src/sat/btorcms.cc",
+  "output": "src/CMakeFiles/boolector.dir/sat/btorcms.cc.o"
+},
+{
+  "directory": "/home/life666/feedback/uid43/build-test/src",
+  "command": "/usr/bin/cc -DBTOR_HAVE_PTHREADS -DBTOR_HAVE_SIGNALS -DBTOR_USE_CADICAL -DNBTORLOG -DNDEBUG -I/home/life666/feedback/uid43/src -I/home/life666/feedback/uid43/build-test/src -I/home/life666/feedback/uid43/deps/install/include  -std=gnu99 -W -Wall -Wextra -Wredundant-decls -O3 -O3 -DNDEBUG -o CMakeFiles/boolector.dir/sat/btorlgl.c.o -c /home/life666/feedback/uid43/src/sat/btorlgl.c",
+  "file": "/home/life666/feedback/uid43/src/sat/btorlgl.c",
+  "output": "src/CMakeFiles/boolector.dir/sat/btorlgl.c.o"
+},
+{
+  "directory": "/home/life666/feedback/uid43/build-test/src",
+  "command": "/usr/bin/c++ -DBTOR_HAVE_PTHREADS -DBTOR_HAVE_SIGNALS -DBTOR_USE_CADICAL -DNBTORLOG -DNDEBUG -I/home/life666/feedback/uid43/src -I/home/life666/feedback/uid43/build-test/src -I/home/life666/feedback/uid43/deps/install/include  -std=gnu++11 -W -Wall -Wextra -Wredundant-decls -O3 -O3 -DNDEBUG -o CMakeFiles/boolector.dir/sat/btorminisat.cc.o -c /home/life666/feedback/uid43/src/sat/btorminisat.cc",
+  "file": "/home/life666/feedback/uid43/src/sat/btorminisat.cc",
+  "output": "src/CMakeFiles/boolector.dir/sat/btorminisat.cc.o"
+},
+{
+  "directory": "/home/life666/feedback/uid43/build-test/src",
+  "command": "/usr/bin/cc -DBTOR_HAVE_PTHREADS -DBTOR_HAVE_SIGNALS -DBTOR_USE_CADICAL -DNBTORLOG -DNDEBUG -I/home/life666/feedback/uid43/src -I/home/life666/feedback/uid43/build-test/src -I/home/life666/feedback/uid43/deps/install/include  -std=gnu99 -W -Wall -Wextra -Wredundant-decls -O3 -O3 -DNDEBUG -o CMakeFiles/boolector.dir/sat/btorpicosat.c.o -c /home/life666/feedback/uid43/src/sat/btorpicosat.c",
+  "file": "/home/life666/feedback/uid43/src/sat/btorpicosat.c",
+  "output": "src/CMakeFiles/boolector.dir/sat/btorpicosat.c.o"
+},
+{
+  "directory": "/home/life666/feedback/uid43/build-test/src",
+  "command": "/usr/bin/cc -DBTOR_HAVE_PTHREADS -DBTOR_HAVE_SIGNALS -DBTOR_USE_CADICAL -DNBTORLOG -DNDEBUG -I/home/life666/feedback/uid43/src -I/home/life666/feedback/uid43/build-test/src -I/home/life666/feedback/uid43/deps/install/include  -std=gnu99 -W -Wall -Wextra -Wredundant-decls -O3 -O3 -DNDEBUG -o CMakeFiles/boolector.dir/utils/boolectornodemap.c.o -c /home/life666/feedback/uid43/src/utils/boolectornodemap.c",
+  "file": "/home/life666/feedback/uid43/src/utils/boolectornodemap.c",
+  "output": "src/CMakeFiles/boolector.dir/utils/boolectornodemap.c.o"
+},
+{
+  "directory": "/home/life666/feedback/uid43/build-test/src",
+  "command": "/usr/bin/cc -DBTOR_HAVE_PTHREADS -DBTOR_HAVE_SIGNALS -DBTOR_USE_CADICAL -DNBTORLOG -DNDEBUG -I/home/life666/feedback/uid43/src -I/home/life666/feedback/uid43/build-test/src -I/home/life666/feedback/uid43/deps/install/include  -std=gnu99 -W -Wall -Wextra -Wredundant-decls -O3 -O3 -DNDEBUG -o CMakeFiles/boolector.dir/utils/btoraigmap.c.o -c /home/life666/feedback/uid43/src/utils/btoraigmap.c",
+  "file": "/home/life666/feedback/uid43/src/utils/btoraigmap.c",
+  "output": "src/CMakeFiles/boolector.dir/utils/btoraigmap.c.o"
+},
+{
+  "directory": "/home/life666/feedback/uid43/build-test/src",
+  "command": "/usr/bin/cc -DBTOR_HAVE_PTHREADS -DBTOR_HAVE_SIGNALS -DBTOR_USE_CADICAL -DNBTORLOG -DNDEBUG -I/home/life666/feedback/uid43/src -I/home/life666/feedback/uid43/build-test/src -I/home/life666/feedback/uid43/deps/install/include  -std=gnu99 -W -Wall -Wextra -Wredundant-decls -O3 -O3 -DNDEBUG -o CMakeFiles/boolector.dir/utils/btorhashint.c.o -c /home/life666/feedback/uid43/src/utils/btorhashint.c",
+  "file": "/home/life666/feedback/uid43/src/utils/btorhashint.c",
+  "output": "src/CMakeFiles/boolector.dir/utils/btorhashint.c.o"
+},
+{
+  "directory": "/home/life666/feedback/uid43/build-test/src",
+  "command": "/usr/bin/cc -DBTOR_HAVE_PTHREADS -DBTOR_HAVE_SIGNALS -DBTOR_USE_CADICAL -DNBTORLOG -DNDEBUG -I/home/life666/feedback/uid43/src -I/home/life666/feedback/uid43/build-test/src -I/home/life666/feedback/uid43/deps/install/include  -std=gnu99 -W -Wall -Wextra -Wredundant-decls -O3 -O3 -DNDEBUG -o CMakeFiles/boolector.dir/utils/btorhashptr.c.o -c /home/life666/feedback/uid43/src/utils/btorhashptr.c",
+  "file": "/home/life666/feedback/uid43/src/utils/btorhashptr.c",
+  "output": "src/CMakeFiles/boolector.dir/utils/btorhashptr.c.o"
+},
+{
+  "directory": "/home/life666/feedback/uid43/build-test/src",
+  "command": "/usr/bin/cc -DBTOR_HAVE_PTHREADS -DBTOR_HAVE_SIGNALS -DBTOR_USE_CADICAL -DNBTORLOG -DNDEBUG -I/home/life666/feedback/uid43/src -I/home/life666/feedback/uid43/build-test/src -I/home/life666/feedback/uid43/deps/install/include  -std=gnu99 -W -Wall -Wextra -Wredundant-decls -O3 -O3 -DNDEBUG -o CMakeFiles/boolector.dir/utils/btormem.c.o -c /home/life666/feedback/uid43/src/utils/btormem.c",
+  "file": "/home/life666/feedback/uid43/src/utils/btormem.c",
+  "output": "src/CMakeFiles/boolector.dir/utils/btormem.c.o"
+},
+{
+  "directory": "/home/life666/feedback/uid43/build-test/src",
+  "command": "/usr/bin/cc -DBTOR_HAVE_PTHREADS -DBTOR_HAVE_SIGNALS -DBTOR_USE_CADICAL -DNBTORLOG -DNDEBUG -I/home/life666/feedback/uid43/src -I/home/life666/feedback/uid43/build-test/src -I/home/life666/feedback/uid43/deps/install/include  -std=gnu99 -W -Wall -Wextra -Wredundant-decls -O3 -O3 -DNDEBUG -o CMakeFiles/boolector.dir/utils/btornodeiter.c.o -c /home/life666/feedback/uid43/src/utils/btornodeiter.c",
+  "file": "/home/life666/feedback/uid43/src/utils/btornodeiter.c",
+  "output": "src/CMakeFiles/boolector.dir/utils/btornodeiter.c.o"
+},
+{
+  "directory": "/home/life666/feedback/uid43/build-test/src",
+  "command": "/usr/bin/cc -DBTOR_HAVE_PTHREADS -DBTOR_HAVE_SIGNALS -DBTOR_USE_CADICAL -DNBTORLOG -DNDEBUG -I/home/life666/feedback/uid43/src -I/home/life666/feedback/uid43/build-test/src -I/home/life666/feedback/uid43/deps/install/include  -std=gnu99 -W -Wall -Wextra -Wredundant-decls -O3 -O3 -DNDEBUG -o CMakeFiles/boolector.dir/utils/btornodemap.c.o -c /home/life666/feedback/uid43/src/utils/btornodemap.c",
+  "file": "/home/life666/feedback/uid43/src/utils/btornodemap.c",
+  "output": "src/CMakeFiles/boolector.dir/utils/btornodemap.c.o"
+},
+{
+  "directory": "/home/life666/feedback/uid43/build-test/src",
+  "command": "/usr/bin/cc -DBTOR_HAVE_PTHREADS -DBTOR_HAVE_SIGNALS -DBTOR_USE_CADICAL -DNBTORLOG -DNDEBUG -I/home/life666/feedback/uid43/src -I/home/life666/feedback/uid43/build-test/src -I/home/life666/feedback/uid43/deps/install/include  -std=gnu99 -W -Wall -Wextra -Wredundant-decls -O3 -O3 -DNDEBUG -o CMakeFiles/boolector.dir/utils/btoroptparse.c.o -c /home/life666/feedback/uid43/src/utils/btoroptparse.c",
+  "file": "/home/life666/feedback/uid43/src/utils/btoroptparse.c",
+  "output": "src/CMakeFiles/boolector.dir/utils/btoroptparse.c.o"
+},
+{
+  "directory": "/home/life666/feedback/uid43/build-test/src",
+  "command": "/usr/bin/cc -DBTOR_HAVE_PTHREADS -DBTOR_HAVE_SIGNALS -DBTOR_USE_CADICAL -DNBTORLOG -DNDEBUG -I/home/life666/feedback/uid43/src -I/home/life666/feedback/uid43/build-test/src -I/home/life666/feedback/uid43/deps/install/include  -std=gnu99 -W -Wall -Wextra -Wredundant-decls -O3 -O3 -DNDEBUG -o CMakeFiles/boolector.dir/utils/btorpartgen.c.o -c /home/life666/feedback/uid43/src/utils/btorpartgen.c",
+  "file": "/home/life666/feedback/uid43/src/utils/btorpartgen.c",
+  "output": "src/CMakeFiles/boolector.dir/utils/btorpartgen.c.o"
+},
+{
+  "directory": "/home/life666/feedback/uid43/build-test/src",
+  "command": "/usr/bin/cc -DBTOR_HAVE_PTHREADS -DBTOR_HAVE_SIGNALS -DBTOR_USE_CADICAL -DNBTORLOG -DNDEBUG -I/home/life666/feedback/uid43/src -I/home/life666/feedback/uid43/build-test/src -I/home/life666/feedback/uid43/deps/install/include  -std=gnu99 -W -Wall -Wextra -Wredundant-decls -O3 -O3 -DNDEBUG -o CMakeFiles/boolector.dir/utils/btorrng.c.o -c /home/life666/feedback/uid43/src/utils/btorrng.c",
+  "file": "/home/life666/feedback/uid43/src/utils/btorrng.c",
+  "output": "src/CMakeFiles/boolector.dir/utils/btorrng.c.o"
+},
+{
+  "directory": "/home/life666/feedback/uid43/build-test/src",
+  "command": "/usr/bin/cc -DBTOR_HAVE_PTHREADS -DBTOR_HAVE_SIGNALS -DBTOR_USE_CADICAL -DNBTORLOG -DNDEBUG -I/home/life666/feedback/uid43/src -I/home/life666/feedback/uid43/build-test/src -I/home/life666/feedback/uid43/deps/install/include  -std=gnu99 -W -Wall -Wextra -Wredundant-decls -O3 -O3 -DNDEBUG -o CMakeFiles/boolector.dir/utils/btorunionfind.c.o -c /home/life666/feedback/uid43/src/utils/btorunionfind.c",
+  "file": "/home/life666/feedback/uid43/src/utils/btorunionfind.c",
+  "output": "src/CMakeFiles/boolector.dir/utils/btorunionfind.c.o"
+},
+{
+  "directory": "/home/life666/feedback/uid43/build-test/src",
+  "command": "/usr/bin/cc -DBTOR_HAVE_PTHREADS -DBTOR_HAVE_SIGNALS -DBTOR_USE_CADICAL -DNBTORLOG -DNDEBUG -I/home/life666/feedback/uid43/src -I/home/life666/feedback/uid43/build-test/src -I/home/life666/feedback/uid43/deps/install/include  -std=gnu99 -W -Wall -Wextra -Wredundant-decls -O3 -O3 -DNDEBUG -o CMakeFiles/boolector.dir/utils/btorutil.c.o -c /home/life666/feedback/uid43/src/utils/btorutil.c",
+  "file": "/home/life666/feedback/uid43/src/utils/btorutil.c",
+  "output": "src/CMakeFiles/boolector.dir/utils/btorutil.c.o"
+},
+{
+  "directory": "/home/life666/feedback/uid43/build-test/src",
+  "command": "/usr/bin/cc -DBTOR_HAVE_PTHREADS -DBTOR_HAVE_SIGNALS -DBTOR_USE_CADICAL -DNBTORLOG -DNDEBUG -I/home/life666/feedback/uid43/src -I/home/life666/feedback/uid43/build-test/src  -std=gnu99 -W -Wall -Wextra -Wredundant-decls -O3 -O3 -DNDEBUG -o CMakeFiles/boolector-bin.dir/boolectormain.c.o -c /home/life666/feedback/uid43/src/boolectormain.c",
+  "file": "/home/life666/feedback/uid43/src/boolectormain.c",
+  "output": "src/CMakeFiles/boolector-bin.dir/boolectormain.c.o"
+},
+{
+  "directory": "/home/life666/feedback/uid43/build-test/src",
+  "command": "/usr/bin/cc -DBTOR_HAVE_PTHREADS -DBTOR_HAVE_SIGNALS -DBTOR_USE_CADICAL -DNBTORLOG -DNDEBUG -I/home/life666/feedback/uid43/src -I/home/life666/feedback/uid43/build-test/src  -std=gnu99 -W -Wall -Wextra -Wredundant-decls -O3 -O3 -DNDEBUG -o CMakeFiles/boolector-bin.dir/btormain.c.o -c /home/life666/feedback/uid43/src/btormain.c",
+  "file": "/home/life666/feedback/uid43/src/btormain.c",
+  "output": "src/CMakeFiles/boolector-bin.dir/btormain.c.o"
+},
+{
+  "directory": "/home/life666/feedback/uid43/build-test/src",
+  "command": "/usr/bin/cc -DBTOR_HAVE_PTHREADS -DBTOR_HAVE_SIGNALS -DBTOR_USE_CADICAL -DNBTORLOG -DNDEBUG -I/home/life666/feedback/uid43/src -I/home/life666/feedback/uid43/build-test/src -I/home/life666/feedback/uid43/deps/install/include  -std=gnu99 -W -Wall -Wextra -Wredundant-decls -O3 -O3 -DNDEBUG -o CMakeFiles/btormc.dir/btormcmain.c.o -c /home/life666/feedback/uid43/src/btormcmain.c",
+  "file": "/home/life666/feedback/uid43/src/btormcmain.c",
+  "output": "src/CMakeFiles/btormc.dir/btormcmain.c.o"
+},
+{
+  "directory": "/home/life666/feedback/uid43/build-test/src",
+  "command": "/usr/bin/cc -DBTOR_HAVE_PTHREADS -DBTOR_HAVE_SIGNALS -DBTOR_USE_CADICAL -DNBTORLOG -DNDEBUG -I/home/life666/feedback/uid43/src -I/home/life666/feedback/uid43/build-test/src  -std=gnu99 -W -Wall -Wextra -Wredundant-decls -O3 -O3 -DNDEBUG -o CMakeFiles/btormbt.dir/btormbt.c.o -c /home/life666/feedback/uid43/src/btormbt.c",
+  "file": "/home/life666/feedback/uid43/src/btormbt.c",
+  "output": "src/CMakeFiles/btormbt.dir/btormbt.c.o"
+},
+{
+  "directory": "/home/life666/feedback/uid43/build-test/src",
+  "command": "/usr/bin/cc -DBTOR_HAVE_PTHREADS -DBTOR_HAVE_SIGNALS -DBTOR_USE_CADICAL -DNBTORLOG -DNDEBUG -I/home/life666/feedback/uid43/src -I/home/life666/feedback/uid43/build-test/src  -std=gnu99 -W -Wall -Wextra -Wredundant-decls -O3 -O3 -DNDEBUG -o CMakeFiles/btoruntrace.dir/btoruntrace.c.o -c /home/life666/feedback/uid43/src/btoruntrace.c",
+  "file": "/home/life666/feedback/uid43/src/btoruntrace.c",
+  "output": "src/CMakeFiles/btoruntrace.dir/btoruntrace.c.o"
+},
+{
+  "directory": "/home/life666/feedback/uid43/build-test/src",
+  "command": "/usr/bin/c++ -DBTOR_HAVE_PTHREADS -DBTOR_HAVE_SIGNALS -DBTOR_USE_CADICAL -DNBTORLOG -DNDEBUG -I/home/life666/feedback/uid43/src -I/home/life666/feedback/uid43/build-test/src  -std=gnu++11 -W -Wall -Wextra -Wredundant-decls -O3 -O3 -DNDEBUG -o CMakeFiles/btorimc.dir/btoribv.cc.o -c /home/life666/feedback/uid43/src/btoribv.cc",
+  "file": "/home/life666/feedback/uid43/src/btoribv.cc",
+  "output": "src/CMakeFiles/btorimc.dir/btoribv.cc.o"
+},
+{
+  "directory": "/home/life666/feedback/uid43/build-test/src",
+  "command": "/usr/bin/c++ -DBTOR_HAVE_PTHREADS -DBTOR_HAVE_SIGNALS -DBTOR_USE_CADICAL -DNBTORLOG -DNDEBUG -I/home/life666/feedback/uid43/src -I/home/life666/feedback/uid43/build-test/src  -std=gnu++11 -W -Wall -Wextra -Wredundant-decls -O3 -O3 -DNDEBUG -o CMakeFiles/btorimc.dir/btorimc.cc.o -c /home/life666/feedback/uid43/src/btorimc.cc",
+  "file": "/home/life666/feedback/uid43/src/btorimc.cc",
+  "output": "src/CMakeFiles/btorimc.dir/btorimc.cc.o"
+},
+{
+  "directory": "/home/life666/feedback/uid43/build-test/test",
+  "command": "/usr/bin/c++ -DBTOR_HAVE_PTHREADS -DBTOR_HAVE_SIGNALS -DBTOR_USE_CADICAL -DNBTORLOG -DNDEBUG -I/home/life666/feedback/uid43/src -I/home/life666/feedback/uid43/build-test/src -I/home/life666/feedback/uid43/test/new_test -isystem /home/life666/feedback/uid43/build-test/deps/include  -std=gnu++11 -W -Wall -Wextra -Wredundant-decls -O3 -O3 -DNDEBUG -std=gnu++14 -o CMakeFiles/testaig.dir/test_aig.cpp.o -c /home/life666/feedback/uid43/test/test_aig.cpp",
+  "file": "/home/life666/feedback/uid43/test/test_aig.cpp",
+  "output": "test/CMakeFiles/testaig.dir/test_aig.cpp.o"
+},
+{
+  "directory": "/home/life666/feedback/uid43/build-test/test",
+  "command": "/usr/bin/c++ -DBTOR_HAVE_PTHREADS -DBTOR_HAVE_SIGNALS -DBTOR_USE_CADICAL -DNBTORLOG -DNDEBUG -I/home/life666/feedback/uid43/src -I/home/life666/feedback/uid43/build-test/src -I/home/life666/feedback/uid43/test/new_test -isystem /home/life666/feedback/uid43/build-test/deps/include  -std=gnu++11 -W -Wall -Wextra -Wredundant-decls -O3 -O3 -DNDEBUG -std=gnu++14 -o CMakeFiles/testaigvec.dir/test_aigvec.cpp.o -c /home/life666/feedback/uid43/test/test_aigvec.cpp",
+  "file": "/home/life666/feedback/uid43/test/test_aigvec.cpp",
+  "output": "test/CMakeFiles/testaigvec.dir/test_aigvec.cpp.o"
+},
+{
+  "directory": "/home/life666/feedback/uid43/build-test/test",
+  "command": "/usr/bin/c++ -DBTOR_HAVE_PTHREADS -DBTOR_HAVE_SIGNALS -DBTOR_USE_CADICAL -DNBTORLOG -DNDEBUG -I/home/life666/feedback/uid43/src -I/home/life666/feedback/uid43/build-test/src -I/home/life666/feedback/uid43/test/new_test -isystem /home/life666/feedback/uid43/build-test/deps/include  -std=gnu++11 -W -Wall -Wextra -Wredundant-decls -O3 -O3 -DNDEBUG -std=gnu++14 -o CMakeFiles/testarithmetic.dir/test_arithmetic.cpp.o -c /home/life666/feedback/uid43/test/test_arithmetic.cpp",
+  "file": "/home/life666/feedback/uid43/test/test_arithmetic.cpp",
+  "output": "test/CMakeFiles/testarithmetic.dir/test_arithmetic.cpp.o"
+},
+{
+  "directory": "/home/life666/feedback/uid43/build-test/test",
+  "command": "/usr/bin/c++ -DBTOR_HAVE_PTHREADS -DBTOR_HAVE_SIGNALS -DBTOR_USE_CADICAL -DNBTORLOG -DNDEBUG -I/home/life666/feedback/uid43/src -I/home/life666/feedback/uid43/build-test/src -I/home/life666/feedback/uid43/test/new_test -isystem /home/life666/feedback/uid43/build-test/deps/include  -std=gnu++11 -W -Wall -Wextra -Wredundant-decls -O3 -O3 -DNDEBUG -std=gnu++14 -o CMakeFiles/testboolectornodemap.dir/test_boolectornodemap.cpp.o -c /home/life666/feedback/uid43/test/test_boolectornodemap.cpp",
+  "file": "/home/life666/feedback/uid43/test/test_boolectornodemap.cpp",
+  "output": "test/CMakeFiles/testboolectornodemap.dir/test_boolectornodemap.cpp.o"
+},
+{
+  "directory": "/home/life666/feedback/uid43/build-test/test",
+  "command": "/usr/bin/c++ -DBTOR_HAVE_PTHREADS -DBTOR_HAVE_SIGNALS -DBTOR_USE_CADICAL -DNBTORLOG -DNDEBUG -I/home/life666/feedback/uid43/src -I/home/life666/feedback/uid43/build-test/src -I/home/life666/feedback/uid43/test/new_test -isystem /home/life666/feedback/uid43/build-test/deps/include  -std=gnu++11 -W -Wall -Wextra -Wredundant-decls -O3 -O3 -DNDEBUG -std=gnu++14 -o CMakeFiles/testbv.dir/test_bv.cpp.o -c /home/life666/feedback/uid43/test/test_bv.cpp",
+  "file": "/home/life666/feedback/uid43/test/test_bv.cpp",
+  "output": "test/CMakeFiles/testbv.dir/test_bv.cpp.o"
+},
+{
+  "directory": "/home/life666/feedback/uid43/build-test/test",
+  "command": "/usr/bin/c++ -DBTOR_HAVE_PTHREADS -DBTOR_HAVE_SIGNALS -DBTOR_USE_CADICAL -DNBTORLOG -DNDEBUG -I/home/life666/feedback/uid43/src -I/home/life666/feedback/uid43/build-test/src -I/home/life666/feedback/uid43/test/new_test -isystem /home/life666/feedback/uid43/build-test/deps/include  -std=gnu++11 -W -Wall -Wextra -Wredundant-decls -O3 -O3 -DNDEBUG -std=gnu++14 -o CMakeFiles/testcomp.dir/test_comp.cpp.o -c /home/life666/feedback/uid43/test/test_comp.cpp",
+  "file": "/home/life666/feedback/uid43/test/test_comp.cpp",
+  "output": "test/CMakeFiles/testcomp.dir/test_comp.cpp.o"
+},
+{
+  "directory": "/home/life666/feedback/uid43/build-test/test",
+  "command": "/usr/bin/c++ -DBTOR_HAVE_PTHREADS -DBTOR_HAVE_SIGNALS -DBTOR_USE_CADICAL -DNBTORLOG -DNDEBUG -I/home/life666/feedback/uid43/src -I/home/life666/feedback/uid43/build-test/src -I/home/life666/feedback/uid43/test/new_test -isystem /home/life666/feedback/uid43/build-test/deps/include  -std=gnu++11 -W -Wall -Wextra -Wredundant-decls -O3 -O3 -DNDEBUG -std=gnu++14 -o CMakeFiles/testexp.dir/test_exp.cpp.o -c /home/life666/feedback/uid43/test/test_exp.cpp",
+  "file": "/home/life666/feedback/uid43/test/test_exp.cpp",
+  "output": "test/CMakeFiles/testexp.dir/test_exp.cpp.o"
+},
+{
+  "directory": "/home/life666/feedback/uid43/build-test/test",
+  "command": "/usr/bin/c++ -DBTOR_HAVE_PTHREADS -DBTOR_HAVE_SIGNALS -DBTOR_USE_CADICAL -DNBTORLOG -DNDEBUG -I/home/life666/feedback/uid43/src -I/home/life666/feedback/uid43/build-test/src -I/home/life666/feedback/uid43/test/new_test -isystem /home/life666/feedback/uid43/build-test/deps/include  -std=gnu++11 -W -Wall -Wextra -Wredundant-decls -O3 -O3 -DNDEBUG -std=gnu++14 -o CMakeFiles/testhash.dir/test_hash.cpp.o -c /home/life666/feedback/uid43/test/test_hash.cpp",
+  "file": "/home/life666/feedback/uid43/test/test_hash.cpp",
+  "output": "test/CMakeFiles/testhash.dir/test_hash.cpp.o"
+},
+{
+  "directory": "/home/life666/feedback/uid43/build-test/test",
+  "command": "/usr/bin/c++ -DBTOR_HAVE_PTHREADS -DBTOR_HAVE_SIGNALS -DBTOR_USE_CADICAL -DNBTORLOG -DNDEBUG -I/home/life666/feedback/uid43/src -I/home/life666/feedback/uid43/build-test/src -I/home/life666/feedback/uid43/test/new_test -isystem /home/life666/feedback/uid43/build-test/deps/include  -std=gnu++11 -W -Wall -Wextra -Wredundant-decls -O3 -O3 -DNDEBUG -std=gnu++14 -o CMakeFiles/testinc.dir/test_inc.cpp.o -c /home/life666/feedback/uid43/test/test_inc.cpp",
+  "file": "/home/life666/feedback/uid43/test/test_inc.cpp",
+  "output": "test/CMakeFiles/testinc.dir/test_inc.cpp.o"
+},
+{
+  "directory": "/home/life666/feedback/uid43/build-test/test",
+  "command": "/usr/bin/c++ -DBTOR_HAVE_PTHREADS -DBTOR_HAVE_SIGNALS -DBTOR_USE_CADICAL -DNBTORLOG -DNDEBUG -I/home/life666/feedback/uid43/src -I/home/life666/feedback/uid43/build-test/src -I/home/life666/feedback/uid43/test/new_test -isystem /home/life666/feedback/uid43/build-test/deps/include  -std=gnu++11 -W -Wall -Wextra -Wredundant-decls -O3 -O3 -DNDEBUG -std=gnu++14 -o CMakeFiles/testinthash.dir/test_inthash.cpp.o -c /home/life666/feedback/uid43/test/test_inthash.cpp",
+  "file": "/home/life666/feedback/uid43/test/test_inthash.cpp",
+  "output": "test/CMakeFiles/testinthash.dir/test_inthash.cpp.o"
+},
+{
+  "directory": "/home/life666/feedback/uid43/build-test/test",
+  "command": "/usr/bin/c++ -DBTOR_HAVE_PTHREADS -DBTOR_HAVE_SIGNALS -DBTOR_USE_CADICAL -DNBTORLOG -DNDEBUG -I/home/life666/feedback/uid43/src -I/home/life666/feedback/uid43/build-test/src -I/home/life666/feedback/uid43/test/new_test -isystem /home/life666/feedback/uid43/build-test/deps/include  -std=gnu++11 -W -Wall -Wextra -Wredundant-decls -O3 -O3 -DNDEBUG -std=gnu++14 -o CMakeFiles/testinthashmap.dir/test_inthashmap.cpp.o -c /home/life666/feedback/uid43/test/test_inthashmap.cpp",
+  "file": "/home/life666/feedback/uid43/test/test_inthashmap.cpp",
+  "output": "test/CMakeFiles/testinthashmap.dir/test_inthashmap.cpp.o"
+},
+{
+  "directory": "/home/life666/feedback/uid43/build-test/test",
+  "command": "/usr/bin/c++ -DBTOR_HAVE_PTHREADS -DBTOR_HAVE_SIGNALS -DBTOR_USE_CADICAL -DNBTORLOG -DNDEBUG -I/home/life666/feedback/uid43/src -I/home/life666/feedback/uid43/build-test/src -I/home/life666/feedback/uid43/test/new_test -isystem /home/life666/feedback/uid43/build-test/deps/include  -std=gnu++11 -W -Wall -Wextra -Wredundant-decls -O3 -O3 -DNDEBUG -std=gnu++14 -o CMakeFiles/testlambda.dir/test_lambda.cpp.o -c /home/life666/feedback/uid43/test/test_lambda.cpp",
+  "file": "/home/life666/feedback/uid43/test/test_lambda.cpp",
+  "output": "test/CMakeFiles/testlambda.dir/test_lambda.cpp.o"
+},
+{
+  "directory": "/home/life666/feedback/uid43/build-test/test",
+  "command": "/usr/bin/c++ -DBTOR_HAVE_PTHREADS -DBTOR_HAVE_SIGNALS -DBTOR_USE_CADICAL -DNBTORLOG -DNDEBUG -I/home/life666/feedback/uid43/src -I/home/life666/feedback/uid43/build-test/src -I/home/life666/feedback/uid43/test/new_test -isystem /home/life666/feedback/uid43/build-test/deps/include  -std=gnu++11 -W -Wall -Wextra -Wredundant-decls -O3 -O3 -DNDEBUG -std=gnu++14 -o CMakeFiles/testlogic.dir/test_logic.cpp.o -c /home/life666/feedback/uid43/test/test_logic.cpp",
+  "file": "/home/life666/feedback/uid43/test/test_logic.cpp",
+  "output": "test/CMakeFiles/testlogic.dir/test_logic.cpp.o"
+},
+{
+  "directory": "/home/life666/feedback/uid43/build-test/test",
+  "command": "/usr/bin/c++ -DBTOR_HAVE_PTHREADS -DBTOR_HAVE_SIGNALS -DBTOR_USE_CADICAL -DNBTORLOG -DNDEBUG -I/home/life666/feedback/uid43/src -I/home/life666/feedback/uid43/build-test/src -I/home/life666/feedback/uid43/test/new_test -isystem /home/life666/feedback/uid43/build-test/deps/include  -std=gnu++11 -W -Wall -Wextra -Wredundant-decls -O3 -O3 -DNDEBUG -std=gnu++14 -o CMakeFiles/testmc.dir/test_mc.cpp.o -c /home/life666/feedback/uid43/test/test_mc.cpp",
+  "file": "/home/life666/feedback/uid43/test/test_mc.cpp",
+  "output": "test/CMakeFiles/testmc.dir/test_mc.cpp.o"
+},
+{
+  "directory": "/home/life666/feedback/uid43/build-test/test",
+  "command": "/usr/bin/c++ -DBTOR_HAVE_PTHREADS -DBTOR_HAVE_SIGNALS -DBTOR_USE_CADICAL -DNBTORLOG -DNDEBUG -I/home/life666/feedback/uid43/src -I/home/life666/feedback/uid43/build-test/src -I/home/life666/feedback/uid43/test/new_test -isystem /home/life666/feedback/uid43/build-test/deps/include  -std=gnu++11 -W -Wall -Wextra -Wredundant-decls -O3 -O3 -DNDEBUG -std=gnu++14 -o CMakeFiles/testmem.dir/test_mem.cpp.o -c /home/life666/feedback/uid43/test/test_mem.cpp",
+  "file": "/home/life666/feedback/uid43/test/test_mem.cpp",
+  "output": "test/CMakeFiles/testmem.dir/test_mem.cpp.o"
+},
+{
+  "directory": "/home/life666/feedback/uid43/build-test/test",
+  "command": "/usr/bin/c++ -DBTOR_HAVE_PTHREADS -DBTOR_HAVE_SIGNALS -DBTOR_USE_CADICAL -DNBTORLOG -DNDEBUG -I/home/life666/feedback/uid43/src -I/home/life666/feedback/uid43/build-test/src -I/home/life666/feedback/uid43/test/new_test -isystem /home/life666/feedback/uid43/build-test/deps/include  -std=gnu++11 -W -Wall -Wextra -Wredundant-decls -O3 -O3 -DNDEBUG -std=gnu++14 -o CMakeFiles/testmisc.dir/test_misc.cpp.o -c /home/life666/feedback/uid43/test/test_misc.cpp",
+  "file": "/home/life666/feedback/uid43/test/test_misc.cpp",
+  "output": "test/CMakeFiles/testmisc.dir/test_misc.cpp.o"
+},
+{
+  "directory": "/home/life666/feedback/uid43/build-test/test",
+  "command": "/usr/bin/c++ -DBTOR_HAVE_PTHREADS -DBTOR_HAVE_SIGNALS -DBTOR_USE_CADICAL -DNBTORLOG -DNDEBUG -I/home/life666/feedback/uid43/src -I/home/life666/feedback/uid43/build-test/src -I/home/life666/feedback/uid43/test/new_test -isystem /home/life666/feedback/uid43/build-test/deps/include  -std=gnu++11 -W -Wall -Wextra -Wredundant-decls -O3 -O3 -DNDEBUG -std=gnu++14 -o CMakeFiles/testmodelgen.dir/test_modelgen.cpp.o -c /home/life666/feedback/uid43/test/test_modelgen.cpp",
+  "file": "/home/life666/feedback/uid43/test/test_modelgen.cpp",
+  "output": "test/CMakeFiles/testmodelgen.dir/test_modelgen.cpp.o"
+},
+{
+  "directory": "/home/life666/feedback/uid43/build-test/test",
+  "command": "/usr/bin/c++ -DBTOR_HAVE_PTHREADS -DBTOR_HAVE_SIGNALS -DBTOR_USE_CADICAL -DNBTORLOG -DNDEBUG -I/home/life666/feedback/uid43/src -I/home/life666/feedback/uid43/build-test/src -I/home/life666/feedback/uid43/test/new_test -isystem /home/life666/feedback/uid43/build-test/deps/include  -std=gnu++11 -W -Wall -Wextra -Wredundant-decls -O3 -O3 -DNDEBUG -std=gnu++14 -o CMakeFiles/testmodelgensmt2.dir/test_modelgensmt2.cpp.o -c /home/life666/feedback/uid43/test/test_modelgensmt2.cpp",
+  "file": "/home/life666/feedback/uid43/test/test_modelgensmt2.cpp",
+  "output": "test/CMakeFiles/testmodelgensmt2.dir/test_modelgensmt2.cpp.o"
+},
+{
+  "directory": "/home/life666/feedback/uid43/build-test/test",
+  "command": "/usr/bin/c++ -DBTOR_HAVE_PTHREADS -DBTOR_HAVE_SIGNALS -DBTOR_USE_CADICAL -DNBTORLOG -DNDEBUG -I/home/life666/feedback/uid43/src -I/home/life666/feedback/uid43/build-test/src -I/home/life666/feedback/uid43/test/new_test -isystem /home/life666/feedback/uid43/build-test/deps/include  -std=gnu++11 -W -Wall -Wextra -Wredundant-decls -O3 -O3 -DNDEBUG -std=gnu++14 -o CMakeFiles/testnodemap.dir/test_nodemap.cpp.o -c /home/life666/feedback/uid43/test/test_nodemap.cpp",
+  "file": "/home/life666/feedback/uid43/test/test_nodemap.cpp",
+  "output": "test/CMakeFiles/testnodemap.dir/test_nodemap.cpp.o"
+},
+{
+  "directory": "/home/life666/feedback/uid43/build-test/test",
+  "command": "/usr/bin/c++ -DBTOR_HAVE_PTHREADS -DBTOR_HAVE_SIGNALS -DBTOR_USE_CADICAL -DNBTORLOG -DNDEBUG -I/home/life666/feedback/uid43/src -I/home/life666/feedback/uid43/build-test/src -I/home/life666/feedback/uid43/test/new_test -isystem /home/life666/feedback/uid43/build-test/deps/include  -std=gnu++11 -W -Wall -Wextra -Wredundant-decls -O3 -O3 -DNDEBUG -std=gnu++14 -o CMakeFiles/testnormquant.dir/test_normquant.cpp.o -c /home/life666/feedback/uid43/test/test_normquant.cpp",
+  "file": "/home/life666/feedback/uid43/test/test_normquant.cpp",
+  "output": "test/CMakeFiles/testnormquant.dir/test_normquant.cpp.o"
+},
+{
+  "directory": "/home/life666/feedback/uid43/build-test/test",
+  "command": "/usr/bin/c++ -DBTOR_HAVE_PTHREADS -DBTOR_HAVE_SIGNALS -DBTOR_USE_CADICAL -DNBTORLOG -DNDEBUG -I/home/life666/feedback/uid43/src -I/home/life666/feedback/uid43/build-test/src -I/home/life666/feedback/uid43/test/new_test -isystem /home/life666/feedback/uid43/build-test/deps/include  -std=gnu++11 -W -Wall -Wextra -Wredundant-decls -O3 -O3 -DNDEBUG -std=gnu++14 -o CMakeFiles/testoverflow.dir/test_overflow.cpp.o -c /home/life666/feedback/uid43/test/test_overflow.cpp",
+  "file": "/home/life666/feedback/uid43/test/test_overflow.cpp",
+  "output": "test/CMakeFiles/testoverflow.dir/test_overflow.cpp.o"
+},
+{
+  "directory": "/home/life666/feedback/uid43/build-test/test",
+  "command": "/usr/bin/c++ -DBTOR_HAVE_PTHREADS -DBTOR_HAVE_SIGNALS -DBTOR_USE_CADICAL -DNBTORLOG -DNDEBUG -I/home/life666/feedback/uid43/src -I/home/life666/feedback/uid43/build-test/src -I/home/life666/feedback/uid43/test/new_test -isystem /home/life666/feedback/uid43/build-test/deps/include  -std=gnu++11 -W -Wall -Wextra -Wredundant-decls -O3 -O3 -DNDEBUG -std=gnu++14 -o CMakeFiles/testparseerror.dir/test_parseerror.cpp.o -c /home/life666/feedback/uid43/test/test_parseerror.cpp",
+  "file": "/home/life666/feedback/uid43/test/test_parseerror.cpp",
+  "output": "test/CMakeFiles/testparseerror.dir/test_parseerror.cpp.o"
+},
+{
+  "directory": "/home/life666/feedback/uid43/build-test/test",
+  "command": "/usr/bin/c++ -DBTOR_HAVE_PTHREADS -DBTOR_HAVE_SIGNALS -DBTOR_USE_CADICAL -DNBTORLOG -DNDEBUG -I/home/life666/feedback/uid43/src -I/home/life666/feedback/uid43/build-test/src -I/home/life666/feedback/uid43/test/new_test -isystem /home/life666/feedback/uid43/build-test/deps/include  -std=gnu++11 -W -Wall -Wextra -Wredundant-decls -O3 -O3 -DNDEBUG -std=gnu++14 -o CMakeFiles/testprop.dir/test_prop.cpp.o -c /home/life666/feedback/uid43/test/test_prop.cpp",
+  "file": "/home/life666/feedback/uid43/test/test_prop.cpp",
+  "output": "test/CMakeFiles/testprop.dir/test_prop.cpp.o"
+},
+{
+  "directory": "/home/life666/feedback/uid43/build-test/test",
+  "command": "/usr/bin/c++ -DBTOR_HAVE_PTHREADS -DBTOR_HAVE_SIGNALS -DBTOR_USE_CADICAL -DNBTORLOG -DNDEBUG -I/home/life666/feedback/uid43/src -I/home/life666/feedback/uid43/build-test/src -I/home/life666/feedback/uid43/test/new_test -isystem /home/life666/feedback/uid43/build-test/deps/include  -std=gnu++11 -W -Wall -Wextra -Wredundant-decls -O3 -O3 -DNDEBUG -std=gnu++14 -o CMakeFiles/testpropinv.dir/test_propinv.cpp.o -c /home/life666/feedback/uid43/test/test_propinv.cpp",
+  "file": "/home/life666/feedback/uid43/test/test_propinv.cpp",
+  "output": "test/CMakeFiles/testpropinv.dir/test_propinv.cpp.o"
+},
+{
+  "directory": "/home/life666/feedback/uid43/build-test/test",
+  "command": "/usr/bin/c++ -DBTOR_HAVE_PTHREADS -DBTOR_HAVE_SIGNALS -DBTOR_USE_CADICAL -DNBTORLOG -DNDEBUG -I/home/life666/feedback/uid43/src -I/home/life666/feedback/uid43/build-test/src -I/home/life666/feedback/uid43/test/new_test -isystem /home/life666/feedback/uid43/build-test/deps/include  -std=gnu++11 -W -Wall -Wextra -Wredundant-decls -O3 -O3 -DNDEBUG -std=gnu++14 -o CMakeFiles/testrotate.dir/test_rotate.cpp.o -c /home/life666/feedback/uid43/test/test_rotate.cpp",
+  "file": "/home/life666/feedback/uid43/test/test_rotate.cpp",
+  "output": "test/CMakeFiles/testrotate.dir/test_rotate.cpp.o"
+},
+{
+  "directory": "/home/life666/feedback/uid43/build-test/test",
+  "command": "/usr/bin/c++ -DBTOR_HAVE_PTHREADS -DBTOR_HAVE_SIGNALS -DBTOR_USE_CADICAL -DNBTORLOG -DNDEBUG -I/home/life666/feedback/uid43/src -I/home/life666/feedback/uid43/build-test/src -I/home/life666/feedback/uid43/test/new_test -isystem /home/life666/feedback/uid43/build-test/deps/include  -std=gnu++11 -W -Wall -Wextra -Wredundant-decls -O3 -O3 -DNDEBUG -std=gnu++14 -o CMakeFiles/testqueue.dir/test_queue.cpp.o -c /home/life666/feedback/uid43/test/test_queue.cpp",
+  "file": "/home/life666/feedback/uid43/test/test_queue.cpp",
+  "output": "test/CMakeFiles/testqueue.dir/test_queue.cpp.o"
+},
+{
+  "directory": "/home/life666/feedback/uid43/build-test/test",
+  "command": "/usr/bin/c++ -DBTOR_HAVE_PTHREADS -DBTOR_HAVE_SIGNALS -DBTOR_USE_CADICAL -DNBTORLOG -DNDEBUG -I/home/life666/feedback/uid43/src -I/home/life666/feedback/uid43/build-test/src -I/home/life666/feedback/uid43/test/new_test -isystem /home/life666/feedback/uid43/build-test/deps/include  -std=gnu++11 -W -Wall -Wextra -Wredundant-decls -O3 -O3 -DNDEBUG -std=gnu++14 -o CMakeFiles/testsatmgr.dir/test_satmgr.cpp.o -c /home/life666/feedback/uid43/test/test_satmgr.cpp",
+  "file": "/home/life666/feedback/uid43/test/test_satmgr.cpp",
+  "output": "test/CMakeFiles/testsatmgr.dir/test_satmgr.cpp.o"
+},
+{
+  "directory": "/home/life666/feedback/uid43/build-test/test",
+  "command": "/usr/bin/c++ -DBTOR_HAVE_PTHREADS -DBTOR_HAVE_SIGNALS -DBTOR_USE_CADICAL -DNBTORLOG -DNDEBUG -I/home/life666/feedback/uid43/src -I/home/life666/feedback/uid43/build-test/src -I/home/life666/feedback/uid43/test/new_test -isystem /home/life666/feedback/uid43/build-test/deps/include  -std=gnu++11 -W -Wall -Wextra -Wredundant-decls -O3 -O3 -DNDEBUG -std=gnu++14 -o CMakeFiles/testshift.dir/test_shift.cpp.o -c /home/life666/feedback/uid43/test/test_shift.cpp",
+  "file": "/home/life666/feedback/uid43/test/test_shift.cpp",
+  "output": "test/CMakeFiles/testshift.dir/test_shift.cpp.o"
+},
+{
+  "directory": "/home/life666/feedback/uid43/build-test/test",
+  "command": "/usr/bin/c++ -DBTOR_HAVE_PTHREADS -DBTOR_HAVE_SIGNALS -DBTOR_USE_CADICAL -DNBTORLOG -DNDEBUG -I/home/life666/feedback/uid43/src -I/home/life666/feedback/uid43/build-test/src -I/home/life666/feedback/uid43/test/new_test -isystem /home/life666/feedback/uid43/build-test/deps/include  -std=gnu++11 -W -Wall -Wextra -Wredundant-decls -O3 -O3 -DNDEBUG -std=gnu++14 -o CMakeFiles/testsmtaxioms.dir/test_smtaxioms.cpp.o -c /home/life666/feedback/uid43/test/test_smtaxioms.cpp",
+  "file": "/home/life666/feedback/uid43/test/test_smtaxioms.cpp",
+  "output": "test/CMakeFiles/testsmtaxioms.dir/test_smtaxioms.cpp.o"
+},
+{
+  "directory": "/home/life666/feedback/uid43/build-test/test",
+  "command": "/usr/bin/c++ -DBTOR_HAVE_PTHREADS -DBTOR_HAVE_SIGNALS -DBTOR_USE_CADICAL -DNBTORLOG -DNDEBUG -I/home/life666/feedback/uid43/src -I/home/life666/feedback/uid43/build-test/src -I/home/life666/feedback/uid43/test/new_test -isystem /home/life666/feedback/uid43/build-test/deps/include  -std=gnu++11 -W -Wall -Wextra -Wredundant-decls -O3 -O3 -DNDEBUG -std=gnu++14 -o CMakeFiles/testsort.dir/test_sort.cpp.o -c /home/life666/feedback/uid43/test/test_sort.cpp",
+  "file": "/home/life666/feedback/uid43/test/test_sort.cpp",
+  "output": "test/CMakeFiles/testsort.dir/test_sort.cpp.o"
+},
+{
+  "directory": "/home/life666/feedback/uid43/build-test/test",
+  "command": "/usr/bin/c++ -DBTOR_HAVE_PTHREADS -DBTOR_HAVE_SIGNALS -DBTOR_USE_CADICAL -DNBTORLOG -DNDEBUG -I/home/life666/feedback/uid43/src -I/home/life666/feedback/uid43/build-test/src -I/home/life666/feedback/uid43/test/new_test -isystem /home/life666/feedback/uid43/build-test/deps/include  -std=gnu++11 -W -Wall -Wextra -Wredundant-decls -O3 -O3 -DNDEBUG -std=gnu++14 -o CMakeFiles/teststack.dir/test_stack.cpp.o -c /home/life666/feedback/uid43/test/test_stack.cpp",
+  "file": "/home/life666/feedback/uid43/test/test_stack.cpp",
+  "output": "test/CMakeFiles/teststack.dir/test_stack.cpp.o"
+},
+{
+  "directory": "/home/life666/feedback/uid43/build-test/test",
+  "command": "/usr/bin/c++ -DBTOR_HAVE_PTHREADS -DBTOR_HAVE_SIGNALS -DBTOR_USE_CADICAL -DNBTORLOG -DNDEBUG -I/home/life666/feedback/uid43/src -I/home/life666/feedback/uid43/build-test/src -I/home/life666/feedback/uid43/test/new_test -isystem /home/life666/feedback/uid43/build-test/deps/include  -std=gnu++11 -W -Wall -Wextra -Wredundant-decls -O3 -O3 -DNDEBUG -std=gnu++14 -o CMakeFiles/testunionfind.dir/test_unionfind.cpp.o -c /home/life666/feedback/uid43/test/test_unionfind.cpp",
+  "file": "/home/life666/feedback/uid43/test/test_unionfind.cpp",
+  "output": "test/CMakeFiles/testunionfind.dir/test_unionfind.cpp.o"
+},
+{
+  "directory": "/home/life666/feedback/uid43/build-test/test",
+  "command": "/usr/bin/c++ -DBTOR_HAVE_PTHREADS -DBTOR_HAVE_SIGNALS -DBTOR_USE_CADICAL -DNBTORLOG -DNDEBUG -I/home/life666/feedback/uid43/src -I/home/life666/feedback/uid43/build-test/src -I/home/life666/feedback/uid43/test/new_test -isystem /home/life666/feedback/uid43/build-test/deps/include  -std=gnu++11 -W -Wall -Wextra -Wredundant-decls -O3 -O3 -DNDEBUG -std=gnu++14 -o CMakeFiles/testutil.dir/test_util.cpp.o -c /home/life666/feedback/uid43/test/test_util.cpp",
+  "file": "/home/life666/feedback/uid43/test/test_util.cpp",
+  "output": "test/CMakeFiles/testutil.dir/test_util.cpp.o"
+},
+{
+  "directory": "/home/life666/feedback/uid43/build-test/examples/api/c",
+  "command": "/usr/bin/cc -DBTOR_HAVE_PTHREADS -DBTOR_HAVE_SIGNALS -DBTOR_USE_CADICAL -DNBTORLOG -DNDEBUG -I/home/life666/feedback/uid43/src -I/home/life666/feedback/uid43/build-test/src  -std=gnu99 -W -Wall -Wextra -Wredundant-decls -O3 -O3 -DNDEBUG -o CMakeFiles/array1.dir/array/array1.c.o -c /home/life666/feedback/uid43/examples/api/c/array/array1.c",
+  "file": "/home/life666/feedback/uid43/examples/api/c/array/array1.c",
+  "output": "examples/api/c/CMakeFiles/array1.dir/array/array1.c.o"
+},
+{
+  "directory": "/home/life666/feedback/uid43/build-test/examples/api/c",
+  "command": "/usr/bin/cc -DBTOR_HAVE_PTHREADS -DBTOR_HAVE_SIGNALS -DBTOR_USE_CADICAL -DNBTORLOG -DNDEBUG -I/home/life666/feedback/uid43/src -I/home/life666/feedback/uid43/build-test/src  -std=gnu99 -W -Wall -Wextra -Wredundant-decls -O3 -O3 -DNDEBUG -o CMakeFiles/array2.dir/array/array2.c.o -c /home/life666/feedback/uid43/examples/api/c/array/array2.c",
+  "file": "/home/life666/feedback/uid43/examples/api/c/array/array2.c",
+  "output": "examples/api/c/CMakeFiles/array2.dir/array/array2.c.o"
+},
+{
+  "directory": "/home/life666/feedback/uid43/build-test/examples/api/c",
+  "command": "/usr/bin/cc -DBTOR_HAVE_PTHREADS -DBTOR_HAVE_SIGNALS -DBTOR_USE_CADICAL -DNBTORLOG -DNDEBUG -I/home/life666/feedback/uid43/src -I/home/life666/feedback/uid43/build-test/src  -std=gnu99 -W -Wall -Wextra -Wredundant-decls -O3 -O3 -DNDEBUG -o CMakeFiles/array3.dir/array/array3.c.o -c /home/life666/feedback/uid43/examples/api/c/array/array3.c",
+  "file": "/home/life666/feedback/uid43/examples/api/c/array/array3.c",
+  "output": "examples/api/c/CMakeFiles/array3.dir/array/array3.c.o"
+},
+{
+  "directory": "/home/life666/feedback/uid43/build-test/examples/api/c",
+  "command": "/usr/bin/cc -DBTOR_HAVE_PTHREADS -DBTOR_HAVE_SIGNALS -DBTOR_USE_CADICAL -DNBTORLOG -DNDEBUG -I/home/life666/feedback/uid43/src -I/home/life666/feedback/uid43/build-test/src  -std=gnu99 -W -Wall -Wextra -Wredundant-decls -O3 -O3 -DNDEBUG -o CMakeFiles/binarysearch.dir/binarysearch/binarysearch.c.o -c /home/life666/feedback/uid43/examples/api/c/binarysearch/binarysearch.c",
+  "file": "/home/life666/feedback/uid43/examples/api/c/binarysearch/binarysearch.c",
+  "output": "examples/api/c/CMakeFiles/binarysearch.dir/binarysearch/binarysearch.c.o"
+},
+{
+  "directory": "/home/life666/feedback/uid43/build-test/examples/api/c",
+  "command": "/usr/bin/cc -DBTOR_HAVE_PTHREADS -DBTOR_HAVE_SIGNALS -DBTOR_USE_CADICAL -DNBTORLOG -DNDEBUG -I/home/life666/feedback/uid43/src -I/home/life666/feedback/uid43/build-test/src  -std=gnu99 -W -Wall -Wextra -Wredundant-decls -O3 -O3 -DNDEBUG -o CMakeFiles/minor.dir/boundsprop/minor.c.o -c /home/life666/feedback/uid43/examples/api/c/boundsprop/minor.c",
+  "file": "/home/life666/feedback/uid43/examples/api/c/boundsprop/minor.c",
+  "output": "examples/api/c/CMakeFiles/minor.dir/boundsprop/minor.c.o"
+},
+{
+  "directory": "/home/life666/feedback/uid43/build-test/examples/api/c",
+  "command": "/usr/bin/cc -DBTOR_HAVE_PTHREADS -DBTOR_HAVE_SIGNALS -DBTOR_USE_CADICAL -DNBTORLOG -DNDEBUG -I/home/life666/feedback/uid43/src -I/home/life666/feedback/uid43/build-test/src  -std=gnu99 -W -Wall -Wextra -Wredundant-decls -O3 -O3 -DNDEBUG -o CMakeFiles/minor.dir/boundsprop/minormain.c.o -c /home/life666/feedback/uid43/examples/api/c/boundsprop/minormain.c",
+  "file": "/home/life666/feedback/uid43/examples/api/c/boundsprop/minormain.c",
+  "output": "examples/api/c/CMakeFiles/minor.dir/boundsprop/minormain.c.o"
+},
+{
+  "directory": "/home/life666/feedback/uid43/build-test/examples/api/c",
+  "command": "/usr/bin/cc -DBTOR_HAVE_PTHREADS -DBTOR_HAVE_SIGNALS -DBTOR_USE_CADICAL -DNBTORLOG -DNDEBUG -I/home/life666/feedback/uid43/src -I/home/life666/feedback/uid43/build-test/src  -std=gnu99 -W -Wall -Wextra -Wredundant-decls -O3 -O3 -DNDEBUG -o CMakeFiles/maxor.dir/boundsprop/maxor.c.o -c /home/life666/feedback/uid43/examples/api/c/boundsprop/maxor.c",
+  "file": "/home/life666/feedback/uid43/examples/api/c/boundsprop/maxor.c",
+  "output": "examples/api/c/CMakeFiles/maxor.dir/boundsprop/maxor.c.o"
+},
+{
+  "directory": "/home/life666/feedback/uid43/build-test/examples/api/c",
+  "command": "/usr/bin/cc -DBTOR_HAVE_PTHREADS -DBTOR_HAVE_SIGNALS -DBTOR_USE_CADICAL -DNBTORLOG -DNDEBUG -I/home/life666/feedback/uid43/src -I/home/life666/feedback/uid43/build-test/src  -std=gnu99 -W -Wall -Wextra -Wredundant-decls -O3 -O3 -DNDEBUG -o CMakeFiles/maxor.dir/boundsprop/maxormain.c.o -c /home/life666/feedback/uid43/examples/api/c/boundsprop/maxormain.c",
+  "file": "/home/life666/feedback/uid43/examples/api/c/boundsprop/maxormain.c",
+  "output": "examples/api/c/CMakeFiles/maxor.dir/boundsprop/maxormain.c.o"
+},
+{
+  "directory": "/home/life666/feedback/uid43/build-test/examples/api/c",
+  "command": "/usr/bin/cc -DBTOR_HAVE_PTHREADS -DBTOR_HAVE_SIGNALS -DBTOR_USE_CADICAL -DNBTORLOG -DNDEBUG -I/home/life666/feedback/uid43/src -I/home/life666/feedback/uid43/build-test/src  -std=gnu99 -W -Wall -Wextra -Wredundant-decls -O3 -O3 -DNDEBUG -o CMakeFiles/minand.dir/boundsprop/minand.c.o -c /home/life666/feedback/uid43/examples/api/c/boundsprop/minand.c",
+  "file": "/home/life666/feedback/uid43/examples/api/c/boundsprop/minand.c",
+  "output": "examples/api/c/CMakeFiles/minand.dir/boundsprop/minand.c.o"
+},
+{
+  "directory": "/home/life666/feedback/uid43/build-test/examples/api/c",
+  "command": "/usr/bin/cc -DBTOR_HAVE_PTHREADS -DBTOR_HAVE_SIGNALS -DBTOR_USE_CADICAL -DNBTORLOG -DNDEBUG -I/home/life666/feedback/uid43/src -I/home/life666/feedback/uid43/build-test/src  -std=gnu99 -W -Wall -Wextra -Wredundant-decls -O3 -O3 -DNDEBUG -o CMakeFiles/minand.dir/boundsprop/minandmain.c.o -c /home/life666/feedback/uid43/examples/api/c/boundsprop/minandmain.c",
+  "file": "/home/life666/feedback/uid43/examples/api/c/boundsprop/minandmain.c",
+  "output": "examples/api/c/CMakeFiles/minand.dir/boundsprop/minandmain.c.o"
+},
+{
+  "directory": "/home/life666/feedback/uid43/build-test/examples/api/c",
+  "command": "/usr/bin/cc -DBTOR_HAVE_PTHREADS -DBTOR_HAVE_SIGNALS -DBTOR_USE_CADICAL -DNBTORLOG -DNDEBUG -I/home/life666/feedback/uid43/src -I/home/life666/feedback/uid43/build-test/src  -std=gnu99 -W -Wall -Wextra -Wredundant-decls -O3 -O3 -DNDEBUG -o CMakeFiles/maxand.dir/boundsprop/maxand.c.o -c /home/life666/feedback/uid43/examples/api/c/boundsprop/maxand.c",
+  "file": "/home/life666/feedback/uid43/examples/api/c/boundsprop/maxand.c",
+  "output": "examples/api/c/CMakeFiles/maxand.dir/boundsprop/maxand.c.o"
+},
+{
+  "directory": "/home/life666/feedback/uid43/build-test/examples/api/c",
+  "command": "/usr/bin/cc -DBTOR_HAVE_PTHREADS -DBTOR_HAVE_SIGNALS -DBTOR_USE_CADICAL -DNBTORLOG -DNDEBUG -I/home/life666/feedback/uid43/src -I/home/life666/feedback/uid43/build-test/src  -std=gnu99 -W -Wall -Wextra -Wredundant-decls -O3 -O3 -DNDEBUG -o CMakeFiles/maxand.dir/boundsprop/maxandmain.c.o -c /home/life666/feedback/uid43/examples/api/c/boundsprop/maxandmain.c",
+  "file": "/home/life666/feedback/uid43/examples/api/c/boundsprop/maxandmain.c",
+  "output": "examples/api/c/CMakeFiles/maxand.dir/boundsprop/maxandmain.c.o"
+},
+{
+  "directory": "/home/life666/feedback/uid43/build-test/examples/api/c",
+  "command": "/usr/bin/cc -DBTOR_HAVE_PTHREADS -DBTOR_HAVE_SIGNALS -DBTOR_USE_CADICAL -DNBTORLOG -DNDEBUG -I/home/life666/feedback/uid43/src -I/home/life666/feedback/uid43/build-test/src  -std=gnu99 -W -Wall -Wextra -Wredundant-decls -O3 -O3 -DNDEBUG -o CMakeFiles/minxor.dir/boundsprop/minxor.c.o -c /home/life666/feedback/uid43/examples/api/c/boundsprop/minxor.c",
+  "file": "/home/life666/feedback/uid43/examples/api/c/boundsprop/minxor.c",
+  "output": "examples/api/c/CMakeFiles/minxor.dir/boundsprop/minxor.c.o"
+},
+{
+  "directory": "/home/life666/feedback/uid43/build-test/examples/api/c",
+  "command": "/usr/bin/cc -DBTOR_HAVE_PTHREADS -DBTOR_HAVE_SIGNALS -DBTOR_USE_CADICAL -DNBTORLOG -DNDEBUG -I/home/life666/feedback/uid43/src -I/home/life666/feedback/uid43/build-test/src  -std=gnu99 -W -Wall -Wextra -Wredundant-decls -O3 -O3 -DNDEBUG -o CMakeFiles/minxor.dir/boundsprop/minxormain.c.o -c /home/life666/feedback/uid43/examples/api/c/boundsprop/minxormain.c",
+  "file": "/home/life666/feedback/uid43/examples/api/c/boundsprop/minxormain.c",
+  "output": "examples/api/c/CMakeFiles/minxor.dir/boundsprop/minxormain.c.o"
+},
+{
+  "directory": "/home/life666/feedback/uid43/build-test/examples/api/c",
+  "command": "/usr/bin/cc -DBTOR_HAVE_PTHREADS -DBTOR_HAVE_SIGNALS -DBTOR_USE_CADICAL -DNBTORLOG -DNDEBUG -I/home/life666/feedback/uid43/src -I/home/life666/feedback/uid43/build-test/src  -std=gnu99 -W -Wall -Wextra -Wredundant-decls -O3 -O3 -DNDEBUG -o CMakeFiles/maxxor.dir/boundsprop/maxxor.c.o -c /home/life666/feedback/uid43/examples/api/c/boundsprop/maxxor.c",
+  "file": "/home/life666/feedback/uid43/examples/api/c/boundsprop/maxxor.c",
+  "output": "examples/api/c/CMakeFiles/maxxor.dir/boundsprop/maxxor.c.o"
+},
+{
+  "directory": "/home/life666/feedback/uid43/build-test/examples/api/c",
+  "command": "/usr/bin/cc -DBTOR_HAVE_PTHREADS -DBTOR_HAVE_SIGNALS -DBTOR_USE_CADICAL -DNBTORLOG -DNDEBUG -I/home/life666/feedback/uid43/src -I/home/life666/feedback/uid43/build-test/src  -std=gnu99 -W -Wall -Wextra -Wredundant-decls -O3 -O3 -DNDEBUG -o CMakeFiles/maxxor.dir/boundsprop/maxxormain.c.o -c /home/life666/feedback/uid43/examples/api/c/boundsprop/maxxormain.c",
+  "file": "/home/life666/feedback/uid43/examples/api/c/boundsprop/maxxormain.c",
+  "output": "examples/api/c/CMakeFiles/maxxor.dir/boundsprop/maxxormain.c.o"
+},
+{
+  "directory": "/home/life666/feedback/uid43/build-test/examples/api/c",
+  "command": "/usr/bin/cc -DBTOR_HAVE_PTHREADS -DBTOR_HAVE_SIGNALS -DBTOR_USE_CADICAL -DNBTORLOG -DNDEBUG -I/home/life666/feedback/uid43/src -I/home/life666/feedback/uid43/build-test/src  -std=gnu99 -W -Wall -Wextra -Wredundant-decls -O3 -O3 -DNDEBUG -o CMakeFiles/theorems.dir/boundsprop/theorems.c.o -c /home/life666/feedback/uid43/examples/api/c/boundsprop/theorems.c",
+  "file": "/home/life666/feedback/uid43/examples/api/c/boundsprop/theorems.c",
+  "output": "examples/api/c/CMakeFiles/theorems.dir/boundsprop/theorems.c.o"
+},
+{
+  "directory": "/home/life666/feedback/uid43/build-test/examples/api/c",
+  "command": "/usr/bin/cc -DBTOR_HAVE_PTHREADS -DBTOR_HAVE_SIGNALS -DBTOR_USE_CADICAL -DNBTORLOG -DNDEBUG -I/home/life666/feedback/uid43/src -I/home/life666/feedback/uid43/build-test/src  -std=gnu99 -W -Wall -Wextra -Wredundant-decls -O3 -O3 -DNDEBUG -o CMakeFiles/theorems.dir/boundsprop/minor.c.o -c /home/life666/feedback/uid43/examples/api/c/boundsprop/minor.c",
+  "file": "/home/life666/feedback/uid43/examples/api/c/boundsprop/minor.c",
+  "output": "examples/api/c/CMakeFiles/theorems.dir/boundsprop/minor.c.o"
+},
+{
+  "directory": "/home/life666/feedback/uid43/build-test/examples/api/c",
+  "command": "/usr/bin/cc -DBTOR_HAVE_PTHREADS -DBTOR_HAVE_SIGNALS -DBTOR_USE_CADICAL -DNBTORLOG -DNDEBUG -I/home/life666/feedback/uid43/src -I/home/life666/feedback/uid43/build-test/src  -std=gnu99 -W -Wall -Wextra -Wredundant-decls -O3 -O3 -DNDEBUG -o CMakeFiles/theorems.dir/boundsprop/minand.c.o -c /home/life666/feedback/uid43/examples/api/c/boundsprop/minand.c",
+  "file": "/home/life666/feedback/uid43/examples/api/c/boundsprop/minand.c",
+  "output": "examples/api/c/CMakeFiles/theorems.dir/boundsprop/minand.c.o"
+},
+{
+  "directory": "/home/life666/feedback/uid43/build-test/examples/api/c",
+  "command": "/usr/bin/cc -DBTOR_HAVE_PTHREADS -DBTOR_HAVE_SIGNALS -DBTOR_USE_CADICAL -DNBTORLOG -DNDEBUG -I/home/life666/feedback/uid43/src -I/home/life666/feedback/uid43/build-test/src  -std=gnu99 -W -Wall -Wextra -Wredundant-decls -O3 -O3 -DNDEBUG -o CMakeFiles/theorems.dir/boundsprop/maxor.c.o -c /home/life666/feedback/uid43/examples/api/c/boundsprop/maxor.c",
+  "file": "/home/life666/feedback/uid43/examples/api/c/boundsprop/maxor.c",
+  "output": "examples/api/c/CMakeFiles/theorems.dir/boundsprop/maxor.c.o"
+},
+{
+  "directory": "/home/life666/feedback/uid43/build-test/examples/api/c",
+  "command": "/usr/bin/cc -DBTOR_HAVE_PTHREADS -DBTOR_HAVE_SIGNALS -DBTOR_USE_CADICAL -DNBTORLOG -DNDEBUG -I/home/life666/feedback/uid43/src -I/home/life666/feedback/uid43/build-test/src  -std=gnu99 -W -Wall -Wextra -Wredundant-decls -O3 -O3 -DNDEBUG -o CMakeFiles/theorems.dir/boundsprop/maxand.c.o -c /home/life666/feedback/uid43/examples/api/c/boundsprop/maxand.c",
+  "file": "/home/life666/feedback/uid43/examples/api/c/boundsprop/maxand.c",
+  "output": "examples/api/c/CMakeFiles/theorems.dir/boundsprop/maxand.c.o"
+},
+{
+  "directory": "/home/life666/feedback/uid43/build-test/examples/api/c",
+  "command": "/usr/bin/cc -DBTOR_HAVE_PTHREADS -DBTOR_HAVE_SIGNALS -DBTOR_USE_CADICAL -DNBTORLOG -DNDEBUG -I/home/life666/feedback/uid43/src -I/home/life666/feedback/uid43/build-test/src  -std=gnu99 -W -Wall -Wextra -Wredundant-decls -O3 -O3 -DNDEBUG -o CMakeFiles/theorems.dir/boundsprop/minxor.c.o -c /home/life666/feedback/uid43/examples/api/c/boundsprop/minxor.c",
+  "file": "/home/life666/feedback/uid43/examples/api/c/boundsprop/minxor.c",
+  "output": "examples/api/c/CMakeFiles/theorems.dir/boundsprop/minxor.c.o"
+},
+{
+  "directory": "/home/life666/feedback/uid43/build-test/examples/api/c",
+  "command": "/usr/bin/cc -DBTOR_HAVE_PTHREADS -DBTOR_HAVE_SIGNALS -DBTOR_USE_CADICAL -DNBTORLOG -DNDEBUG -I/home/life666/feedback/uid43/src -I/home/life666/feedback/uid43/build-test/src  -std=gnu99 -W -Wall -Wextra -Wredundant-decls -O3 -O3 -DNDEBUG -o CMakeFiles/theorems.dir/boundsprop/maxxor.c.o -c /home/life666/feedback/uid43/examples/api/c/boundsprop/maxxor.c",
+  "file": "/home/life666/feedback/uid43/examples/api/c/boundsprop/maxxor.c",
+  "output": "examples/api/c/CMakeFiles/theorems.dir/boundsprop/maxxor.c.o"
+},
+{
+  "directory": "/home/life666/feedback/uid43/build-test/examples/api/c",
+  "command": "/usr/bin/cc -DBTOR_HAVE_PTHREADS -DBTOR_HAVE_SIGNALS -DBTOR_USE_CADICAL -DNBTORLOG -DNDEBUG -I/home/life666/feedback/uid43/src -I/home/life666/feedback/uid43/build-test/src  -std=gnu99 -W -Wall -Wextra -Wredundant-decls -O3 -O3 -DNDEBUG -o CMakeFiles/bubblesort.dir/bubblesort/bubblesort.c.o -c /home/life666/feedback/uid43/examples/api/c/bubblesort/bubblesort.c",
+  "file": "/home/life666/feedback/uid43/examples/api/c/bubblesort/bubblesort.c",
+  "output": "examples/api/c/CMakeFiles/bubblesort.dir/bubblesort/bubblesort.c.o"
+},
+{
+  "directory": "/home/life666/feedback/uid43/build-test/examples/api/c",
+  "command": "/usr/bin/cc -DBTOR_HAVE_PTHREADS -DBTOR_HAVE_SIGNALS -DBTOR_USE_CADICAL -DNBTORLOG -DNDEBUG -I/home/life666/feedback/uid43/src -I/home/life666/feedback/uid43/build-test/src  -std=gnu99 -W -Wall -Wextra -Wredundant-decls -O3 -O3 -DNDEBUG -o CMakeFiles/bubblesortmem.dir/bubblesortmem/bubblesortmem.c.o -c /home/life666/feedback/uid43/examples/api/c/bubblesortmem/bubblesortmem.c",
+  "file": "/home/life666/feedback/uid43/examples/api/c/bubblesortmem/bubblesortmem.c",
+  "output": "examples/api/c/CMakeFiles/bubblesortmem.dir/bubblesortmem/bubblesortmem.c.o"
+},
+{
+  "directory": "/home/life666/feedback/uid43/build-test/examples/api/c",
+  "command": "/usr/bin/cc -DBTOR_HAVE_PTHREADS -DBTOR_HAVE_SIGNALS -DBTOR_USE_CADICAL -DNBTORLOG -DNDEBUG -I/home/life666/feedback/uid43/src -I/home/life666/feedback/uid43/build-test/src  -std=gnu99 -W -Wall -Wextra -Wredundant-decls -O3 -O3 -DNDEBUG -o CMakeFiles/bv1.dir/bv/bv1.c.o -c /home/life666/feedback/uid43/examples/api/c/bv/bv1.c",
+  "file": "/home/life666/feedback/uid43/examples/api/c/bv/bv1.c",
+  "output": "examples/api/c/CMakeFiles/bv1.dir/bv/bv1.c.o"
+},
+{
+  "directory": "/home/life666/feedback/uid43/build-test/examples/api/c",
+  "command": "/usr/bin/cc -DBTOR_HAVE_PTHREADS -DBTOR_HAVE_SIGNALS -DBTOR_USE_CADICAL -DNBTORLOG -DNDEBUG -I/home/life666/feedback/uid43/src -I/home/life666/feedback/uid43/build-test/src  -std=gnu99 -W -Wall -Wextra -Wredundant-decls -O3 -O3 -DNDEBUG -o CMakeFiles/bv2.dir/bv/bv2.c.o -c /home/life666/feedback/uid43/examples/api/c/bv/bv2.c",
+  "file": "/home/life666/feedback/uid43/examples/api/c/bv/bv2.c",
+  "output": "examples/api/c/CMakeFiles/bv2.dir/bv/bv2.c.o"
+},
+{
+  "directory": "/home/life666/feedback/uid43/build-test/examples/api/c",
+  "command": "/usr/bin/cc -DBTOR_HAVE_PTHREADS -DBTOR_HAVE_SIGNALS -DBTOR_USE_CADICAL -DNBTORLOG -DNDEBUG -I/home/life666/feedback/uid43/src -I/home/life666/feedback/uid43/build-test/src  -std=gnu99 -W -Wall -Wextra -Wredundant-decls -O3 -O3 -DNDEBUG -o CMakeFiles/doublereversearray.dir/doublereversearray/doublereversearray.c.o -c /home/life666/feedback/uid43/examples/api/c/doublereversearray/doublereversearray.c",
+  "file": "/home/life666/feedback/uid43/examples/api/c/doublereversearray/doublereversearray.c",
+  "output": "examples/api/c/CMakeFiles/doublereversearray.dir/doublereversearray/doublereversearray.c.o"
+},
+{
+  "directory": "/home/life666/feedback/uid43/build-test/examples/api/c",
+  "command": "/usr/bin/cc -DBTOR_HAVE_PTHREADS -DBTOR_HAVE_SIGNALS -DBTOR_USE_CADICAL -DNBTORLOG -DNDEBUG -I/home/life666/feedback/uid43/src -I/home/life666/feedback/uid43/build-test/src  -std=gnu99 -W -Wall -Wextra -Wredundant-decls -O3 -O3 -DNDEBUG -o CMakeFiles/ispowerof2.dir/ispowerof2/ispowerof2.c.o -c /home/life666/feedback/uid43/examples/api/c/ispowerof2/ispowerof2.c",
+  "file": "/home/life666/feedback/uid43/examples/api/c/ispowerof2/ispowerof2.c",
+  "output": "examples/api/c/CMakeFiles/ispowerof2.dir/ispowerof2/ispowerof2.c.o"
+},
+{
+  "directory": "/home/life666/feedback/uid43/build-test/examples/api/c",
+  "command": "/usr/bin/cc -DBTOR_HAVE_PTHREADS -DBTOR_HAVE_SIGNALS -DBTOR_USE_CADICAL -DNBTORLOG -DNDEBUG -I/home/life666/feedback/uid43/src -I/home/life666/feedback/uid43/build-test/src  -std=gnu99 -W -Wall -Wextra -Wredundant-decls -O3 -O3 -DNDEBUG -o CMakeFiles/linearsearch.dir/linearsearch/linearsearch.c.o -c /home/life666/feedback/uid43/examples/api/c/linearsearch/linearsearch.c",
+  "file": "/home/life666/feedback/uid43/examples/api/c/linearsearch/linearsearch.c",
+  "output": "examples/api/c/CMakeFiles/linearsearch.dir/linearsearch/linearsearch.c.o"
+},
+{
+  "directory": "/home/life666/feedback/uid43/build-test/examples/api/c",
+  "command": "/usr/bin/cc -DBTOR_HAVE_PTHREADS -DBTOR_HAVE_SIGNALS -DBTOR_USE_CADICAL -DNBTORLOG -DNDEBUG -I/home/life666/feedback/uid43/src -I/home/life666/feedback/uid43/build-test/src  -std=gnu99 -W -Wall -Wextra -Wredundant-decls -O3 -O3 -DNDEBUG -o CMakeFiles/matrixmultass.dir/matrixmultass/matrixmultass.c.o -c /home/life666/feedback/uid43/examples/api/c/matrixmultass/matrixmultass.c",
+  "file": "/home/life666/feedback/uid43/examples/api/c/matrixmultass/matrixmultass.c",
+  "output": "examples/api/c/CMakeFiles/matrixmultass.dir/matrixmultass/matrixmultass.c.o"
+},
+{
+  "directory": "/home/life666/feedback/uid43/build-test/examples/api/c",
+  "command": "/usr/bin/cc -DBTOR_HAVE_PTHREADS -DBTOR_HAVE_SIGNALS -DBTOR_USE_CADICAL -DNBTORLOG -DNDEBUG -I/home/life666/feedback/uid43/src -I/home/life666/feedback/uid43/build-test/src  -std=gnu99 -W -Wall -Wextra -Wredundant-decls -O3 -O3 -DNDEBUG -o CMakeFiles/matrixmultcomm.dir/matrixmultcomm/matrixmultcomm.c.o -c /home/life666/feedback/uid43/examples/api/c/matrixmultcomm/matrixmultcomm.c",
+  "file": "/home/life666/feedback/uid43/examples/api/c/matrixmultcomm/matrixmultcomm.c",
+  "output": "examples/api/c/CMakeFiles/matrixmultcomm.dir/matrixmultcomm/matrixmultcomm.c.o"
+},
+{
+  "directory": "/home/life666/feedback/uid43/build-test/examples/api/c",
+  "command": "/usr/bin/cc -DBTOR_HAVE_PTHREADS -DBTOR_HAVE_SIGNALS -DBTOR_USE_CADICAL -DNBTORLOG -DNDEBUG -I/home/life666/feedback/uid43/src -I/home/life666/feedback/uid43/build-test/src  -std=gnu99 -W -Wall -Wextra -Wredundant-decls -O3 -O3 -DNDEBUG -o CMakeFiles/max.dir/max/max.c.o -c /home/life666/feedback/uid43/examples/api/c/max/max.c",
+  "file": "/home/life666/feedback/uid43/examples/api/c/max/max.c",
+  "output": "examples/api/c/CMakeFiles/max.dir/max/max.c.o"
+},
+{
+  "directory": "/home/life666/feedback/uid43/build-test/examples/api/c",
+  "command": "/usr/bin/cc -DBTOR_HAVE_PTHREADS -DBTOR_HAVE_SIGNALS -DBTOR_USE_CADICAL -DNBTORLOG -DNDEBUG -I/home/life666/feedback/uid43/src -I/home/life666/feedback/uid43/build-test/src  -std=gnu99 -W -Wall -Wextra -Wredundant-decls -O3 -O3 -DNDEBUG -o CMakeFiles/memcpy.dir/memcpy/memcpy.c.o -c /home/life666/feedback/uid43/examples/api/c/memcpy/memcpy.c",
+  "file": "/home/life666/feedback/uid43/examples/api/c/memcpy/memcpy.c",
+  "output": "examples/api/c/CMakeFiles/memcpy.dir/memcpy/memcpy.c.o"
+},
+{
+  "directory": "/home/life666/feedback/uid43/build-test/examples/api/c",
+  "command": "/usr/bin/cc -DBTOR_HAVE_PTHREADS -DBTOR_HAVE_SIGNALS -DBTOR_USE_CADICAL -DNBTORLOG -DNDEBUG -I/home/life666/feedback/uid43/src -I/home/life666/feedback/uid43/build-test/src  -std=gnu99 -W -Wall -Wextra -Wredundant-decls -O3 -O3 -DNDEBUG -o CMakeFiles/nextpowerof2.dir/nextpowerof2/nextpowerof2.c.o -c /home/life666/feedback/uid43/examples/api/c/nextpowerof2/nextpowerof2.c",
+  "file": "/home/life666/feedback/uid43/examples/api/c/nextpowerof2/nextpowerof2.c",
+  "output": "examples/api/c/CMakeFiles/nextpowerof2.dir/nextpowerof2/nextpowerof2.c.o"
+},
+{
+  "directory": "/home/life666/feedback/uid43/build-test/examples/api/c",
+  "command": "/usr/bin/cc -DBTOR_HAVE_PTHREADS -DBTOR_HAVE_SIGNALS -DBTOR_USE_CADICAL -DNBTORLOG -DNDEBUG -I/home/life666/feedback/uid43/src -I/home/life666/feedback/uid43/build-test/src  -std=gnu99 -W -Wall -Wextra -Wredundant-decls -O3 -O3 -DNDEBUG -o CMakeFiles/selectionsort.dir/selectionsort/selectionsort.c.o -c /home/life666/feedback/uid43/examples/api/c/selectionsort/selectionsort.c",
+  "file": "/home/life666/feedback/uid43/examples/api/c/selectionsort/selectionsort.c",
+  "output": "examples/api/c/CMakeFiles/selectionsort.dir/selectionsort/selectionsort.c.o"
+},
+{
+  "directory": "/home/life666/feedback/uid43/build-test/examples/api/c",
+  "command": "/usr/bin/cc -DBTOR_HAVE_PTHREADS -DBTOR_HAVE_SIGNALS -DBTOR_USE_CADICAL -DNBTORLOG -DNDEBUG -I/home/life666/feedback/uid43/src -I/home/life666/feedback/uid43/build-test/src  -std=gnu99 -W -Wall -Wextra -Wredundant-decls -O3 -O3 -DNDEBUG -o CMakeFiles/selectionsortmem.dir/selectionsortmem/selectionsortmem.c.o -c /home/life666/feedback/uid43/examples/api/c/selectionsortmem/selectionsortmem.c",
+  "file": "/home/life666/feedback/uid43/examples/api/c/selectionsortmem/selectionsortmem.c",
+  "output": "examples/api/c/CMakeFiles/selectionsortmem.dir/selectionsortmem/selectionsortmem.c.o"
+},
+{
+  "directory": "/home/life666/feedback/uid43/build-test/examples/api/c",
+  "command": "/usr/bin/cc -DBTOR_HAVE_PTHREADS -DBTOR_HAVE_SIGNALS -DBTOR_USE_CADICAL -DNBTORLOG -DNDEBUG -I/home/life666/feedback/uid43/src -I/home/life666/feedback/uid43/build-test/src  -std=gnu99 -W -Wall -Wextra -Wredundant-decls -O3 -O3 -DNDEBUG -o CMakeFiles/sudoku.dir/sudoku/sudoku.c.o -c /home/life666/feedback/uid43/examples/api/c/sudoku/sudoku.c",
+  "file": "/home/life666/feedback/uid43/examples/api/c/sudoku/sudoku.c",
+  "output": "examples/api/c/CMakeFiles/sudoku.dir/sudoku/sudoku.c.o"
+},
+{
+  "directory": "/home/life666/feedback/uid43/build-test/examples/api/c",
+  "command": "/usr/bin/cc -DBTOR_HAVE_PTHREADS -DBTOR_HAVE_SIGNALS -DBTOR_USE_CADICAL -DNBTORLOG -DNDEBUG -I/home/life666/feedback/uid43/src -I/home/life666/feedback/uid43/build-test/src  -std=gnu99 -W -Wall -Wextra -Wredundant-decls -O3 -O3 -DNDEBUG -o CMakeFiles/swapmem.dir/swapmem/swapmem.c.o -c /home/life666/feedback/uid43/examples/api/c/swapmem/swapmem.c",
+  "file": "/home/life666/feedback/uid43/examples/api/c/swapmem/swapmem.c",
+  "output": "examples/api/c/CMakeFiles/swapmem.dir/swapmem/swapmem.c.o"
+},
+{
+  "directory": "/home/life666/feedback/uid43/build-test/examples/api/c",
+  "command": "/usr/bin/c++ -DBTOR_HAVE_PTHREADS -DBTOR_HAVE_SIGNALS -DBTOR_USE_CADICAL -DNBTORLOG -DNDEBUG -I/home/life666/feedback/uid43/src -I/home/life666/feedback/uid43/build-test/src  -std=gnu++11 -W -Wall -Wextra -Wredundant-decls -O3 -O3 -DNDEBUG -o CMakeFiles/exception.dir/exception.cpp.o -c /home/life666/feedback/uid43/examples/api/c/exception.cpp",
+  "file": "/home/life666/feedback/uid43/examples/api/c/exception.cpp",
+  "output": "examples/api/c/CMakeFiles/exception.dir/exception.cpp.o"
+},
+{
+  "directory": "/home/life666/feedback/uid43/build-test/examples/api/c",
+  "command": "/usr/bin/cc -DBTOR_HAVE_PTHREADS -DBTOR_HAVE_SIGNALS -DBTOR_USE_CADICAL -DNBTORLOG -DNDEBUG -I/home/life666/feedback/uid43/src -I/home/life666/feedback/uid43/build-test/src  -std=gnu99 -W -Wall -Wextra -Wredundant-decls -O3 -O3 -DNDEBUG -o CMakeFiles/quickstart.dir/quickstart.c.o -c /home/life666/feedback/uid43/examples/api/c/quickstart.c",
+  "file": "/home/life666/feedback/uid43/examples/api/c/quickstart.c",
+  "output": "examples/api/c/CMakeFiles/quickstart.dir/quickstart.c.o"
+}
+]

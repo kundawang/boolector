@@ -1,0 +1,26 @@
+; Lifecycle fixture: two check/get-model rounds in one stateful session.
+; The second round declares 'orphan_a' but never constrains it. A correct
+; model printer must still emit a complete assignment for orphan_a in the
+; SECOND model block instead of dropping the declaration.
+(set-logic QF_AUFBV)
+(set-option :produce-models true)
+(set-option :incremental true)
+(declare-fun x () (_ BitVec 8))
+(declare-fun y () (_ BitVec 16))
+(declare-fun a () (Array (_ BitVec 8) (_ BitVec 32)))
+(declare-fun m () (Array (_ BitVec 16) (_ BitVec 8)))
+(assert (= x #x2a))
+(assert (= y (bvadd #x0001 (concat #x00 x))))
+(assert (= (select m y) #x55))
+(assert (= (select a (select m y)) #x00000007))
+(check-sat)
+(get-model)
+(declare-fun z () (_ BitVec 32))
+(declare-fun used_a () (Array (_ BitVec 8) (_ BitVec 8)))
+(declare-fun orphan_a () (Array (_ BitVec 8) (_ BitVec 32)))
+(assert (= z (bvadd ((_ zero_extend 16) y) #x00000001)))
+(assert (= (select used_a x) #x99))
+(assert (= (select a #x01) #xdeadbeef))
+(check-sat)
+(get-model)
+(exit)

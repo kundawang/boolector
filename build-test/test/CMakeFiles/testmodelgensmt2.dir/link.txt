@@ -1,0 +1,1 @@
+/usr/bin/c++  -std=gnu++11 -W -Wall -Wextra -Wredundant-decls -O3 -O3 -DNDEBUG -rdynamic CMakeFiles/testmodelgensmt2.dir/test_modelgensmt2.cpp.o -o ../bin/tests/testmodelgensmt2  ../lib/libboolector.a -lm ../deps/lib/libgtest_main.a /home/life666/feedback/uid43/deps/install/lib/libbtor2parser.a /home/life666/feedback/uid43/deps/install/lib/libcadical.a ../deps/lib/libgtest.a 

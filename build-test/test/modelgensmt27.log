@@ -1,0 +1,8 @@
+sat
+(
+  (define-fun a1 (
+   (a1_x0 (_ BitVec 1))) (_ BitVec 1)
+    (ite (= a1_x0 #b1) #b1
+    (ite (= a1_x0 #b0) #b0
+      #b0)))
+)

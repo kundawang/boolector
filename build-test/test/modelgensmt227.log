@@ -1,0 +1,6 @@
+sat
+(
+  (define-fun v1 () (_ BitVec 1) #b0)
+  (define-fun v2 () (_ BitVec 9) #b111111111)
+  (define-fun v3 () (_ BitVec 4) #b1111)
+)

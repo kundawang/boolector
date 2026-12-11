@@ -1,0 +1,1 @@
+/usr/bin/c++  -std=gnu++11 -W -Wall -Wextra -Wredundant-decls -O3 -O3 -DNDEBUG -rdynamic CMakeFiles/testsort.dir/test_sort.cpp.o -o ../bin/tests/testsort  ../lib/libboolector.a -lm ../deps/lib/libgtest_main.a /home/life666/feedback/uid43/deps/install/lib/libbtor2parser.a /home/life666/feedback/uid43/deps/install/lib/libcadical.a ../deps/lib/libgtest.a 

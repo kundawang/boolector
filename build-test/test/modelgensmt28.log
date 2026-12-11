@@ -1,0 +1,13 @@
+sat
+(
+  (define-fun uf1 (
+   (uf1_x0 (_ BitVec 1))) (_ BitVec 1)
+    (ite (= uf1_x0 #b1) #b1
+    (ite (= uf1_x0 #b0) #b1
+      #b0)))
+  (define-fun uf2 (
+   (uf2_x0 (_ BitVec 1))) (_ BitVec 1)
+    (ite (= uf2_x0 #b0) #b1
+    (ite (= uf2_x0 #b1) #b0
+      #b0)))
+)

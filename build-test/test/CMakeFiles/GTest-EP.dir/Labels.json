@@ -1,0 +1,43 @@
+{
+	"sources" : 
+	[
+		{
+			"file" : "/home/life666/feedback/uid43/build-test/test/CMakeFiles/GTest-EP"
+		},
+		{
+			"file" : "/home/life666/feedback/uid43/build-test/test/CMakeFiles/GTest-EP.rule"
+		},
+		{
+			"file" : "/home/life666/feedback/uid43/build-test/test/CMakeFiles/GTest-EP-complete.rule"
+		},
+		{
+			"file" : "/home/life666/feedback/uid43/build-test/deps/src/GTest-EP-stamp/GTest-EP-build.rule"
+		},
+		{
+			"file" : "/home/life666/feedback/uid43/build-test/deps/src/GTest-EP-stamp/GTest-EP-configure.rule"
+		},
+		{
+			"file" : "/home/life666/feedback/uid43/build-test/deps/src/GTest-EP-stamp/GTest-EP-download.rule"
+		},
+		{
+			"file" : "/home/life666/feedback/uid43/build-test/deps/src/GTest-EP-stamp/GTest-EP-install.rule"
+		},
+		{
+			"file" : "/home/life666/feedback/uid43/build-test/deps/src/GTest-EP-stamp/GTest-EP-mkdir.rule"
+		},
+		{
+			"file" : "/home/life666/feedback/uid43/build-test/deps/src/GTest-EP-stamp/GTest-EP-patch.rule"
+		},
+		{
+			"file" : "/home/life666/feedback/uid43/build-test/deps/src/GTest-EP-stamp/GTest-EP-update.rule"
+		}
+	],
+	"target" : 
+	{
+		"labels" : 
+		[
+			"GTest-EP"
+		],
+		"name" : "GTest-EP"
+	}
+}

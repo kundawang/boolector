@@ -1,0 +1,25 @@
+Bad state property satisfied at k = 3:
+
+[ state at time 0 ]
+counter = 00
+[ input at time 0 ]
+reset = 1
+enable = 1
+
+[ state at time 1 ]
+counter = 01
+[ input at time 1 ]
+reset = 1
+enable = 1
+
+[ state at time 2 ]
+counter = 10
+[ input at time 2 ]
+reset = 1
+enable = 1
+
+[ state at time 3 ]
+counter = 11
+[ input at time 3 ]
+reset = 0
+enable = 0

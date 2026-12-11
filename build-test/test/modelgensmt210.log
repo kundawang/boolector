@@ -1,0 +1,15 @@
+sat
+(
+  (define-fun v1 () (_ BitVec 4) #b1111)
+  (define-fun v2 () (_ BitVec 4) #b1111)
+  (define-fun v3 () (_ BitVec 4) #b1110)
+  (define-fun v4 () (_ BitVec 4) #b1111)
+  (define-fun uf5 (
+   (uf5_x0 (_ BitVec 4))) (_ BitVec 4)
+    (ite (= uf5_x0 #b1110) #b1111
+      #b0000))
+  (define-fun uf6 (
+   (uf6_x0 (_ BitVec 4))) (_ BitVec 4)
+    (ite (= uf6_x0 #b1111) #b1111
+      #b0000))
+)

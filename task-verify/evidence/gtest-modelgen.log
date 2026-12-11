@@ -1,0 +1,63 @@
+Running main() from /home/life666/feedback/uid43/build-test/deps/src/GTest-EP/googletest/src/gtest_main.cc
+[==========] Running 27 tests from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 27 tests from TestModelGen
+[ RUN      ] TestModelGen.modelgen1
+[       OK ] TestModelGen.modelgen1 (21 ms)
+[ RUN      ] TestModelGen.modelgen2
+[       OK ] TestModelGen.modelgen2 (20 ms)
+[ RUN      ] TestModelGen.modelgen3
+[       OK ] TestModelGen.modelgen3 (22 ms)
+[ RUN      ] TestModelGen.modelgen4
+[       OK ] TestModelGen.modelgen4 (20 ms)
+[ RUN      ] TestModelGen.modelgen5
+[       OK ] TestModelGen.modelgen5 (21 ms)
+[ RUN      ] TestModelGen.modelgen6
+[       OK ] TestModelGen.modelgen6 (20 ms)
+[ RUN      ] TestModelGen.modelgen7
+[       OK ] TestModelGen.modelgen7 (20 ms)
+[ RUN      ] TestModelGen.modelgen8
+[       OK ] TestModelGen.modelgen8 (20 ms)
+[ RUN      ] TestModelGen.modelgen9
+[       OK ] TestModelGen.modelgen9 (20 ms)
+[ RUN      ] TestModelGen.modelgen10
+[       OK ] TestModelGen.modelgen10 (20 ms)
+[ RUN      ] TestModelGen.modelgen11
+[       OK ] TestModelGen.modelgen11 (22 ms)
+[ RUN      ] TestModelGen.modelgen12
+[       OK ] TestModelGen.modelgen12 (21 ms)
+[ RUN      ] TestModelGen.modelgen13
+[       OK ] TestModelGen.modelgen13 (21 ms)
+[ RUN      ] TestModelGen.modelgen14
+[       OK ] TestModelGen.modelgen14 (21 ms)
+[ RUN      ] TestModelGen.modelgen15
+[       OK ] TestModelGen.modelgen15 (23 ms)
+[ RUN      ] TestModelGen.modelgen16
+[       OK ] TestModelGen.modelgen16 (22 ms)
+[ RUN      ] TestModelGen.modelgen17
+[       OK ] TestModelGen.modelgen17 (26 ms)
+[ RUN      ] TestModelGen.modelgen18
+[       OK ] TestModelGen.modelgen18 (20 ms)
+[ RUN      ] TestModelGen.modelgen19
+[       OK ] TestModelGen.modelgen19 (20 ms)
+[ RUN      ] TestModelGen.modelgen20
+[       OK ] TestModelGen.modelgen20 (20 ms)
+[ RUN      ] TestModelGen.modelgen21
+[       OK ] TestModelGen.modelgen21 (19 ms)
+[ RUN      ] TestModelGen.modelgen22
+[       OK ] TestModelGen.modelgen22 (20 ms)
+[ RUN      ] TestModelGen.modelgen23
+[       OK ] TestModelGen.modelgen23 (21 ms)
+[ RUN      ] TestModelGen.modelgen24
+[       OK ] TestModelGen.modelgen24 (20 ms)
+[ RUN      ] TestModelGen.modelgen25
+[       OK ] TestModelGen.modelgen25 (20 ms)
+[ RUN      ] TestModelGen.modelgen26
+[       OK ] TestModelGen.modelgen26 (21 ms)
+[ RUN      ] TestModelGen.modelgen27
+[       OK ] TestModelGen.modelgen27 (20 ms)
+[----------] 27 tests from TestModelGen (574 ms total)
+
+[----------] Global test environment tear-down
+[==========] 27 tests from 1 test suite ran. (574 ms total)
+[  PASSED  ] 27 tests.
