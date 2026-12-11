@@ -1,0 +1,8 @@
+CTest regression corpus (build-test, TESTING=ON, CaDiCaL, Release)
+command: PATH=/tmp/uid45-bin(python shim) ctest --test-dir build-test -L testcases -j 8
+
+100% tests passed out of 933
+Label Time Summary:
+testcases    =  43.13 sec*proc (933 tests)
+
+Full log captured during session; build-test tree removed after verification.

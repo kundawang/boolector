@@ -13,6 +13,7 @@
 #include "btorexit.h"
 #include "btoropt.h"
 #include "btorparse.h"
+#include "btorslice.h"
 #include "utils/btorhashptr.h"
 #include "utils/btormem.h"
 #include "utils/btoroptparse.h"
@@ -985,6 +986,12 @@ set_alarm (void)
 int32_t
 boolector_main (int32_t argc, char **argv)
 {
+  /* Opt-in bounded slice-session protocol (streaming/checkpointed input).
+   * The ordinary single-command entry point below is unchanged when this
+   * marker is absent. */
+  if (argc >= 2 && !strcmp (argv[1], "--slice-session"))
+    return btorslice_main (argc, argv);
+
   size_t i, len;
   int32_t res;
   int32_t parse_res, parse_status;

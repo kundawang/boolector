@@ -1,0 +1,37 @@
+run.sh: using /home/life666/feedback/uid45/build/bin/boolector
+== UID45 bounded slice gate ==
+binary : /home/life666/feedback/uid45/build/bin/boolector
+workdir: /tmp/uid45-slice-gate
+[PASS] single-command entry --version reports 3.2.3
+[PASS] fixed high-density fixture: gate-high-density.smt2 10380 bytes, 150 repeated BV assertion blocks
+[PASS] baseline whole-file model: all 150 pinned BV model values verified
+[PASS] plain single-command entry keeps historical SAT exit code 10
+[PASS] fixed slice points identical across repeated scans
+[PASS] bounded reader high-water 4096 <= 4096 bytes (largest fragment 37 bytes)
+[PASS] every fixed point matches independent byte/line bookkeeping (reproducible cancellation coordinates)
+[PASS] scale probe 207030 bytes / 3000 asserts: buffer high-water stays 4096 (0.01s) - buffering is independent of file size
+[PASS] session initialized at /tmp/uid45-slice-gate/sessions/chain (checkpoint + journal on disk)
+[PASS] cancel at fixed point assert#30: boundary bytes [0,2087) via fresh process rc=75; uncommitted max 4096
+[PASS] cancel at fixed point assert#60: boundary bytes [2087,4157) via fresh process rc=75; uncommitted max 4096
+[PASS] cancel at fixed point assert#90: boundary bytes [4157,6227) via fresh process rc=75; uncommitted max 4096
+[PASS] cancel at fixed point assert#120: boundary bytes [6227,8297) via fresh process rc=75; uncommitted max 4096
+[PASS] journal retains all 241 committed commands verbatim as a prefix of the fixed input (nothing dropped)
+[PASS] chained slice/cancel/resume final stdout is byte-identical to the non-sliced run (SAT conclusion + full model)
+[PASS] chained sliced final model: all 150 pinned BV model values verified
+[PASS] independent cancel@fixed-point assert#30 in a fresh session then cross-process resume -> identical SAT/model
+[PASS] independent cancel@fixed-point assert#60 in a fresh session then cross-process resume -> identical SAT/model
+[PASS] independent cancel@fixed-point assert#90 in a fresh session then cross-process resume -> identical SAT/model
+[PASS] independent cancel@fixed-point assert#120 in a fresh session then cross-process resume -> identical SAT/model
+[PASS] syntax failure summary names unconfirmed fragment [4986,5014) line 146 (28 bytes)
+[PASS] after syntax failure the checkpoint and journal stay at the last clean boundary; input file untouched
+[PASS] next problem after error via plain `boolector -m small.smt2` starts from a clean boundary and yields sat a=#b1010
+[PASS] fresh slice session after the error reproduces the baseline (no cross-problem state leakage)
+[PASS] repository regression test/log/smttrue.smt2: sat (rc=10)
+[PASS] repository regression test/log/smtrepeat.smt2: sat (rc=10)
+[PASS] repository regression test/log/smtaxiombvxor64.smt2: unsat (rc=20)
+[PASS] repository regression test/log/smtaxiombvule1.smt2: unsat (rc=20)
+[PASS] repository regression test/log/smt2perr078.smt2: parse-error (rc=1)
+[PASS] repository regression smoke checked: 5
+
+Gate summary written to /tmp/uid45-slice-gate/gate-result.json
+ALL CHECKS PASSED: uid45 bounded-input slice/cancel-resume gate

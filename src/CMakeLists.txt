@@ -90,6 +90,7 @@ set(libboolector_src_files
 set(boolector_src_files
   boolectormain.c
   btormain.c
+  btorslice.c
 )
 
 #-----------------------------------------------------------------------------#
