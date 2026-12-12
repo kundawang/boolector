@@ -1417,15 +1417,68 @@ dump_assert_smt2 (BtorSMTDumpContext *sdc, BtorNode *exp)
   fputc ('\n', sdc->file);
 }
 
+static bool
+has_array_expressions (BtorSMTDumpContext *sdc)
+{
+  /* Array variables are uninterpreted functions with the 'is_array' flag set.
+   * Walk every expression reachable from the roots so that arrays which only
+   * occur inside lambda chains (stores) and not directly as 'vars' are found
+   * as well. */
+  Btor *btor;
+  BtorNode *cur;
+  BtorNodePtrStack visit;
+  BtorIntHashTable *cache;
+  BtorPtrHashTableIterator rit;
+  uint32_t i;
+  bool res;
+
+  btor  = sdc->btor;
+  cache = btor_hashint_table_new (btor->mm);
+  BTOR_INIT_STACK (btor->mm, visit);
+  res   = false;
+
+  btor_iter_hashptr_init (&rit, sdc->roots);
+  while (btor_iter_hashptr_has_next (&rit))
+    BTOR_PUSH_STACK (visit, btor_node_real_addr (btor_iter_hashptr_next (&rit)));
+
+  while (!BTOR_EMPTY_STACK (visit))
+  {
+    cur = btor_node_real_addr (BTOR_POP_STACK (visit));
+    if (btor_hashint_table_contains (cache, cur->id)) continue;
+    btor_hashint_table_add (cache, cur->id);
+
+    if (btor_node_is_array (cur) || btor_node_is_uf_array (cur))
+    {
+      res = true;
+      break;
+    }
+    for (i = 0; i < cur->arity; i++)
+      BTOR_PUSH_STACK (visit, cur->e[i]);
+  }
+
+  BTOR_RELEASE_STACK (visit);
+  btor_hashint_table_delete (cache);
+  return res;
+}
+
 static void
-set_logic_smt (BtorSMTDumpContext *sdc, const char *logic)
+set_logic_smt (BtorSMTDumpContext *sdc,
+               bool quantifiers,
+               bool arrays,
+               bool ufs)
 {
   assert (sdc);
 
-  const char *fmt;
+  const char *logic;
 
-  fmt = "(set-logic %s)\n";
-  fprintf (sdc->file, fmt, logic);
+  if (quantifiers)
+    logic = arrays ? "ABV" : (ufs ? "UFBV" : "BV");
+  else if (arrays)
+    logic = ufs ? "QF_AUFBV" : "QF_ABV";
+  else
+    logic = ufs ? "QF_UFBV" : "QF_BV";
+
+  fprintf (sdc->file, "(set-logic %s)\n", logic);
 }
 
 static uint32_t
@@ -1494,15 +1547,26 @@ mark_boolean (BtorSMTDumpContext *sdc, BtorNodePtrStack *exps)
     }
     else if (btor_node_is_apply (cur))
     {
-      /* boolean function */
+      /* boolean function.
+       *
+       * Note: Boolector internally conflates the SMT-LIB Bool sort with
+       * bit-vectors of width 1 (btor_sort_is_bool() merely checks the
+       * width), but in SMT-LIB they are distinct sorts: a 1-bit array
+       * element or function result is still a (_ BitVec 1) term and must
+       * be dumped with bit-vector operators, not 'not'/'and'/... Only mark
+       * the application boolean when the codomain is the genuine Bool
+       * sort, or when the producing lambda/function body is itself boolean
+       * by construction. */
+      BtorSort *codomain = btor_sort_get_by_id (
+          sdc->btor,
+          btor_sort_fun_get_codomain (sdc->btor,
+                                      btor_node_get_sort_id (cur->e[0])));
       if ((btor_node_is_lambda (cur->e[0])
            && is_boolean (sdc, btor_node_binder_get_body (cur->e[0])))
-          || (btor_node_is_fun_cond (cur->e[0]) && is_boolean (sdc, cur->e[1]))
+          || (btor_node_is_fun_cond (cur->e[0])
+              && is_boolean (sdc, cur->e[1]))
           || (btor_node_is_uf (cur->e[0])
-              && btor_sort_is_bool (
-                     sdc->btor,
-                     btor_sort_fun_get_codomain (
-                         sdc->btor, btor_node_get_sort_id (cur->e[0])))))
+              && codomain->kind == BTOR_BOOL_SORT))
         btor_hashptr_table_add (sdc->boolean, cur);
       continue;
     }
@@ -1664,21 +1728,21 @@ dump_smt (BtorSMTDumpContext *sdc)
   /* collect boolean terms */
   mark_boolean (sdc, &all);
 
-  /* begin dump */
+  /* begin dump. 'ufs' contains all UF nodes reachable from the roots,
+   * including array variables (UFs with the 'is_array' flag set). */
+  bool has_uf = false;
+  for (i = 0; i < BTOR_COUNT_STACK (ufs); i++)
+    if (!btor_node_is_uf_array (BTOR_PEEK_STACK (ufs, i)))
+    {
+      has_uf = true;
+      break;
+    }
+  bool has_arrays = has_array_expressions (sdc);
+
   if (quantifiers)
-  {
-    if (BTOR_EMPTY_STACK (ufs))
-      set_logic_smt (sdc, "BV");
-    else
-      set_logic_smt (sdc, "UFBV");
-  }
+    set_logic_smt (sdc, true, has_arrays, has_uf);
   else
-  {
-    if (BTOR_EMPTY_STACK (ufs))
-      set_logic_smt (sdc, "QF_BV");
-    else
-      set_logic_smt (sdc, "QF_UFBV");
-  }
+    set_logic_smt (sdc, false, has_arrays, has_uf);
 
   /* dump inputs */
   if (vars.start)

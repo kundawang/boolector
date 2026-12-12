@@ -112,6 +112,12 @@ struct BtorMainApp
   FILE *outfile;
   char *outfile_name;
   bool close_outfile;
+  /* When dumping to a named output file, the dump is first written to this
+   * temporary file and atomically renamed to 'outfile_name' only after it has
+   * been produced completely and flushed. A failed dump therefore can never
+   * overwrite a previously complete result. */
+  FILE *tmp_outfile;
+  char *tmp_outfile_name;
 };
 
 /*------------------------------------------------------------------------*/
@@ -472,6 +478,121 @@ btormain_msg (char *msg, ...)
   vfprintf (stdout, msg, list);
   fprintf (stdout, "\n");
   va_end (list);
+}
+
+/*------------------------------------------------------------------------*/
+
+/* Forward declarations: the temporary-file helpers are mutually recursive
+ * via atexit(). */
+static void btormain_abort_tmp_outfile (BtorMainApp *app);
+static void btormain_cleanup_tmp_outfile_at_exit (void);
+
+/* Create a temporary file in the same directory as the destination so that
+ * the final rename is atomic (rename within one file system). The temporary
+ * file is created with mkstemp() and is never a symlink. Returns true on
+ * success and wires the open FILE* and its name into 'app'. */
+static bool
+btormain_open_tmp_outfile (BtorMainApp *app)
+{
+  assert (app);
+  assert (app->outfile_name);
+  assert (!app->tmp_outfile);
+  assert (!app->tmp_outfile_name);
+
+  size_t len;
+  int32_t fd;
+  char *suffix;
+  static bool atexit_registered = false;
+
+  if (!atexit_registered)
+  {
+    atexit (btormain_cleanup_tmp_outfile_at_exit);
+    atexit_registered = true;
+  }
+
+  /* "<outfile>.tmpXXXXXX" */
+  len    = strlen (app->outfile_name) + strlen (".tmpXXXXXX") + 1;
+  suffix = malloc (len);
+  if (!suffix) return false;
+  snprintf (suffix, len, "%s.tmpXXXXXX", app->outfile_name);
+
+  fd = mkstemp (suffix);
+  if (fd < 0)
+  {
+    free (suffix);
+    return false;
+  }
+
+  app->tmp_outfile = fdopen (fd, "w");
+  if (!app->tmp_outfile)
+  {
+    close (fd);
+    unlink (suffix);
+    free (suffix);
+    return false;
+  }
+
+  app->tmp_outfile_name = suffix;
+  return true;
+}
+
+/* Flush, verify that every write reached the file without error and
+ * atomically move the complete temporary file to its final destination.
+ * Returns true on success. On any failure the previous destination (if any)
+ * is left untouched and the temporary file is removed. */
+static bool
+btormain_commit_tmp_outfile (BtorMainApp *app)
+{
+  assert (app);
+  assert (app->tmp_outfile);
+  assert (app->tmp_outfile_name);
+
+  if (fflush (app->tmp_outfile) != 0 || ferror (app->tmp_outfile))
+  {
+    btormain_error (app, "write error on '%s'", app->tmp_outfile_name);
+    return false;
+  }
+
+  if (rename (app->tmp_outfile_name, app->outfile_name) != 0)
+  {
+    btormain_error (
+        app, "can not create '%s'", app->outfile_name);
+    return false;
+  }
+
+  /* destination now owns the file; only close the stream */
+  fclose (app->tmp_outfile);
+  app->tmp_outfile      = 0;
+  free (app->tmp_outfile_name);
+  app->tmp_outfile_name = 0;
+  return true;
+}
+
+/* Discard an incomplete dump: close and remove the temporary file without
+ * touching the final destination. Safe to call repeatedly and after the
+ * temporary file has already been committed. */
+static void
+btormain_abort_tmp_outfile (BtorMainApp *app)
+{
+  assert (app);
+
+  if (!app->tmp_outfile) return;
+
+  fclose (app->tmp_outfile);
+  app->tmp_outfile = 0;
+  unlink (app->tmp_outfile_name);
+  free (app->tmp_outfile_name);
+  app->tmp_outfile_name = 0;
+}
+
+/* Registered with atexit(): dumpers (and the rest of the library) may
+ * terminate the process through btor_abort_fun() -> exit() on unsupported
+ * input, which would bypass the normal DONE cleanup and leave an incomplete
+ * temporary file behind. This guarantees rollback on every exit path. */
+static void
+btormain_cleanup_tmp_outfile_at_exit (void)
+{
+  if (g_app) btormain_abort_tmp_outfile (g_app);
 }
 
 /*------------------------------------------------------------------------*/
@@ -1342,7 +1463,14 @@ boolector_main (int32_t argc, char **argv)
 
   g_verbosity = boolector_get_opt (g_app->btor, BTOR_OPT_VERBOSITY);
 
-  /* open output file */
+  /* Open output file.
+   *
+   * When dumping a formula to a named file we do not open the destination
+   * here: the dump is instead rendered into a temporary file and atomically
+   * renamed on success (see the dump section below). Opening the destination
+   * up-front with "w" would truncate an existing, complete result before we
+   * even know whether the current run can produce a complete dump (e.g. a
+   * parse error would leave an empty file behind). */
   if (g_app->outfile_name)
   {
     if (!strcmp (g_app->outfile_name, g_app->infile_name))
@@ -1350,14 +1478,16 @@ boolector_main (int32_t argc, char **argv)
       btormain_error (g_app, "input and output file must not be the same");
       goto DONE;
     }
-
-    g_app->outfile = fopen (g_app->outfile_name, "w");
-    if (!g_app->outfile)
+    if (!dump)
     {
-      btormain_error (g_app, "can not create '%s'", g_app->outfile_name);
-      goto DONE;
+      g_app->outfile = fopen (g_app->outfile_name, "w");
+      if (!g_app->outfile)
+      {
+        btormain_error (g_app, "can not create '%s'", g_app->outfile_name);
+        goto DONE;
+      }
+      g_app->close_outfile = true;
     }
-    g_app->close_outfile = true;
   }
 
   // TODO: disabling model generation not yet supported (ma)
@@ -1389,6 +1519,34 @@ boolector_main (int32_t argc, char **argv)
 #endif
 
   if (inc && g_verbosity) btormain_msg ("starting incremental mode");
+
+  /* When dumping, disable the variable-rewriting preprocessing passes
+   * *before parsing*. Two optimizations would otherwise destroy the
+   * read-back contract on named symbols:
+   *
+   *  - Variable substitution (VAR_SUBST) is applied eagerly inside
+   *    btor_assert_exp() while the input is read. It captures equality
+   *    constraints and later replaces a user variable by narrower slices of
+   *    itself, wrapping the remaining uses in concat/zero_extend.
+   *  - Slice elimination (ELIMINATE_SLICES) introduces fresh, narrower
+   *    variables for the used slices of a variable.
+   *
+   * In a dumped formula both silently change the declared sort width of a
+   * named symbol (e.g. a 16-bit variable constrained by 'bvult v <const>' is
+   * re-declared as 13-bit, or a symbol is even emitted twice with different
+   * widths), which strict SMT-LIB consumers reject ('ambiguous constant
+   * reference' / sort mismatch). The settings are restored after the dump;
+   * solving is unaffected because the dump path exits before any solve. The
+   * dumped formula stays equisatisfiable (verified against an independent
+   * solver), it only forgoes these internal optimizations. */
+  uint32_t saved_var_subst = boolector_get_opt (btor, BTOR_OPT_VAR_SUBST);
+  uint32_t saved_elim_slices =
+      boolector_get_opt (btor, BTOR_OPT_ELIMINATE_SLICES);
+  if (dump)
+  {
+    boolector_set_opt (btor, BTOR_OPT_VAR_SUBST, 0);
+    boolector_set_opt (btor, BTOR_OPT_ELIMINATE_SLICES, 0);
+  }
 
   /* parse */
   bool parsed_smt2 = false;
@@ -1504,35 +1662,64 @@ boolector_main (int32_t argc, char **argv)
   /* we don't dump formula(s) in incremental mode */
   else if (dump)
   {
+    FILE *dump_target = g_app->outfile;
+    bool use_tmp_outfile = g_app->outfile_name != 0;
+
+    /* Render the whole formula into a temporary file first and only move it
+     * into place once the dump is complete and flushed. A failure below
+     * (parse error is handled earlier, but simplification/dumping can still
+     * fail) therefore never truncates or replaces a previous, complete
+     * result at the destination path. */
+    if (use_tmp_outfile)
+    {
+      if (!btormain_open_tmp_outfile (g_app))
+      {
+        btormain_error (
+            g_app, "can not create temporary output for '%s'",
+            g_app->outfile_name);
+        goto DONE;
+      }
+      dump_target = g_app->tmp_outfile;
+    }
+
     (void) boolector_simplify (btor);
 
     switch (dump)
     {
       case BTOR_OUTPUT_FORMAT_BTOR:
         if (g_verbosity) btormain_msg ("dumping BTOR expressions");
-        boolector_dump_btor (btor, g_app->outfile);
+        boolector_dump_btor (btor, dump_target);
         break;
 #if 0
           case BTOR_OUTPUT_FORMAT_BTOR2:
             if (g_verbosity) btormain_msg ("dumping BTOR 2.0 expressions");
-            boolector_dump_btor2 (btor, g_app->outfile);
+            boolector_dump_btor2 (btor, dump_target);
             break;
 #endif
       case BTOR_OUTPUT_FORMAT_SMT2:
         if (g_verbosity) btormain_msg ("dumping in SMT 2.0 format");
-        boolector_dump_smt2 (btor, g_app->outfile);
+        boolector_dump_smt2 (btor, dump_target);
         break;
       case BTOR_OUTPUT_FORMAT_AIGER_ASCII:
         if (g_verbosity) btormain_msg ("dumping in ascii AIGER format");
-        boolector_dump_aiger_ascii (btor, g_app->outfile, dump_merge);
+        boolector_dump_aiger_ascii (btor, dump_target, dump_merge);
         break;
       default:
         assert (dump == BTOR_OUTPUT_FORMAT_AIGER_BINARY);
         if (g_verbosity) btormain_msg ("dumping in binary AIGER format");
-        boolector_dump_aiger_binary (btor, g_app->outfile, dump_merge);
+        boolector_dump_aiger_binary (btor, dump_target, dump_merge);
     }
 
     if (g_verbosity) boolector_print_stats (btor);
+
+    boolector_set_opt (btor, BTOR_OPT_VAR_SUBST, saved_var_subst);
+    boolector_set_opt (btor, BTOR_OPT_ELIMINATE_SLICES, saved_elim_slices);
+
+    if (use_tmp_outfile)
+    {
+      if (!btormain_commit_tmp_outfile (g_app))
+        btormain_abort_tmp_outfile (g_app);
+    }
 
     goto DONE;
   }
@@ -1585,6 +1772,10 @@ boolector_main (int32_t argc, char **argv)
   }
 
 DONE:
+  /* an uncommitted temporary dump (e.g. after a failure) must never replace
+   * a previous complete result */
+  btormain_abort_tmp_outfile (g_app);
+
   if (g_app->done)
     res = BTOR_SUCC_EXIT;
   else if (g_app->err)

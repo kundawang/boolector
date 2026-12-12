@@ -5,3 +5,5 @@
 5 var 8
 6 eq 1 5 2
 7 root 1 -6
+8 var 1
+9 root 1 8

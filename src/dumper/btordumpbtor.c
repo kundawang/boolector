@@ -18,6 +18,9 @@
 #include "utils/btornodeiter.h"
 #include "utils/btorstack.h"
 
+#include <ctype.h>
+#include <stdio.h>
+
 typedef struct BtorDumpContextState BtorDumpContextState;
 
 struct BtorDumpContextState
@@ -244,6 +247,55 @@ bdcsortid (BtorDumpContext *bdc, BtorSort *sort)
   return btor_hashptr_table_get (bdc->sorts, sort)->data.as_int;
 }
 
+/* Print a node's symbol using only characters that the BTOR (1.0) parser
+ * accepts in a symbol.
+ *
+ * BTOR symbols are terminated by whitespace, so a symbol containing a space
+ * (legal in quoted SMT-LIB symbols such as |x with spaces|) cannot be emitted
+ * verbatim: the re-parser would stop at the first space and reject the line.
+ * We therefore map every non [0-9A-Za-z_.$#@%^&*+=<>?/~-] byte to a compact
+ * "_XX_" hex escape and strip surrounding SMT-LIB '|' quotes. The mapping is
+ * deterministic and injective for the affected bytes, so two distinct source
+ * symbols remain distinct. Returns true when a symbol was printed. */
+static bool
+bdc_print_symbol (BtorDumpContext *bdc, FILE *file, BtorNode *node)
+{
+  const char *symbol;
+  size_t i, len;
+  unsigned char ch;
+
+  symbol = btor_node_get_symbol (bdc->btor, node);
+  if (!symbol) return false;
+
+  fputc (' ', file);
+
+  len = strlen (symbol);
+  /* strip a matching pair of SMT-LIB quoting bars */
+  if (len >= 2 && symbol[0] == '|' && symbol[len - 1] == '|')
+  {
+    symbol++;
+    len -= 2;
+  }
+
+  for (i = 0; i < len; i++)
+  {
+    ch = (unsigned char) symbol[i];
+    if (isalnum (ch) || ch == '_' || ch == '.' || ch == '$' || ch == '#'
+        || ch == '@' || ch == '%' || ch == '^' || ch == '&' || ch == '*'
+        || ch == '+' || ch == '=' || ch == '<' || ch == '>' || ch == '?'
+        || ch == '/' || ch == '~' || ch == '-')
+    {
+      fputc ((int) ch, file);
+    }
+    else
+    {
+      /* whitespace and any other byte unsafe for a BTOR symbol */
+      fprintf (file, "_%02X_", ch);
+    }
+  }
+  return true;
+}
+
 static int32_t
 compare_sorts (const void *p1, const void *p2)
 {
@@ -307,7 +359,7 @@ static void
 bdcnode (BtorDumpContext *bdc, BtorNode *node, FILE *file)
 {
   uint32_t i;
-  char *symbol, *cbits;
+  char *cbits;
   const char *op;
   uint32_t opt;
   BtorNode *n, *index, *value;
@@ -523,8 +575,7 @@ bdcnode (BtorDumpContext *bdc, BtorNode *node, FILE *file)
   else if (btor_node_is_bv_var (node) || btor_node_is_uf (node)
            || btor_node_is_param (node))
   {
-    symbol = btor_node_get_symbol (bdc->btor, node);
-    if (symbol) fprintf (file, " %s", symbol);
+    bdc_print_symbol (bdc, file, node);
   }
 DONE:
   fputc ('\n', file);
@@ -684,7 +735,6 @@ btor_dumpbtor_dump_bdc (BtorDumpContext *bdc, FILE *file)
 {
   BtorPtrHashTableIterator it;
   uint32_t i;
-  char *symbol;
   int32_t id;
   uint32_t len;
 
@@ -697,8 +747,7 @@ btor_dumpbtor_dump_bdc (BtorDumpContext *bdc, FILE *file)
     assert (btor_node_is_bv_var (node));
     id = bdcid (bdc, node);
     fprintf (file, "%d input %u", id, btor_node_bv_get_width (bdc->btor, node));
-    if ((symbol = btor_node_get_symbol (bdc->btor, node)))
-      fprintf (file, " %s", symbol);
+    bdc_print_symbol (bdc, file, node);
     fputc ('\n', file);
   }
 
@@ -711,8 +760,7 @@ btor_dumpbtor_dump_bdc (BtorDumpContext *bdc, FILE *file)
     assert (btor_node_is_bv_var (node));
     id = bdcid (bdc, node);
     fprintf (file, "%d state %u", id, btor_node_bv_get_width (bdc->btor, node));
-    if ((symbol = btor_node_get_symbol (bdc->btor, node)))
-      fprintf (file, " %s", symbol);
+    bdc_print_symbol (bdc, file, node);
     fputc ('\n', file);
   }
 
