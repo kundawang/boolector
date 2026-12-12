@@ -1,0 +1,23 @@
+fuzz cases=12 binary=/tmp/uid41-base/build/bin/boolector
+FAILURES: 12
+ - case 0: rc=1 err=boolector: /tmp/uid41-work/fuzz/case_0.smt2:22:7: popping more scopes (5) than created via push (2)
+
+ - case 1: rc=1 err=boolector: /tmp/uid41-work/fuzz/case_1.smt2:29:7: popping more scopes (4) than created via push (1)
+
+ - case 2: rc=1 err=boolector: /tmp/uid41-work/fuzz/case_2.smt2:39:7: popping more scopes (5) than created via push (3)
+
+ - case 3: rc=1 err=boolector: /tmp/uid41-work/fuzz/case_3.smt2:11:7: popping more scopes (2) than created via push (1)
+
+ - case 4 block 2: symbol-set mismatch missing=['v0'] extra=['BTOR_1@v0'] names=['g0', 'g1', 'BTOR_1@v0']
+ - case 5: rc=1 err=boolector: /tmp/uid41-work/fuzz/case_5.smt2:27:7: popping more scopes (4) than created via push (3)
+
+ - case 6 block 0: symbol-set mismatch missing=['v0', 'v1', 'v2', 'v3'] extra=['BTOR_1@v0', 'BTOR_1@v1', 'BTOR_1@v2', 'BTOR_2@v3'] names=['g0', 'BTOR_1@v0', 'BTOR_1@v1', 'BTOR_1@v2', 'BTOR_2@v3']
+ - case 7 block 2: symbol-set mismatch missing=['v0', 'v1', 'v2'] extra=['BTOR_1@v0', 'BTOR_1@v1', 'BTOR_1@v2'] names=['g0', 'BTOR_1@v0', 'BTOR_1@v1', 'BTOR_1@v2']
+ - case 8: rc=1 err=boolector: /tmp/uid41-work/fuzz/case_8.smt2:52:7: popping more scopes (3) than created via push (2)
+
+ - case 9: rc=1 err=boolector: /tmp/uid41-work/fuzz/case_9.smt2:38:7: popping more scopes (5) than created via push (2)
+
+ - case 10: rc=1 err=boolector: /tmp/uid41-work/fuzz/case_10.smt2:40:7: popping more scopes (4) than created via push (2)
+
+ - case 11: rc=1 err=boolector: /tmp/uid41-work/fuzz/case_11.smt2:35:7: popping more scopes (5) than created via push (3)
+

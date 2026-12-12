@@ -1,0 +1,2 @@
+fuzz cases=25 binary=/home/life666/feedback/uid41/build-asan/bin/boolector
+ALL FUZZ CASES PASSED

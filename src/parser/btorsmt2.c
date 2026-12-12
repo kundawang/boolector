@@ -12,6 +12,7 @@
 #include "btorcore.h"
 #include "btormsg.h"
 #include "btoropt.h"
+#include "btorprintmodel.h"
 #include "utils/btormem.h"
 #include "utils/btorutil.h"
 
@@ -271,6 +272,9 @@ typedef struct BtorSMT2Node
   BtorSMT2Tag tag;
   uint32_t bound : 1;
   uint32_t sort : 1;
+  /* true for symbols created by declare-fun/declare-const, i.e. actual
+   * model inputs that get a define-fun entry in get-model output */
+  uint32_t model_var : 1;
   uint32_t scope_level;
   BtorSMT2Coo coo;
   char *name;
@@ -385,6 +389,12 @@ typedef struct BtorSMT2Parser
   /* SMT2 options */
   bool print_success;
   bool global_declarations;
+
+  /* The session contained at least one non-trivial push/pop scope command.
+   * When true, get-model is printed from the parser's active scope symbols
+   * instead of the solver's global input list, so model blocks correspond to
+   * the checkpoint's level. */
+  bool scopes_used;
 } BtorSMT2Parser;
 
 static int32_t
@@ -755,6 +765,122 @@ close_current_scope (BtorSMT2Parser *parser)
             parser->scope_level,
             btor_util_time_stamp () - start);
   parser->scope_level--;
+}
+
+/* Report a command-level error without terminating the parse session. Used
+ * for illegal push/pop level arguments, which only invalidate the current
+ * command: the level stack is left untouched and the following commands are
+ * still processed. The message uses the same file:line:column formatting as
+ * fatal parse errors so downstream tooling can match it. */
+static void
+report_smt2_command_error (BtorSMT2Parser *parser, const char *fmt, ...)
+{
+  va_list ap;
+  size_t bytes;
+  char *msg;
+
+  va_start (ap, fmt);
+  bytes = btor_mem_parse_error_msg_length (parser->infile_name, fmt, ap);
+  va_end (ap);
+
+  va_start (ap, fmt);
+  msg = btor_mem_parse_error_msg (parser->mem,
+                                  parser->infile_name,
+                                  xcoo_smt2 (parser),
+                                  ycoo_smt2 (parser),
+                                  fmt,
+                                  ap,
+                                  bytes);
+  va_end (ap);
+
+  fprintf (stderr, "boolector: %s\n", msg);
+  fflush (stderr);
+  btor_mem_freestr (parser->mem, msg);
+}
+
+/* Emit the SMT2 model block for the symbols that are active at the current
+ * parser scope level. Unlike boolector_print_model(), which enumerates every
+ * input node ever created in the solver (including symbols from popped
+ * scopes, with stale assignments), this walks the parser's live symbol
+ * table: close_current_scope() has already removed popped declarations.
+ * Symbols are ordered by their declaration position and printed with their
+ * original SMT-LIB names (the solver internally prefixes API symbols with
+ * BTOR_<push-pop-count>@ for C-API uniqueness). */
+static void
+print_active_model_smt2 (BtorSMT2Parser *parser)
+{
+  BtorSMT2Node *node, **syms;
+  BtorNode **nodes;
+  const char **names;
+  uint32_t i, j, n = 0;
+
+  for (i = 0; i < parser->symbol.size; i++)
+  {
+    for (node = parser->symbol.table[i]; node; node = node->next)
+    {
+      if (node->tag == BTOR_SYMBOL_TAG_SMT2 && node->model_var && node->exp)
+        n++;
+    }
+  }
+
+  /* n + 1 keeps the allocations valid for n == 0. */
+  BTOR_NEWN (parser->mem, syms, n + 1);
+  BTOR_NEWN (parser->mem, nodes, n + 1);
+  BTOR_NEWN (parser->mem, names, n + 1);
+
+  n = 0;
+  for (i = 0; i < parser->symbol.size; i++)
+  {
+    for (node = parser->symbol.table[i]; node; node = node->next)
+    {
+      if (node->tag == BTOR_SYMBOL_TAG_SMT2 && node->model_var && node->exp)
+        syms[n++] = node;
+    }
+  }
+
+  /* Declaration order (line/column of the declare-fun/declare-const name),
+   * independent of the symbol hash table iteration order. */
+  for (i = 1; i < n; i++)
+  {
+    BtorSMT2Node *key = syms[i];
+    j                = i;
+    while (j > 0
+           && (syms[j - 1]->coo.x > key->coo.x
+               || (syms[j - 1]->coo.x == key->coo.x
+                   && syms[j - 1]->coo.y > key->coo.y)))
+    {
+      syms[j] = syms[j - 1];
+      j--;
+    }
+    syms[j] = key;
+  }
+
+  for (i = 0; i < n; i++)
+  {
+    nodes[i] = (BtorNode *) syms[i]->exp;
+    names[i] = syms[i]->name;
+  }
+
+  btor_print_model_smt2_for_symbols (
+      parser->btor, nodes, names, n, parser->outfile);
+
+  BTOR_DELETEN (parser->mem, syms, n + 1);
+  BTOR_DELETEN (parser->mem, nodes, n + 1);
+  BTOR_DELETEN (parser->mem, names, n + 1);
+}
+
+/* Report push scopes that were never closed when the input session ends. */
+static void
+report_unclosed_scopes_smt2 (BtorSMT2Parser *parser)
+{
+  if (parser->scope_level > 0)
+  {
+    fprintf (stderr,
+             "boolector: warning: %u unclosed push scope(s) at end of '%s'\n",
+             parser->scope_level,
+             parser->infile_name ? parser->infile_name : "<input>");
+    fflush (stderr);
+  }
 }
 
 static void
@@ -4024,6 +4150,7 @@ declare_fun_smt2 (BtorSMT2Parser *parser, bool isconst)
               fun->coo.y);
     parser->need_functions = true;
   }
+  fun->model_var = 1;
   BTOR_RELEASE_STACK (args);
   return read_rpar_smt2 (parser, " to close declaration");
 }
@@ -4795,8 +4922,18 @@ read_command_smt2 (BtorSMT2Parser *parser)
       {
         boolector_print_model (parser->btor, "btor", parser->outfile);
       }
+      else if (parser->scopes_used)
+      {
+        /* In an incremental push/pop session the model must describe the
+         * checkpoint immediately preceding this get-model: only symbols
+         * active at the current scope level are emitted, with their source
+         * names and freshly computed assignments. */
+        print_active_model_smt2 (parser);
+      }
       else
       {
+        /* Non-incremental / scope-free files keep the historical global
+         * model output byte-for-byte. */
         boolector_print_model (parser->btor, "smt2", parser->outfile);
       }
       fflush (parser->outfile);
@@ -4891,6 +5028,16 @@ read_command_smt2 (BtorSMT2Parser *parser)
     case BTOR_PUSH_TAG_SMT2:
       (void) parse_uint32_smt2 (parser, true, &level);
       if (!read_rpar_smt2 (parser, " after 'push'")) return 0;
+      /* A push/pop script is an incremental session even if neither -i nor
+       * (set-option :incremental true) was given. Enable it before the first
+       * scope command, but only before the first SAT call (setting the
+       * option afterwards is rejected by the option layer). */
+      if (level > 0 && !boolector_get_opt (parser->btor, BTOR_OPT_INCREMENTAL)
+          && parser->btor->btor_sat_btor_called == 0)
+      {
+        boolector_set_opt (parser->btor, BTOR_OPT_INCREMENTAL, 1);
+      }
+      if (level > 0) parser->scopes_used = true;
       for (i = 0; i < level; i++) open_new_scope (parser);
       boolector_push (parser->btor, level);
       print_success (parser);
@@ -4901,12 +5048,17 @@ read_command_smt2 (BtorSMT2Parser *parser)
       if (!read_rpar_smt2 (parser, " after 'pop'")) return 0;
       if (level > parser->scope_level)
       {
-        return !perr_smt2 (
+        /* Illegal level: only this command is rejected. Report it and keep
+         * the current level/solver state, so the script can continue with
+         * a corrected pop (or further checks) on the next command. */
+        report_smt2_command_error (
             parser,
             "popping more scopes (%u) than created via push (%u)",
             level,
             parser->scope_level);
+        break;
       }
+      if (level > 0) parser->scopes_used = true;
       for (i = 0; i < level; i++) close_current_scope (parser);
       boolector_pop (parser->btor, level);
       print_success (parser);
@@ -4946,6 +5098,10 @@ parse_smt2_parser (BtorSMT2Parser *parser,
   while (read_command_smt2 (parser) && !parser->done
          && !boolector_terminate (parser->btor))
     ;
+
+  /* Report push scopes still open when the file/session ends, so the level
+   * lifecycle is observable instead of being silently torn down. */
+  report_unclosed_scopes_smt2 (parser);
 
   if (parser->error) return parser->error;
 

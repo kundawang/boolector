@@ -1,0 +1,1874 @@
+Test project /home/life666/feedback/uid41/build-test
+        Start 928: issue200.smt2_i
+        Start 949: nondestr_subst11.smt2_i_nondestrsubst_SE_cadical
+        Start 951: nondestr_subst13.smt2_i_nondestrsubst_SE_cadical
+        Start 952: nondestr_subst14.smt2_i_nondestrsubst_SE_cadical
+        Start 953: nondestr_subst15.smt2_i_nondestrsubst_SE_cadical
+        Start 954: nondestr_subst16.smt2_i_nondestrsubst_SE_cadical
+        Start 955: nondestr_subst17.smt2_i_nondestrsubst_SE_cadical
+        Start 958: nondestr_subst2.smt2_i_nondestrsubst_SE_cadical
+  1/933 Test #954: nondestr_subst16.smt2_i_nondestrsubst_SE_cadical ...   Passed    0.03 sec
+        Start 962: nondestr_subst5.smt2_i_nondestrsubst_SE_cadical
+  2/933 Test #949: nondestr_subst11.smt2_i_nondestrsubst_SE_cadical ...   Passed    0.03 sec
+        Start 963: nondestr_subst6.smt2_i_nondestrsubst_SE_cadical
+  3/933 Test #928: issue200.smt2_i ....................................   Passed    0.03 sec
+  4/933 Test #951: nondestr_subst13.smt2_i_nondestrsubst_SE_cadical ...   Passed    0.03 sec
+  5/933 Test #952: nondestr_subst14.smt2_i_nondestrsubst_SE_cadical ...   Passed    0.03 sec
+  6/933 Test #953: nondestr_subst15.smt2_i_nondestrsubst_SE_cadical ...   Passed    0.03 sec
+        Start 965: nondestr_subst8.smt2_i_nondestrsubst_SE_cadical
+        Start 462: problem_130.smt2
+        Start 947: nondestr_subst1.smt2_i_nondestrsubst_SE_cadical
+        Start  59: fifo32ia04k05.smt2
+  7/933 Test #958: nondestr_subst2.smt2_i_nondestrsubst_SE_cadical ....   Passed    0.03 sec
+        Start 370: binarysearch32s016.smt2
+  8/933 Test #955: nondestr_subst17.smt2_i_nondestrsubst_SE_cadical ...   Passed    0.03 sec
+        Start 373: countbits016.smt2
+  9/933 Test #963: nondestr_subst6.smt2_i_nondestrsubst_SE_cadical ....   Passed    0.03 sec
+        Start 413: hd10.btor_rwl_0
+ 10/933 Test #962: nondestr_subst5.smt2_i_nondestrsubst_SE_cadical ....   Passed    0.03 sec
+        Start 414: hd10.btor_rwl_1
+ 11/933 Test #965: nondestr_subst8.smt2_i_nondestrsubst_SE_cadical ....   Passed    0.03 sec
+        Start 956: nondestr_subst18.smt2_i_nondestrsubst_SE_cadical
+ 12/933 Test #956: nondestr_subst18.smt2_i_nondestrsubst_SE_cadical ...   Passed    0.36 sec
+        Start 415: hd11.btor_rwl_0
+ 13/933 Test #415: hd11.btor_rwl_0 ....................................   Passed    0.30 sec
+        Start 416: hd11.btor_rwl_1
+ 14/933 Test #413: hd10.btor_rwl_0 ....................................   Passed    0.68 sec
+        Start 886: udiv16castdown8.btor
+ 15/933 Test #414: hd10.btor_rwl_1 ....................................   Passed    0.68 sec
+        Start 483: regrcalypto2.smt2
+ 16/933 Test #483: regrcalypto2.smt2 ..................................   Passed    0.18 sec
+        Start 890: udiv8castdown7.btor
+ 17/933 Test #373: countbits016.smt2 ..................................   Passed    0.95 sec
+        Start 337: 3vl6.btor_rwl_0
+ 18/933 Test #416: hd11.btor_rwl_1 ....................................   Passed    0.28 sec
+        Start 338: 3vl6.btor_rwl_2
+ 19/933 Test #886: udiv16castdown8.btor ...............................   Passed    0.30 sec
+        Start 421: hd14.btor_rwl_0
+ 20/933 Test #890: udiv8castdown7.btor ................................   Passed    0.19 sec
+        Start 884: swapmem002ue.smt2
+ 21/933 Test #338: 3vl6.btor_rwl_2 ....................................   Passed    0.15 sec
+        Start 422: hd14.btor_rwl_1
+ 22/933 Test #337: 3vl6.btor_rwl_0 ....................................   Passed    0.16 sec
+        Start 677: rw24.btor_rwl_0
+ 23/933 Test #421: hd14.btor_rwl_0 ....................................   Passed    0.12 sec
+        Start 661: rw21.btor_rwl_0
+ 24/933 Test #884: swapmem002ue.smt2 ..................................   Passed    0.13 sec
+        Start 484: regrcalypto3.smt2
+ 25/933 Test #677: rw24.btor_rwl_0 ....................................   Passed    0.12 sec
+        Start 436: hd3.btor_rwl_0
+ 26/933 Test #661: rw21.btor_rwl_0 ....................................   Passed    0.12 sec
+        Start 437: hd3.btor_rwl_1
+ 27/933 Test #422: hd14.btor_rwl_1 ....................................   Passed    0.14 sec
+        Start  60: fifo32in04k05.smt2
+ 28/933 Test #484: regrcalypto3.smt2 ..................................   Passed    0.10 sec
+        Start 409: fifo32bc04k05.smt2
+ 29/933 Test  #60: fifo32in04k05.smt2 .................................   Passed    0.08 sec
+        Start 889: udiv8castdown6.btor
+ 30/933 Test #437: hd3.btor_rwl_1 .....................................   Passed    0.10 sec
+        Start 839: sqrt18446744073709551617.btor
+ 31/933 Test #436: hd3.btor_rwl_0 .....................................   Passed    0.11 sec
+        Start 459: normaddneg2.btor
+ 32/933 Test #409: fifo32bc04k05.smt2 .................................   Passed    0.08 sec
+        Start 893: uremtheorem1.btor
+ 33/933 Test #889: udiv8castdown6.btor ................................   Passed    0.07 sec
+ 34/933 Test #459: normaddneg2.btor ...................................   Passed    0.07 sec
+        Start 438: hd4.btor_rwl_0
+        Start 439: hd4.btor_rwl_1
+ 35/933 Test #839: sqrt18446744073709551617.btor ......................   Passed    0.07 sec
+        Start 333: 3vl4.btor_rwl_0
+ 36/933 Test #333: 3vl4.btor_rwl_0 ....................................   Passed    0.05 sec
+        Start 334: 3vl4.btor_rwl_2
+ 37/933 Test #439: hd4.btor_rwl_1 .....................................   Passed    0.05 sec
+        Start 526: regrmodel2.btor
+ 38/933 Test #438: hd4.btor_rwl_0 .....................................   Passed    0.06 sec
+        Start 896: wchains002ue.smt2
+ 39/933 Test #893: uremtheorem1.btor ..................................   Passed    0.07 sec
+        Start 449: hd9.btor_rwl_1
+ 40/933 Test #896: wchains002ue.smt2 ..................................   Passed    0.05 sec
+        Start 888: udiv8castdown5.btor
+ 41/933 Test #334: 3vl4.btor_rwl_2 ....................................   Passed    0.06 sec
+        Start 448: hd9.btor_rwl_0
+ 42/933 Test #526: regrmodel2.btor ....................................   Passed    0.06 sec
+        Start 435: hd21.btor
+ 43/933 Test #449: hd9.btor_rwl_1 .....................................   Passed    0.06 sec
+        Start 822: selsort002un.smt2
+ 44/933 Test #888: udiv8castdown5.btor ................................   Passed    0.06 sec
+        Start 222: rw18.btor_rwl_0
+ 45/933 Test #435: hd21.btor ..........................................   Passed    0.06 sec
+        Start 218: rw17.btor_rwl_0
+ 46/933 Test #822: selsort002un.smt2 ..................................   Passed    0.05 sec
+        Start  55: factor18446744073709551617yconst.btor
+ 47/933 Test #448: hd9.btor_rwl_0 .....................................   Passed    0.06 sec
+        Start  79: random3.btor
+ 48/933 Test #222: rw18.btor_rwl_0 ....................................   Passed    0.05 sec
+        Start 384: dubreva002ue.smt2
+ 49/933 Test #218: rw17.btor_rwl_0 ....................................   Passed    0.05 sec
+        Start 733: rw57.btor_rwl_0
+ 50/933 Test  #79: random3.btor .......................................   Passed    0.05 sec
+        Start 223: rw18.btor_rwl_1
+ 51/933 Test  #55: factor18446744073709551617yconst.btor ..............   Passed    0.06 sec
+        Start 103: regr3vl4.btor_rwl_2
+ 52/933 Test #384: dubreva002ue.smt2 ..................................   Passed    0.06 sec
+        Start 102: regr3vl4.btor_rwl_1
+ 53/933 Test #223: rw18.btor_rwl_1 ....................................   Passed    0.05 sec
+        Start 219: rw17.btor_rwl_1
+ 54/933 Test #733: rw57.btor_rwl_0 ....................................   Passed    0.05 sec
+        Start 887: udiv8castdown4.btor
+ 55/933 Test #103: regr3vl4.btor_rwl_2 ................................   Passed    0.05 sec
+        Start 104: regr3vl4.btor_rwl_3
+ 56/933 Test #219: rw17.btor_rwl_1 ....................................   Passed    0.04 sec
+        Start  96: regr3vl2.btor_rwl_3
+ 57/933 Test #887: udiv8castdown4.btor ................................   Passed    0.04 sec
+        Start 501: regrembeddedconstraint2.btor_rwl_0
+ 58/933 Test #102: regr3vl4.btor_rwl_1 ................................   Passed    0.05 sec
+        Start 106: regrbfs1.btor_rwl_0
+ 59/933 Test #104: regr3vl4.btor_rwl_3 ................................   Passed    0.04 sec
+        Start 494: regrembeddedconstraint13.btor_rwl_1
+ 60/933 Test  #96: regr3vl2.btor_rwl_3 ................................   Passed    0.05 sec
+        Start 454: memcpy02.smt2
+ 61/933 Test #501: regrembeddedconstraint2.btor_rwl_0 .................   Passed    0.05 sec
+        Start 101: regr3vl4.btor_rwl_0
+ 62/933 Test #106: regrbfs1.btor_rwl_0 ................................   Passed    0.04 sec
+ 63/933 Test #494: regrembeddedconstraint13.btor_rwl_1 ................   Passed    0.03 sec
+        Start 133: regrembeddedconstraint6.btor_rwl_2
+        Start 107: regrbfs1.btor_rwl_1
+ 64/933 Test #454: memcpy02.smt2 ......................................   Passed    0.04 sec
+        Start  90: regr3vl1.btor_rwl_1
+ 65/933 Test #101: regr3vl4.btor_rwl_0 ................................   Passed    0.04 sec
+        Start 508: regrembeddedconstraint4.btor_rwl_3
+ 66/933 Test #107: regrbfs1.btor_rwl_1 ................................   Passed    0.05 sec
+        Start 134: regrembeddedconstraint6.btor_rwl_3
+ 67/933 Test #133: regrembeddedconstraint6.btor_rwl_2 .................   Passed    0.05 sec
+        Start  80: random4.btor
+ 68/933 Test  #90: regr3vl1.btor_rwl_1 ................................   Passed    0.05 sec
+        Start 108: regrbfs1.btor_rwl_2
+ 69/933 Test #508: regrembeddedconstraint4.btor_rwl_3 .................   Passed    0.05 sec
+        Start 495: regrembeddedconstraint13.btor_rwl_2
+ 70/933 Test #134: regrembeddedconstraint6.btor_rwl_3 .................   Passed    0.05 sec
+        Start 895: uremudivaxiom4no.btor
+ 71/933 Test  #80: random4.btor .......................................   Passed    0.05 sec
+        Start  94: regr3vl2.btor_rwl_1
+ 72/933 Test #108: regrbfs1.btor_rwl_2 ................................   Passed    0.05 sec
+ 73/933 Test #495: regrembeddedconstraint13.btor_rwl_2 ................   Passed    0.04 sec
+        Start 834: smtextarrayaxiom4.smt2
+        Start 493: regrembeddedconstraint13.btor_rwl_0
+ 74/933 Test #370: binarysearch32s016.smt2 ............................   Passed    1.90 sec
+        Start 842: sqrt4294967297.btor
+ 75/933 Test  #94: regr3vl2.btor_rwl_1 ................................   Passed    0.04 sec
+        Start 458: nextpoweroftwo016.smt2
+ 76/933 Test #895: uremudivaxiom4no.btor ..............................   Passed    0.05 sec
+        Start 507: regrembeddedconstraint4.btor_rwl_2
+ 77/933 Test #493: regrembeddedconstraint13.btor_rwl_0 ................   Passed    0.04 sec
+        Start 100: regr3vl3.btor_rwl_3
+ 78/933 Test #834: smtextarrayaxiom4.smt2 .............................   Passed    0.04 sec
+        Start 523: regrmark3.btor_rwl_1
+ 79/933 Test #842: sqrt4294967297.btor ................................   Passed    0.04 sec
+        Start 132: regrembeddedconstraint6.btor_rwl_1
+ 80/933 Test #507: regrembeddedconstraint4.btor_rwl_2 .................   Passed    0.05 sec
+        Start 524: regrmark3.btor_rwl_2
+ 81/933 Test #458: nextpoweroftwo016.smt2 .............................   Passed    0.05 sec
+        Start 432: hd2.btor_rwl_0
+ 82/933 Test #523: regrmark3.btor_rwl_1 ...............................   Passed    0.04 sec
+        Start 297: swapmem002se.smt2
+ 83/933 Test #100: regr3vl3.btor_rwl_3 ................................   Passed    0.05 sec
+        Start  99: regr3vl3.btor_rwl_2
+ 84/933 Test #132: regrembeddedconstraint6.btor_rwl_1 .................   Passed    0.04 sec
+        Start 502: regrembeddedconstraint2.btor_rwl_1
+ 85/933 Test #524: regrmark3.btor_rwl_2 ...............................   Passed    0.04 sec
+        Start 425: hd16.btor_rwl_0
+ 86/933 Test #432: hd2.btor_rwl_0 .....................................   Passed    0.04 sec
+        Start 447: hd8.btor_rwl_1
+ 87/933 Test  #59: fifo32ia04k05.smt2 .................................   Passed    2.02 sec
+        Start 801: rw93.btor_rwl_1
+ 88/933 Test #297: swapmem002se.smt2 ..................................   Passed    0.04 sec
+        Start 518: regrmark2.btor_rwl_0
+ 89/933 Test #502: regrembeddedconstraint2.btor_rwl_1 .................   Passed    0.04 sec
+        Start  58: factor4294967297.btor
+ 90/933 Test  #99: regr3vl3.btor_rwl_2 ................................   Passed    0.05 sec
+        Start 506: regrembeddedconstraint4.btor_rwl_1
+ 91/933 Test #425: hd16.btor_rwl_0 ....................................   Passed    0.04 sec
+        Start 189: rw134.btor_rwl_0
+ 92/933 Test #801: rw93.btor_rwl_1 ....................................   Passed    0.03 sec
+        Start 233: rw59.btor_rwl_3
+ 93/933 Test #447: hd8.btor_rwl_1 .....................................   Passed    0.04 sec
+        Start 446: hd8.btor_rwl_0
+ 94/933 Test #518: regrmark2.btor_rwl_0 ...............................   Passed    0.04 sec
+        Start  95: regr3vl2.btor_rwl_2
+ 95/933 Test  #58: factor4294967297.btor ..............................   Passed    0.04 sec
+        Start 463: random5.btor_rwl_0
+ 96/933 Test #506: regrembeddedconstraint4.btor_rwl_1 .................   Passed    0.05 sec
+        Start  89: regr3vl1.btor_rwl_0
+ 97/933 Test #189: rw134.btor_rwl_0 ...................................   Passed    0.04 sec
+        Start 433: hd2.btor_rwl_1
+ 98/933 Test #233: rw59.btor_rwl_3 ....................................   Passed    0.04 sec
+        Start 788: rw87.btor_rwl_0
+ 99/933 Test #446: hd8.btor_rwl_0 .....................................   Passed    0.05 sec
+        Start 505: regrembeddedconstraint4.btor_rwl_0
+100/933 Test #463: random5.btor_rwl_0 .................................   Passed    0.04 sec
+        Start 798: rw92.btor_rwl_0
+101/933 Test  #95: regr3vl2.btor_rwl_2 ................................   Passed    0.05 sec
+        Start  92: regr3vl1.btor_rwl_3
+102/933 Test #788: rw87.btor_rwl_0 ....................................   Passed    0.04 sec
+        Start 228: rw45.btor_rwl_0
+103/933 Test  #89: regr3vl1.btor_rwl_0 ................................   Passed    0.05 sec
+        Start 326: wchains002se.smt2
+104/933 Test #433: hd2.btor_rwl_1 .....................................   Passed    0.05 sec
+        Start 190: rw134.btor_rwl_3
+105/933 Test #798: rw92.btor_rwl_0 ....................................   Passed    0.03 sec
+        Start 221: rw179.btor_rwl_3
+106/933 Test #505: regrembeddedconstraint4.btor_rwl_0 .................   Passed    0.05 sec
+        Start 906: write23.btor
+107/933 Test #228: rw45.btor_rwl_0 ....................................   Passed    0.03 sec
+        Start  63: invalidmodel3.btor
+108/933 Test  #92: regr3vl1.btor_rwl_3 ................................   Passed    0.04 sec
+        Start 268: smtextarray3sat2.smt2
+109/933 Test #326: wchains002se.smt2 ..................................   Passed    0.04 sec
+        Start 901: write16.btor
+110/933 Test #221: rw179.btor_rwl_3 ...................................   Passed    0.03 sec
+        Start 460: normaddneg3.btor
+111/933 Test #190: rw134.btor_rwl_3 ...................................   Passed    0.04 sec
+        Start 504: regrembeddedconstraint2.btor_rwl_3
+112/933 Test  #63: invalidmodel3.btor .................................   Passed    0.03 sec
+        Start 110: regrcollectprem.btor
+113/933 Test #906: write23.btor .......................................   Passed    0.04 sec
+114/933 Test #268: smtextarray3sat2.smt2 ..............................   Passed    0.03 sec
+        Start 802: rw94.btor_rwl_0
+        Start 891: udivtheorem1.btor
+115/933 Test #901: write16.btor .......................................   Passed    0.04 sec
+        Start 371: bubsort002un.smt2
+116/933 Test #504: regrembeddedconstraint2.btor_rwl_3 .................   Passed    0.04 sec
+        Start 519: regrmark2.btor_rwl_1
+117/933 Test #802: rw94.btor_rwl_0 ....................................   Passed    0.03 sec
+        Start 497: regrembeddedconstraint14.btor_rwl_0
+118/933 Test #460: normaddneg3.btor ...................................   Passed    0.05 sec
+        Start 804: rw95.btor_rwl_0
+119/933 Test #891: udivtheorem1.btor ..................................   Passed    0.03 sec
+        Start 882: sult.btor
+120/933 Test #110: regrcollectprem.btor ...............................   Passed    0.04 sec
+        Start 797: rw91.btor_rwl_1
+121/933 Test #371: bubsort002un.smt2 ..................................   Passed    0.04 sec
+        Start 212: rw16.btor_rwl_0
+122/933 Test #804: rw95.btor_rwl_0 ....................................   Passed    0.03 sec
+        Start 912: write8.btor
+123/933 Test #519: regrmark2.btor_rwl_1 ...............................   Passed    0.04 sec
+124/933 Test #497: regrembeddedconstraint14.btor_rwl_0 ................   Passed    0.04 sec
+        Start 800: rw93.btor_rwl_0
+        Start  97: regr3vl3.btor_rwl_0
+125/933 Test #797: rw91.btor_rwl_1 ....................................   Passed    0.03 sec
+        Start 220: rw178.btor_rwl_3
+126/933 Test #882: sult.btor ..........................................   Passed    0.04 sec
+        Start 513: regrexpleak2.btor_rwl_0
+127/933 Test #212: rw16.btor_rwl_0 ....................................   Passed    0.04 sec
+        Start 514: regrexpleak2.btor_rwl_1
+128/933 Test #800: rw93.btor_rwl_0 ....................................   Passed    0.03 sec
+        Start 913: write9.btor
+129/933 Test #912: write8.btor ........................................   Passed    0.04 sec
+        Start 806: rw96.btor_rwl_0
+130/933 Test #220: rw178.btor_rwl_3 ...................................   Passed    0.03 sec
+        Start 434: hd20.btor
+131/933 Test #513: regrexpleak2.btor_rwl_0 ............................   Passed    0.04 sec
+        Start 431: hd19.btor
+132/933 Test  #97: regr3vl3.btor_rwl_0 ................................   Passed    0.05 sec
+        Start 847: substitute10.btor
+133/933 Test #913: write9.btor ........................................   Passed    0.04 sec
+        Start 805: rw95.btor_rwl_1
+134/933 Test #514: regrexpleak2.btor_rwl_1 ............................   Passed    0.05 sec
+        Start 496: regrembeddedconstraint13.btor_rwl_3
+135/933 Test #806: rw96.btor_rwl_0 ....................................   Passed    0.04 sec
+        Start 565: rw119.btor_rwl_0
+136/933 Test #434: hd20.btor ..........................................   Passed    0.05 sec
+        Start 267: smtextarray3sat1.smt2
+137/933 Test #847: substitute10.btor ..................................   Passed    0.04 sec
+        Start 566: rw119.btor_rwl_1
+138/933 Test #431: hd19.btor ..........................................   Passed    0.05 sec
+        Start 148: regrlemmaloop_embeddedconstraints.btor_rwl_1
+139/933 Test #565: rw119.btor_rwl_0 ...................................   Passed    0.04 sec
+        Start 673: rw220.smt2_rwl_3
+140/933 Test #805: rw95.btor_rwl_1 ....................................   Passed    0.04 sec
+        Start 792: rw89.btor_rwl_0
+141/933 Test #496: regrembeddedconstraint13.btor_rwl_3 ................   Passed    0.04 sec
+        Start  98: regr3vl3.btor_rwl_1
+142/933 Test #566: rw119.btor_rwl_1 ...................................   Passed    0.04 sec
+        Start 213: rw16.btor_rwl_1
+143/933 Test #267: smtextarray3sat1.smt2 ..............................   Passed    0.05 sec
+        Start 142: regrembeddedconstraint8.btor_rwl_3
+144/933 Test #148: regrlemmaloop_embeddedconstraints.btor_rwl_1 .......   Passed    0.04 sec
+        Start 522: regrmark3.btor_rwl_0
+145/933 Test #673: rw220.smt2_rwl_3 ...................................   Passed    0.04 sec
+        Start 503: regrembeddedconstraint2.btor_rwl_2
+146/933 Test #792: rw89.btor_rwl_0 ....................................   Passed    0.04 sec
+        Start 640: rw191.btor_rwl_3
+147/933 Test  #98: regr3vl3.btor_rwl_1 ................................   Passed    0.05 sec
+        Start  62: invalidmodel2.smt2_xl=0_ml=0_rwl=2
+148/933 Test #142: regrembeddedconstraint8.btor_rwl_3 .................   Passed    0.05 sec
+        Start  86: read3.btor
+149/933 Test #522: regrmark3.btor_rwl_0 ...............................   Passed    0.05 sec
+        Start  91: regr3vl1.btor_rwl_2
+150/933 Test #213: rw16.btor_rwl_1 ....................................   Passed    0.05 sec
+        Start 725: rw53.btor_rwl_0
+151/933 Test #640: rw191.btor_rwl_3 ...................................   Passed    0.04 sec
+        Start  44: ext12.btor
+152/933 Test #503: regrembeddedconstraint2.btor_rwl_2 .................   Passed    0.05 sec
+        Start 846: sqrt7.btor
+153/933 Test  #62: invalidmodel2.smt2_xl=0_ml=0_rwl=2 .................   Passed    0.05 sec
+154/933 Test  #86: read3.btor .........................................   Passed    0.04 sec
+        Start 861: substitute23.btor
+        Start 131: regrembeddedconstraint6.btor_rwl_0
+155/933 Test #725: rw53.btor_rwl_0 ....................................   Passed    0.05 sec
+        Start 440: hd5.btor_rwl_0
+156/933 Test  #91: regr3vl1.btor_rwl_2 ................................   Passed    0.05 sec
+        Start  67: lin0.btor
+157/933 Test  #44: ext12.btor .........................................   Passed    0.04 sec
+        Start 561: rw117.btor_rwl_0
+158/933 Test #846: sqrt7.btor .........................................   Passed    0.04 sec
+        Start 258: smtashr2.smt2
+159/933 Test #861: substitute23.btor ..................................   Passed    0.05 sec
+        Start 883: sult2.btor
+160/933 Test #131: regrembeddedconstraint6.btor_rwl_0 .................   Passed    0.06 sec
+        Start 634: rw187.btor_rwl_3
+161/933 Test  #67: lin0.btor ..........................................   Passed    0.04 sec
+        Start 304: ultsubst4.btor_rwl_0
+162/933 Test #440: hd5.btor_rwl_0 .....................................   Passed    0.05 sec
+        Start 601: rw151.btor_rwl_0
+163/933 Test #561: rw117.btor_rwl_0 ...................................   Passed    0.05 sec
+164/933 Test #258: smtashr2.smt2 ......................................   Passed    0.05 sec
+        Start 426: hd16.btor_rwl_1
+        Start 285: sqrt25.btor
+165/933 Test #883: sult2.btor .........................................   Passed    0.05 sec
+        Start 641: rw192.btor_rwl_3
+166/933 Test #634: rw187.btor_rwl_3 ...................................   Passed    0.04 sec
+        Start 727: rw54.btor_rwl_0
+167/933 Test #304: ultsubst4.btor_rwl_0 ...............................   Passed    0.04 sec
+        Start 799: rw92.btor_rwl_1
+168/933 Test #601: rw151.btor_rwl_0 ...................................   Passed    0.04 sec
+        Start 420: hd13.btor_rwl_1
+169/933 Test #285: sqrt25.btor ........................................   Passed    0.04 sec
+        Start 301: ultsubst2.btor_rwl_2
+170/933 Test #426: hd16.btor_rwl_1 ....................................   Passed    0.05 sec
+        Start 272: smtextarray3sat6.smt2
+171/933 Test #641: rw192.btor_rwl_3 ...................................   Passed    0.04 sec
+        Start 302: ultsubst3.btor_rwl_0
+172/933 Test #799: rw92.btor_rwl_1 ....................................   Passed    0.04 sec
+        Start 144: regrembeddedconstraint9.btor_rwl_1
+173/933 Test #420: hd13.btor_rwl_1 ....................................   Passed    0.04 sec
+        Start 145: regrembeddedconstraint9.btor_rwl_2
+174/933 Test #727: rw54.btor_rwl_0 ....................................   Passed    0.06 sec
+        Start 604: rw152.btor_rwl_3
+175/933 Test #301: ultsubst2.btor_rwl_2 ...............................   Passed    0.04 sec
+        Start 786: rw86.btor_rwl_0
+176/933 Test #302: ultsubst3.btor_rwl_0 ...............................   Passed    0.04 sec
+        Start  93: regr3vl2.btor_rwl_0
+177/933 Test #272: smtextarray3sat6.smt2 ..............................   Passed    0.05 sec
+        Start  66: lambda1.btor
+178/933 Test #145: regrembeddedconstraint9.btor_rwl_2 .................   Passed    0.04 sec
+        Start 602: rw151.btor_rwl_3
+179/933 Test #144: regrembeddedconstraint9.btor_rwl_1 .................   Passed    0.05 sec
+        Start 482: regrcalypto1.smt2
+180/933 Test #604: rw152.btor_rwl_3 ...................................   Passed    0.05 sec
+        Start 644: rw195.btor_rwl_3
+181/933 Test #786: rw86.btor_rwl_0 ....................................   Passed    0.05 sec
+182/933 Test  #66: lambda1.btor .......................................   Passed    0.04 sec
+        Start 855: substitute18.btor
+        Start 581: rw129.btor_rwl_0
+183/933 Test  #93: regr3vl2.btor_rwl_0 ................................   Passed    0.06 sec
+        Start 845: sqrt65537.btor
+184/933 Test #602: rw151.btor_rwl_3 ...................................   Passed    0.05 sec
+        Start 300: ultsubst2.btor_rwl_0
+185/933 Test #644: rw195.btor_rwl_3 ...................................   Passed    0.04 sec
+        Start 296: substitute5.btor
+186/933 Test #482: regrcalypto1.smt2 ..................................   Passed    0.05 sec
+        Start 905: write22.btor
+187/933 Test #855: substitute18.btor ..................................   Passed    0.04 sec
+        Start 854: substitute17.btor
+188/933 Test #581: rw129.btor_rwl_0 ...................................   Passed    0.05 sec
+        Start 803: rw94.btor_rwl_1
+189/933 Test #300: ultsubst2.btor_rwl_0 ...............................   Passed    0.04 sec
+        Start 547: rw108.btor_rwl_0
+190/933 Test #845: sqrt65537.btor .....................................   Passed    0.05 sec
+        Start 642: rw193.btor_rwl_3
+191/933 Test #296: substitute5.btor ...................................   Passed    0.04 sec
+        Start 645: rw196.btor_rwl_3
+192/933 Test #905: write22.btor .......................................   Passed    0.05 sec
+        Start 520: regrmark2.btor_rwl_2
+193/933 Test #854: substitute17.btor ..................................   Passed    0.04 sec
+        Start 491: regrembeddedconstraint12.btor_rwl_2
+194/933 Test #803: rw94.btor_rwl_1 ....................................   Passed    0.04 sec
+        Start 143: regrembeddedconstraint9.btor_rwl_0
+195/933 Test #642: rw193.btor_rwl_3 ...................................   Passed    0.04 sec
+        Start 848: substitute11.btor
+196/933 Test #645: rw196.btor_rwl_3 ...................................   Passed    0.04 sec
+        Start 141: regrembeddedconstraint8.btor_rwl_2
+197/933 Test #547: rw108.btor_rwl_0 ...................................   Passed    0.05 sec
+        Start 964: nondestr_subst7.smt2_i_nondestrsubst_SE_cadical
+198/933 Test #520: regrmark2.btor_rwl_2 ...............................   Passed    0.05 sec
+        Start 731: rw56.btor_rwl_0
+199/933 Test #143: regrembeddedconstraint9.btor_rwl_0 .................   Passed    0.04 sec
+        Start 599: rw150.btor_rwl_0
+200/933 Test #491: regrembeddedconstraint12.btor_rwl_2 ................   Passed    0.05 sec
+        Start 232: rw59.btor_rwl_0
+201/933 Test #848: substitute11.btor ..................................   Passed    0.04 sec
+202/933 Test #141: regrembeddedconstraint8.btor_rwl_2 .................   Passed    0.04 sec
+        Start 643: rw194.btor_rwl_3
+        Start 916: arrayeqerr2.btor
+203/933 Test #964: nondestr_subst7.smt2_i_nondestrsubst_SE_cadical ....   Passed    0.05 sec
+        Start 489: regrembeddedconstraint12.btor_rwl_0
+204/933 Test #731: rw56.btor_rwl_0 ....................................   Passed    0.04 sec
+        Start 109: regrbfs1.btor_rwl_3
+205/933 Test #599: rw150.btor_rwl_0 ...................................   Passed    0.04 sec
+        Start 944: smtor.smt2_m
+206/933 Test #232: rw59.btor_rwl_0 ....................................   Passed    0.03 sec
+        Start 559: rw116.btor_rwl_0
+207/933 Test #916: arrayeqerr2.btor ...................................   Passed    0.04 sec
+        Start  34: arraycond1.btor
+208/933 Test #643: rw194.btor_rwl_3 ...................................   Passed    0.04 sec
+        Start 295: substitute40.btor
+209/933 Test #489: regrembeddedconstraint12.btor_rwl_0 ................   Passed    0.04 sec
+        Start 603: rw152.btor_rwl_0
+210/933 Test #944: smtor.smt2_m .......................................   Passed    0.03 sec
+        Start 197: rw139.btor_rwl_0
+211/933 Test #559: rw116.btor_rwl_0 ...................................   Passed    0.04 sec
+        Start 638: rw19.btor_rwl_1
+212/933 Test #109: regrbfs1.btor_rwl_3 ................................   Passed    0.05 sec
+        Start 637: rw19.btor_rwl_0
+213/933 Test  #34: arraycond1.btor ....................................   Passed    0.03 sec
+        Start 140: regrembeddedconstraint8.btor_rwl_1
+214/933 Test #295: substitute40.btor ..................................   Passed    0.04 sec
+        Start 287: sqrt4295098369.btor
+215/933 Test #603: rw152.btor_rwl_0 ...................................   Passed    0.04 sec
+        Start 138: regrembeddedconstraint7.btor_rwl_3
+216/933 Test #197: rw139.btor_rwl_0 ...................................   Passed    0.04 sec
+        Start 902: write17.btor
+217/933 Test #638: rw19.btor_rwl_1 ....................................   Passed    0.04 sec
+        Start 894: uremudivaxiom4.btor
+218/933 Test #140: regrembeddedconstraint8.btor_rwl_1 .................   Passed    0.04 sec
+        Start 595: rw147.btor_rwl_0
+219/933 Test #637: rw19.btor_rwl_0 ....................................   Passed    0.05 sec
+        Start 636: rw189.btor_rwl_3
+220/933 Test #287: sqrt4295098369.btor ................................   Passed    0.04 sec
+        Start 752: rw69.btor_rwl_0
+221/933 Test #138: regrembeddedconstraint7.btor_rwl_3 .................   Passed    0.04 sec
+        Start 105: regrbetacache1.btor_br_all
+222/933 Test #902: write17.btor .......................................   Passed    0.04 sec
+        Start 885: twocomplementassub.btor
+223/933 Test #894: uremudivaxiom4.btor ................................   Passed    0.04 sec
+        Start 281: smtshl3.smt2
+224/933 Test #595: rw147.btor_rwl_0 ...................................   Passed    0.04 sec
+        Start 308: ultsubst6.btor_rwl_0
+225/933 Test #636: rw189.btor_rwl_3 ...................................   Passed    0.04 sec
+        Start 844: sqrt53.btor
+226/933 Test #752: rw69.btor_rwl_0 ....................................   Passed    0.04 sec
+        Start 564: rw118.btor_rwl_1
+227/933 Test #105: regrbetacache1.btor_br_all .........................   Passed    0.04 sec
+        Start 115: regrembeddedconstraint10.btor_rwl_0
+228/933 Test #885: twocomplementassub.btor ............................   Passed    0.04 sec
+        Start 252: sc12fuzzcheck2.smt2
+229/933 Test #281: smtshl3.smt2 .......................................   Passed    0.04 sec
+        Start 187: rw133.btor_rwl_0
+230/933 Test #308: ultsubst6.btor_rwl_0 ...............................   Passed    0.04 sec
+        Start 515: regrexpleak2.btor_rwl_2
+231/933 Test #844: sqrt53.btor ........................................   Passed    0.04 sec
+        Start 260: smtextarray1sat0.smt2
+232/933 Test #564: rw118.btor_rwl_1 ...................................   Passed    0.04 sec
+        Start 915: arrayeqerr1.btor
+233/933 Test #115: regrembeddedconstraint10.btor_rwl_0 ................   Passed    0.04 sec
+        Start 578: rw127.btor_rwl_3
+234/933 Test #252: sc12fuzzcheck2.smt2 ................................   Passed    0.04 sec
+        Start 567: rw120.btor_rwl_0
+235/933 Test #187: rw133.btor_rwl_0 ...................................   Passed    0.04 sec
+        Start  68: lin1.btor
+236/933 Test #260: smtextarray1sat0.smt2 ..............................   Passed    0.04 sec
+        Start 271: smtextarray3sat5.smt2
+237/933 Test #515: regrexpleak2.btor_rwl_2 ............................   Passed    0.05 sec
+        Start 139: regrembeddedconstraint8.btor_rwl_0
+238/933 Test #915: arrayeqerr1.btor ...................................   Passed    0.04 sec
+        Start 303: ultsubst3.btor_rwl_2
+239/933 Test #578: rw127.btor_rwl_3 ...................................   Passed    0.04 sec
+        Start 790: rw88.btor_rwl_0
+240/933 Test #567: rw120.btor_rwl_0 ...................................   Passed    0.04 sec
+        Start 943: smtnotvar.smt2_m
+241/933 Test  #68: lin1.btor ..........................................   Passed    0.04 sec
+        Start 320: write12.btor
+242/933 Test #139: regrembeddedconstraint8.btor_rwl_0 .................   Passed    0.04 sec
+        Start 866: substitute28.btor
+243/933 Test #303: ultsubst3.btor_rwl_2 ...............................   Passed    0.04 sec
+        Start 646: rw197.btor_rwl_3
+244/933 Test #271: smtextarray3sat5.smt2 ..............................   Passed    0.05 sec
+        Start 321: write15.btor
+245/933 Test #790: rw88.btor_rwl_0 ....................................   Passed    0.04 sec
+        Start 305: ultsubst4.btor_rwl_2
+246/933 Test #943: smtnotvar.smt2_m ...................................   Passed    0.04 sec
+        Start 563: rw118.btor_rwl_0
+247/933 Test #320: write12.btor .......................................   Passed    0.04 sec
+        Start 808: rw97.btor_rwl_0
+248/933 Test #866: substitute28.btor ..................................   Passed    0.04 sec
+        Start 525: regrmark3.btor_rwl_3
+249/933 Test #646: rw197.btor_rwl_3 ...................................   Passed    0.04 sec
+        Start 269: smtextarray3sat3.smt2
+250/933 Test #305: ultsubst4.btor_rwl_2 ...............................   Passed    0.03 sec
+        Start 273: smtextarray3sat7.smt2
+251/933 Test #563: rw118.btor_rwl_0 ...................................   Passed    0.04 sec
+        Start 423: hd15.btor_rwl_0
+252/933 Test #321: write15.btor .......................................   Passed    0.05 sec
+        Start 327: 3vl1.btor_rwl_0
+253/933 Test #808: rw97.btor_rwl_0 ....................................   Passed    0.05 sec
+        Start 942: smtiff.smt2_m
+254/933 Test #269: smtextarray3sat3.smt2 ..............................   Passed    0.04 sec
+255/933 Test #273: smtextarray3sat7.smt2 ..............................   Passed    0.04 sec
+        Start 569: rw123.btor_rwl_0
+        Start 424: hd15.btor_rwl_1
+256/933 Test #525: regrmark3.btor_rwl_3 ...............................   Passed    0.05 sec
+        Start  65: lazyreadwritebug1.btor
+257/933 Test #327: 3vl1.btor_rwl_0 ....................................   Passed    0.04 sec
+        Start 832: smtextarrayaxiom3.smt2
+258/933 Test #423: hd15.btor_rwl_0 ....................................   Passed    0.05 sec
+        Start 639: rw190.btor_rwl_3
+259/933 Test #942: smtiff.smt2_m ......................................   Passed    0.04 sec
+        Start 114: regrdomabst4.btor
+260/933 Test #569: rw123.btor_rwl_0 ...................................   Passed    0.04 sec
+        Start 868: substitute30.btor
+261/933 Test  #65: lazyreadwritebug1.btor .............................   Passed    0.05 sec
+        Start 835: smtextarrayaxiom4uf.smt2
+262/933 Test #639: rw190.btor_rwl_3 ...................................   Passed    0.04 sec
+        Start 278: smtrotate.smt2
+263/933 Test #424: hd15.btor_rwl_1 ....................................   Passed    0.06 sec
+        Start 864: substitute26.btor
+264/933 Test #832: smtextarrayaxiom3.smt2 .............................   Passed    0.05 sec
+        Start  64: issue96.smt2
+265/933 Test #114: regrdomabst4.btor ..................................   Passed    0.05 sec
+        Start 184: rw122.btor_rwl_1
+266/933 Test #868: substitute30.btor ..................................   Passed    0.05 sec
+        Start 796: rw91.btor_rwl_0
+267/933 Test #835: smtextarrayaxiom4uf.smt2 ...........................   Passed    0.04 sec
+        Start 865: substitute27.btor
+268/933 Test #278: smtrotate.smt2 .....................................   Passed    0.04 sec
+        Start 774: rw80.btor_rwl_0
+269/933 Test #864: substitute26.btor ..................................   Passed    0.04 sec
+        Start 306: ultsubst5.btor_rwl_0
+270/933 Test  #64: issue96.smt2 .......................................   Passed    0.04 sec
+        Start 862: substitute24.btor
+271/933 Test #184: rw122.btor_rwl_1 ...................................   Passed    0.04 sec
+        Start 275: smtlshr2.smt2
+272/933 Test #796: rw91.btor_rwl_0 ....................................   Passed    0.04 sec
+        Start 826: smtaxiommccarthy.smt2
+273/933 Test #865: substitute27.btor ..................................   Passed    0.03 sec
+274/933 Test #774: rw80.btor_rwl_0 ....................................   Passed    0.03 sec
+275/933 Test #306: ultsubst5.btor_rwl_0 ...............................   Passed    0.03 sec
+        Start 224: rw212.smt2_rwl_3
+        Start 551: rw110.btor_rwl_0
+        Start 274: smtlshr1.smt2
+276/933 Test #862: substitute24.btor ..................................   Passed    0.03 sec
+        Start 872: substitute34.btor
+277/933 Test #275: smtlshr2.smt2 ......................................   Passed    0.03 sec
+        Start 486: regrembeddedconstraint1.btor_rwl_1
+278/933 Test #551: rw110.btor_rwl_0 ...................................   Passed    0.03 sec
+        Start 200: rw140.btor_rwl_3
+279/933 Test #274: smtlshr1.smt2 ......................................   Passed    0.03 sec
+        Start 815: rwpropindexplusconst1.btor_rwl_0
+280/933 Test #224: rw212.smt2_rwl_3 ...................................   Passed    0.03 sec
+        Start 345: andopt14.btor
+281/933 Test #872: substitute34.btor ..................................   Passed    0.03 sec
+        Start 892: ulttheorem1.btor
+282/933 Test #826: smtaxiommccarthy.smt2 ..............................   Passed    0.04 sec
+        Start 262: smtextarray2sat0.smt2
+283/933 Test #486: regrembeddedconstraint1.btor_rwl_1 .................   Passed    0.04 sec
+        Start 225: rw216.smt2_rwl_3
+284/933 Test #345: andopt14.btor ......................................   Passed    0.04 sec
+        Start 137: regrembeddedconstraint7.btor_rwl_2
+285/933 Test #200: rw140.btor_rwl_3 ...................................   Passed    0.04 sec
+        Start 299: ultsubst1.btor_rwl_2
+286/933 Test #815: rwpropindexplusconst1.btor_rwl_0 ...................   Passed    0.05 sec
+        Start  46: ext17.btor
+287/933 Test #892: ulttheorem1.btor ...................................   Passed    0.05 sec
+288/933 Test #262: smtextarray2sat0.smt2 ..............................   Passed    0.05 sec
+        Start 850: substitute13.btor
+        Start 633: rw186.btor_rwl_3
+289/933 Test #225: rw216.smt2_rwl_3 ...................................   Passed    0.05 sec
+290/933 Test #137: regrembeddedconstraint7.btor_rwl_2 .................   Passed    0.04 sec
+        Start 177: rw9.btor
+        Start 807: rw96.btor_rwl_1
+291/933 Test #299: ultsubst1.btor_rwl_2 ...............................   Passed    0.04 sec
+292/933 Test  #46: ext17.btor .........................................   Passed    0.04 sec
+        Start 417: hd12.btor_rwl_0
+        Start 613: rw160.btor_rwl_1
+293/933 Test #850: substitute13.btor ..................................   Passed    0.04 sec
+        Start 231: rw58.btor_rwl_3
+294/933 Test #633: rw186.btor_rwl_3 ...................................   Passed    0.04 sec
+        Start 950: nondestr_subst12.smt2_i_nondestrsubst_SE_cadical
+295/933 Test #177: rw9.btor ...........................................   Passed    0.03 sec
+        Start 266: smtextarray3sat0.smt2
+296/933 Test #807: rw96.btor_rwl_1 ....................................   Passed    0.04 sec
+        Start 773: rw79.btor_rwl_3
+297/933 Test #417: hd12.btor_rwl_0 ....................................   Passed    0.04 sec
+        Start 226: rw44.btor_rwl_0
+298/933 Test #231: rw58.btor_rwl_3 ....................................   Passed    0.03 sec
+        Start 265: smtextarray2sat3.smt2
+299/933 Test #613: rw160.btor_rwl_1 ...................................   Passed    0.04 sec
+        Start 907: write24.btor
+300/933 Test #950: nondestr_subst12.smt2_i_nondestrsubst_SE_cadical ...   Passed    0.04 sec
+        Start 162: rw113.btor_rwl_0
+301/933 Test #266: smtextarray3sat0.smt2 ..............................   Passed    0.03 sec
+        Start 195: rw138.btor_rwl_0
+302/933 Test #226: rw44.btor_rwl_0 ....................................   Passed    0.03 sec
+        Start 917: concatslice1.btor_rwl_1_db
+303/933 Test #265: smtextarray2sat3.smt2 ..............................   Passed    0.03 sec
+        Start 589: rw144.btor_rwl_0
+304/933 Test #773: rw79.btor_rwl_3 ....................................   Passed    0.04 sec
+        Start 170: rw2.btor
+305/933 Test #907: write24.btor .......................................   Passed    0.04 sec
+        Start 198: rw139.btor_rwl_3
+306/933 Test #162: rw113.btor_rwl_0 ...................................   Passed    0.04 sec
+        Start 856: substitute19.btor
+307/933 Test #917: concatslice1.btor_rwl_1_db .........................   Passed    0.04 sec
+        Start 188: rw133.btor_rwl_1
+308/933 Test #195: rw138.btor_rwl_0 ...................................   Passed    0.04 sec
+        Start 570: rw123.btor_rwl_1
+309/933 Test #170: rw2.btor ...........................................   Passed    0.03 sec
+        Start 264: smtextarray2sat2.smt2
+310/933 Test #589: rw144.btor_rwl_0 ...................................   Passed    0.04 sec
+        Start 568: rw120.btor_rwl_1
+311/933 Test #198: rw139.btor_rwl_3 ...................................   Passed    0.04 sec
+        Start 858: substitute20.btor
+312/933 Test #856: substitute19.btor ..................................   Passed    0.04 sec
+        Start 623: rw174.btor_rwl_1
+313/933 Test #570: rw123.btor_rwl_1 ...................................   Passed    0.03 sec
+        Start 117: regrembeddedconstraint10.btor_rwl_2
+314/933 Test #188: rw133.btor_rwl_1 ...................................   Passed    0.04 sec
+        Start 209: rw153.btor_rwl_0
+315/933 Test #264: smtextarray2sat2.smt2 ..............................   Passed    0.04 sec
+316/933 Test #568: rw120.btor_rwl_1 ...................................   Passed    0.04 sec
+        Start 922: dumpsmt2.btor_rwl_0_ds
+        Start 261: smtextarray1sat1.smt2
+317/933 Test #858: substitute20.btor ..................................   Passed    0.03 sec
+        Start 146: regrembeddedconstraint9.btor_rwl_3
+318/933 Test #623: rw174.btor_rwl_1 ...................................   Passed    0.03 sec
+        Start 276: smtlshr3.smt2
+319/933 Test #117: regrembeddedconstraint10.btor_rwl_2 ................   Passed    0.04 sec
+320/933 Test #209: rw153.btor_rwl_0 ...................................   Passed    0.03 sec
+        Start 851: substitute14.btor
+        Start 618: rw165.btor_rwl_1
+321/933 Test #261: smtextarray1sat1.smt2 ..............................   Passed    0.04 sec
+        Start 344: andopt13.btor
+322/933 Test #146: regrembeddedconstraint9.btor_rwl_3 .................   Passed    0.03 sec
+        Start 852: substitute15.btor
+323/933 Test #922: dumpsmt2.btor_rwl_0_ds .............................   Passed    0.04 sec
+        Start 880: substitute8.btor
+324/933 Test #276: smtlshr3.smt2 ......................................   Passed    0.04 sec
+        Start 194: rw137.btor_rwl_3
+325/933 Test #618: rw165.btor_rwl_1 ...................................   Passed    0.03 sec
+        Start 849: substitute12.btor
+326/933 Test #851: substitute14.btor ..................................   Passed    0.04 sec
+        Start 116: regrembeddedconstraint10.btor_rwl_1
+327/933 Test #344: andopt13.btor ......................................   Passed    0.04 sec
+        Start 286: sqrt4.btor
+328/933 Test #880: substitute8.btor ...................................   Passed    0.03 sec
+        Start 208: rw148.btor_rwl_3
+329/933 Test #852: substitute15.btor ..................................   Passed    0.04 sec
+        Start 911: write7.btor
+330/933 Test #194: rw137.btor_rwl_3 ...................................   Passed    0.03 sec
+        Start 452: issue97.smt2
+331/933 Test #849: substitute12.btor ..................................   Passed    0.04 sec
+        Start  54: factor18446744073709551617xconst.btor
+332/933 Test #116: regrembeddedconstraint10.btor_rwl_1 ................   Passed    0.03 sec
+        Start 543: rw106.btor_rwl_0
+333/933 Test #208: rw148.btor_rwl_3 ...................................   Passed    0.04 sec
+        Start 392: ext19.btor
+334/933 Test #286: sqrt4.btor .........................................   Passed    0.04 sec
+        Start 783: rw84.btor_rwl_1
+335/933 Test #911: write7.btor ........................................   Passed    0.03 sec
+        Start 307: ultsubst5.btor_rwl_2
+336/933 Test #452: issue97.smt2 .......................................   Passed    0.04 sec
+        Start 794: rw90.btor_rwl_0
+337/933 Test #543: rw106.btor_rwl_0 ...................................   Passed    0.04 sec
+        Start 878: substitute6.btor
+338/933 Test  #54: factor18446744073709551617xconst.btor ..............   Passed    0.05 sec
+        Start 353: andopt6.btor
+339/933 Test #392: ext19.btor .........................................   Passed    0.04 sec
+        Start  69: lin2.btor
+340/933 Test #783: rw84.btor_rwl_1 ....................................   Passed    0.04 sec
+341/933 Test #307: ultsubst5.btor_rwl_2 ...............................   Passed    0.04 sec
+        Start 230: rw58.btor_rwl_0
+        Start 402: ext29.btor
+342/933 Test #794: rw90.btor_rwl_0 ....................................   Passed    0.04 sec
+        Start 914: arrayeqerr0.btor
+343/933 Test #878: substitute6.btor ...................................   Passed    0.04 sec
+        Start 255: sll_same_bw.btor
+344/933 Test  #69: lin2.btor ..........................................   Passed    0.04 sec
+        Start 619: rw170.btor_rwl_1
+345/933 Test #353: andopt6.btor .......................................   Passed    0.04 sec
+        Start 582: rw129.btor_rwl_3
+346/933 Test #230: rw58.btor_rwl_0 ....................................   Passed    0.04 sec
+        Start  40: arraycond4.btor
+347/933 Test #402: ext29.btor .........................................   Passed    0.04 sec
+        Start 562: rw117.btor_rwl_1
+348/933 Test #914: arrayeqerr0.btor ...................................   Passed    0.04 sec
+        Start 681: rw26.btor_rwl_0
+349/933 Test #619: rw170.btor_rwl_1 ...................................   Passed    0.04 sec
+        Start 468: read16.btor
+350/933 Test #255: sll_same_bw.btor ...................................   Passed    0.05 sec
+        Start 298: ultsubst1.btor_rwl_0
+351/933 Test #582: rw129.btor_rwl_3 ...................................   Passed    0.04 sec
+        Start 876: substitute38.btor
+352/933 Test #562: rw117.btor_rwl_1 ...................................   Passed    0.04 sec
+        Start 614: rw161.btor_rwl_1
+353/933 Test  #40: arraycond4.btor ....................................   Passed    0.05 sec
+        Start 863: substitute25.btor
+354/933 Test #681: rw26.btor_rwl_0 ....................................   Passed    0.04 sec
+        Start  57: factor4294967295.btor
+355/933 Test #468: read16.btor ........................................   Passed    0.04 sec
+        Start 546: rw107.btor_rwl_1
+356/933 Test #298: ultsubst1.btor_rwl_0 ...............................   Passed    0.04 sec
+        Start 654: rw203.btor_rwl_3
+357/933 Test #863: substitute25.btor ..................................   Passed    0.04 sec
+        Start 136: regrembeddedconstraint7.btor_rwl_1
+358/933 Test #876: substitute38.btor ..................................   Passed    0.04 sec
+359/933 Test #614: rw161.btor_rwl_1 ...................................   Passed    0.04 sec
+        Start 541: rw105.btor_rwl_0
+        Start 294: substitute4.btor
+360/933 Test  #57: factor4294967295.btor ..............................   Passed    0.04 sec
+        Start 229: rw45.btor_rwl_1
+361/933 Test #654: rw203.btor_rwl_3 ...................................   Passed    0.03 sec
+        Start 685: rw28.btor_rwl_0
+362/933 Test #546: rw107.btor_rwl_1 ...................................   Passed    0.04 sec
+        Start 341: andopt10.btor
+363/933 Test #541: rw105.btor_rwl_0 ...................................   Passed    0.03 sec
+        Start 635: rw188.btor_rwl_3
+364/933 Test #294: substitute4.btor ...................................   Passed    0.03 sec
+        Start 830: smtextarrayaxiom2.smt2
+365/933 Test #136: regrembeddedconstraint7.btor_rwl_1 .................   Passed    0.04 sec
+        Start 679: rw25.btor_rwl_0
+366/933 Test #341: andopt10.btor ......................................   Passed    0.03 sec
+        Start 121: regrembeddedconstraint11.btor_rwl_2
+367/933 Test #685: rw28.btor_rwl_0 ....................................   Passed    0.03 sec
+        Start 199: rw140.btor_rwl_0
+368/933 Test #229: rw45.btor_rwl_1 ....................................   Passed    0.04 sec
+        Start 647: rw198.btor_rwl_3
+369/933 Test #830: smtextarrayaxiom2.smt2 .............................   Passed    0.03 sec
+        Start 795: rw90.btor_rwl_1
+370/933 Test #635: rw188.btor_rwl_3 ...................................   Passed    0.03 sec
+        Start 620: rw171.btor_rwl_1
+371/933 Test #679: rw25.btor_rwl_0 ....................................   Passed    0.03 sec
+        Start 135: regrembeddedconstraint7.btor_rwl_0
+372/933 Test #121: regrembeddedconstraint11.btor_rwl_2 ................   Passed    0.04 sec
+373/933 Test #199: rw140.btor_rwl_0 ...................................   Passed    0.03 sec
+        Start 469: read17.btor
+        Start 831: smtextarrayaxiom2uf.smt2
+374/933 Test #647: rw198.btor_rwl_3 ...................................   Passed    0.04 sec
+        Start 577: rw127.btor_rwl_0
+375/933 Test #795: rw90.btor_rwl_1 ....................................   Passed    0.04 sec
+376/933 Test #620: rw171.btor_rwl_1 ...................................   Passed    0.04 sec
+        Start 853: substitute16.btor
+        Start 748: rw67.btor_rwl_0
+377/933 Test #135: regrembeddedconstraint7.btor_rwl_0 .................   Passed    0.03 sec
+        Start 490: regrembeddedconstraint12.btor_rwl_1
+378/933 Test #469: read17.btor ........................................   Passed    0.03 sec
+        Start 836: smtfalse.smt2
+379/933 Test #577: rw127.btor_rwl_0 ...................................   Passed    0.03 sec
+        Start 205: rw143.btor_rwl_0
+380/933 Test #748: rw67.btor_rwl_0 ....................................   Passed    0.03 sec
+        Start 127: regrembeddedconstraint5.btor_rwl_0
+381/933 Test #853: substitute16.btor ..................................   Passed    0.03 sec
+        Start 909: write4.btor
+382/933 Test #831: smtextarrayaxiom2uf.smt2 ...........................   Passed    0.04 sec
+        Start 948: nondestr_subst10.smt2_i_nondestrsubst_SE_cadical
+383/933 Test #490: regrembeddedconstraint12.btor_rwl_1 ................   Passed    0.04 sec
+        Start 147: regrencparamapps.smt2
+384/933 Test #836: smtfalse.smt2 ......................................   Passed    0.03 sec
+385/933 Test #205: rw143.btor_rwl_0 ...................................   Passed    0.03 sec
+        Start 772: rw79.btor_rwl_0
+        Start 781: rw83.btor_rwl_1
+386/933 Test #127: regrembeddedconstraint5.btor_rwl_0 .................   Passed    0.03 sec
+        Start 500: regrembeddedconstraint14.btor_rwl_3
+387/933 Test #948: nondestr_subst10.smt2_i_nondestrsubst_SE_cadical ...   Passed    0.04 sec
+        Start 780: rw83.btor_rwl_0
+388/933 Test #909: write4.btor ........................................   Passed    0.04 sec
+        Start 860: substitute22.btor
+389/933 Test #147: regrencparamapps.smt2 ..............................   Passed    0.04 sec
+        Start 587: rw136.btor_rwl_0
+390/933 Test #772: rw79.btor_rwl_0 ....................................   Passed    0.03 sec
+        Start 467: read11.btor
+391/933 Test #781: rw83.btor_rwl_1 ....................................   Passed    0.03 sec
+        Start 150: regrmark1.btor_rwl_1
+392/933 Test #500: regrembeddedconstraint14.btor_rwl_3 ................   Passed    0.04 sec
+393/933 Test #780: rw83.btor_rwl_0 ....................................   Passed    0.04 sec
+        Start 703: rw37.btor_rwl_0
+        Start 605: rw154.btor_rwl_0
+394/933 Test #860: substitute22.btor ..................................   Passed    0.04 sec
+        Start 471: read2.btor
+395/933 Test #587: rw136.btor_rwl_0 ...................................   Passed    0.04 sec
+        Start  85: read18.btor
+396/933 Test #467: read11.btor ........................................   Passed    0.04 sec
+        Start 215: rw167.btor_rwl_1
+397/933 Test #150: regrmark1.btor_rwl_1 ...............................   Passed    0.04 sec
+        Start 478: read7.btor
+398/933 Test #703: rw37.btor_rwl_0 ....................................   Passed    0.04 sec
+        Start 227: rw44.btor_rwl_1
+399/933 Test #605: rw154.btor_rwl_0 ...................................   Passed    0.04 sec
+        Start 775: rw80.btor_rwl_3
+400/933 Test #471: read2.btor .........................................   Passed    0.04 sec
+        Start 606: rw154.btor_rwl_1
+401/933 Test  #85: read18.btor ........................................   Passed    0.04 sec
+        Start 207: rw148.btor_rwl_0
+402/933 Test #215: rw167.btor_rwl_1 ...................................   Passed    0.04 sec
+        Start 192: rw135.btor_rwl_3
+403/933 Test #478: read7.btor .........................................   Passed    0.03 sec
+        Start 245: rwpropindexpluszero6.btor_rwl_0
+404/933 Test #775: rw80.btor_rwl_3 ....................................   Passed    0.03 sec
+        Start 183: rw122.btor_rwl_0
+405/933 Test #227: rw44.btor_rwl_1 ....................................   Passed    0.04 sec
+406/933 Test #606: rw154.btor_rwl_1 ...................................   Passed    0.03 sec
+        Start 343: andopt12.btor
+        Start 186: rw132.btor_rwl_1
+407/933 Test #207: rw148.btor_rwl_0 ...................................   Passed    0.03 sec
+        Start 176: rw8.btor
+408/933 Test #245: rwpropindexpluszero6.btor_rwl_0 ....................   Passed    0.03 sec
+        Start 263: smtextarray2sat1.smt2
+409/933 Test #192: rw135.btor_rwl_3 ...................................   Passed    0.04 sec
+        Start  75: proxybug.btor
+410/933 Test #183: rw122.btor_rwl_0 ...................................   Passed    0.03 sec
+411/933 Test #343: andopt12.btor ......................................   Passed    0.03 sec
+        Start 527: regrpointerchasing1.btor
+        Start 593: rw146.btor_rwl_0
+412/933 Test #186: rw132.btor_rwl_1 ...................................   Passed    0.03 sec
+        Start 945: smtvar.smt2_m
+413/933 Test #176: rw8.btor ...........................................   Passed    0.03 sec
+        Start 283: smttrue.smt2
+414/933 Test  #75: proxybug.btor ......................................   Passed    0.03 sec
+        Start 173: rw5.btor
+415/933 Test #263: smtextarray2sat1.smt2 ..............................   Passed    0.04 sec
+        Start 656: rw205.btor_rwl_3
+416/933 Test #593: rw146.btor_rwl_0 ...................................   Passed    0.03 sec
+        Start 180: rw114.btor_rwl_1
+417/933 Test #945: smtvar.smt2_m ......................................   Passed    0.03 sec
+        Start 838: sqrt13.btor
+418/933 Test #527: regrpointerchasing1.btor ...........................   Passed    0.04 sec
+        Start 277: smtrepeat.smt2
+419/933 Test #283: smttrue.smt2 .......................................   Passed    0.04 sec
+        Start 946: smtxor.smt2_m
+420/933 Test #656: rw205.btor_rwl_3 ...................................   Passed    0.03 sec
+        Start 113: regrdomabst3.btor
+421/933 Test #173: rw5.btor ...........................................   Passed    0.04 sec
+        Start 758: rw72.btor_rwl_0
+422/933 Test #180: rw114.btor_rwl_1 ...................................   Passed    0.04 sec
+        Start 683: rw27.btor_rwl_0
+423/933 Test #277: smtrepeat.smt2 .....................................   Passed    0.04 sec
+        Start 825: smtarraycond3.smt2
+424/933 Test #838: sqrt13.btor ........................................   Passed    0.04 sec
+        Start  38: arraycond17.btor
+425/933 Test #946: smtxor.smt2_m ......................................   Passed    0.04 sec
+        Start 485: regrembeddedconstraint1.btor_rwl_0
+426/933 Test #113: regrdomabst3.btor ..................................   Passed    0.04 sec
+427/933 Test #758: rw72.btor_rwl_0 ....................................   Passed    0.04 sec
+        Start 498: regrembeddedconstraint14.btor_rwl_1
+        Start 339: addnegmul1.btor
+428/933 Test #683: rw27.btor_rwl_0 ....................................   Passed    0.04 sec
+        Start 118: regrembeddedconstraint10.btor_rwl_3
+429/933 Test #825: smtarraycond3.smt2 .................................   Passed    0.04 sec
+430/933 Test  #38: arraycond17.btor ...................................   Passed    0.04 sec
+        Start 829: smtextarrayaxiom1uf.smt2
+        Start 251: rww1.btor_rwl_3
+431/933 Test #339: addnegmul1.btor ....................................   Passed    0.03 sec
+        Start 346: andopt15.btor
+432/933 Test #485: regrembeddedconstraint1.btor_rwl_0 .................   Passed    0.04 sec
+433/933 Test #498: regrembeddedconstraint14.btor_rwl_1 ................   Passed    0.03 sec
+        Start 837: smtflet.smt2
+        Start  74: normaddneg1.btor
+434/933 Test #251: rww1.btor_rwl_3 ....................................   Passed    0.03 sec
+        Start 575: rw126.btor_rwl_0
+435/933 Test #118: regrembeddedconstraint10.btor_rwl_3 ................   Passed    0.04 sec
+        Start 350: andopt3.btor
+436/933 Test #829: smtextarrayaxiom1uf.smt2 ...........................   Passed    0.04 sec
+        Start 153: regrmodel1.btor
+437/933 Test #346: andopt15.btor ......................................   Passed    0.03 sec
+        Start 932: painc.smt2_i
+438/933 Test #837: smtflet.smt2 .......................................   Passed    0.03 sec
+        Start 430: hd18.btor_rwl_1
+439/933 Test  #74: normaddneg1.btor ...................................   Passed    0.04 sec
+        Start 450: inc.btor
+440/933 Test #350: andopt3.btor .......................................   Passed    0.03 sec
+        Start 191: rw135.btor_rwl_0
+441/933 Test #153: regrmodel1.btor ....................................   Passed    0.03 sec
+        Start 545: rw107.btor_rwl_0
+442/933 Test #575: rw126.btor_rwl_0 ...................................   Passed    0.04 sec
+        Start 329: 3vl2.btor_rwl_0
+443/933 Test #932: painc.smt2_i .......................................   Passed    0.04 sec
+        Start 466: read10.btor
+444/933 Test #430: hd18.btor_rwl_1 ....................................   Passed    0.04 sec
+        Start  70: lin3.btor
+445/933 Test #450: inc.btor ...........................................   Passed    0.03 sec
+        Start 591: rw145.btor_rwl_0
+446/933 Test #545: rw107.btor_rwl_0 ...................................   Passed    0.03 sec
+        Start 776: rw81.btor_rwl_0
+447/933 Test #191: rw135.btor_rwl_0 ...................................   Passed    0.04 sec
+        Start 472: read20.btor
+448/933 Test #329: 3vl2.btor_rwl_0 ....................................   Passed    0.04 sec
+        Start 814: rwpropindexplusconst1.btor
+449/933 Test  #70: lin3.btor ..........................................   Passed    0.03 sec
+        Start 615: rw162.btor_rwl_1
+450/933 Test #466: read10.btor ........................................   Passed    0.04 sec
+        Start 322: write18.btor
+451/933 Test #591: rw145.btor_rwl_0 ...................................   Passed    0.04 sec
+        Start 900: write14.btor
+452/933 Test #776: rw81.btor_rwl_0 ....................................   Passed    0.03 sec
+        Start 167: rw13.btor
+453/933 Test #472: read20.btor ........................................   Passed    0.03 sec
+        Start 429: hd18.btor_rwl_0
+454/933 Test #814: rwpropindexplusconst1.btor .........................   Passed    0.04 sec
+        Start 867: substitute29.btor
+455/933 Test #615: rw162.btor_rwl_1 ...................................   Passed    0.04 sec
+        Start 818: rwpropindexplusconst3.btor
+456/933 Test #900: write14.btor .......................................   Passed    0.03 sec
+        Start 324: write20.btor
+457/933 Test #322: write18.btor .......................................   Passed    0.04 sec
+        Start 621: rw172.btor_rwl_1
+458/933 Test #167: rw13.btor ..........................................   Passed    0.04 sec
+        Start 357: arraycond11.btor
+459/933 Test #867: substitute29.btor ..................................   Passed    0.03 sec
+        Start 827: smtbv255.smt2
+460/933 Test #429: hd18.btor_rwl_0 ....................................   Passed    0.04 sec
+        Start 560: rw116.btor_rwl_1
+461/933 Test #818: rwpropindexplusconst3.btor .........................   Passed    0.04 sec
+        Start 509: regrexpleak1.btor_rwl_0
+462/933 Test #324: write20.btor .......................................   Passed    0.04 sec
+        Start 607: rw155.btor_rwl_0
+463/933 Test #621: rw172.btor_rwl_1 ...................................   Passed    0.04 sec
+        Start 897: write1.btor
+464/933 Test #357: arraycond11.btor ...................................   Passed    0.04 sec
+        Start 365: arraycond7.btor
+465/933 Test #827: smtbv255.smt2 ......................................   Passed    0.03 sec
+        Start 179: rw114.btor_rwl_0
+466/933 Test #560: rw116.btor_rwl_1 ...................................   Passed    0.03 sec
+        Start 617: rw164.btor_rwl_1
+467/933 Test #509: regrexpleak1.btor_rwl_0 ............................   Passed    0.03 sec
+        Start 817: rwpropindexplusconst2.btor_rwl_0
+468/933 Test #607: rw155.btor_rwl_0 ...................................   Passed    0.03 sec
+        Start 684: rw27.btor_rwl_1
+469/933 Test #897: write1.btor ........................................   Passed    0.03 sec
+        Start 216: rw168.btor_rwl_1
+470/933 Test #365: arraycond7.btor ....................................   Passed    0.03 sec
+        Start 193: rw137.btor_rwl_0
+471/933 Test #179: rw114.btor_rwl_0 ...................................   Passed    0.03 sec
+        Start 667: rw215.smt2_rwl_3
+472/933 Test #617: rw164.btor_rwl_1 ...................................   Passed    0.04 sec
+        Start  61: invalidmodel1.smt2
+473/933 Test #817: rwpropindexplusconst2.btor_rwl_0 ...................   Passed    0.04 sec
+        Start 418: hd12.btor_rwl_1
+474/933 Test #216: rw168.btor_rwl_1 ...................................   Passed    0.03 sec
+        Start 610: rw156.btor_rwl_1
+475/933 Test #684: rw27.btor_rwl_1 ....................................   Passed    0.04 sec
+        Start 169: rw15.btor
+476/933 Test #193: rw137.btor_rwl_0 ...................................   Passed    0.04 sec
+        Start 548: rw108.btor_rwl_1
+477/933 Test #667: rw215.smt2_rwl_3 ...................................   Passed    0.04 sec
+        Start 738: rw62.btor_rwl_0
+478/933 Test  #61: invalidmodel1.smt2 .................................   Passed    0.04 sec
+        Start 480: read9.btor
+479/933 Test #418: hd12.btor_rwl_1 ....................................   Passed    0.04 sec
+480/933 Test #610: rw156.btor_rwl_1 ...................................   Passed    0.04 sec
+481/933 Test #169: rw15.btor ..........................................   Passed    0.03 sec
+        Start 292: substitute1.btor
+        Start 479: read8.btor
+        Start 666: rw214.smt2_rwl_3
+482/933 Test #548: rw108.btor_rwl_1 ...................................   Passed    0.04 sec
+483/933 Test #738: rw62.btor_rwl_0 ....................................   Passed    0.04 sec
+        Start 668: rw217.smt2_rwl_3
+        Start 152: regrmark1.btor_rwl_3
+484/933 Test #480: read9.btor .........................................   Passed    0.04 sec
+        Start 669: rw218.smt2_rwl_3
+485/933 Test #479: read8.btor .........................................   Passed    0.03 sec
+        Start 935: regmismatch.smt2
+486/933 Test #292: substitute1.btor ...................................   Passed    0.04 sec
+        Start 477: read6.btor
+487/933 Test #666: rw214.smt2_rwl_3 ...................................   Passed    0.04 sec
+        Start 657: rw206.btor_rwl_3
+488/933 Test #152: regrmark1.btor_rwl_3 ...............................   Passed    0.03 sec
+        Start 235: rwpropindexpluszero1.btor_rwl_0
+489/933 Test #668: rw217.smt2_rwl_3 ...................................   Passed    0.03 sec
+        Start 550: rw109.btor_rwl_1
+490/933 Test #477: read6.btor .........................................   Passed    0.03 sec
+        Start 249: rwpropindexpluszero8.btor_rwl_0
+491/933 Test #669: rw218.smt2_rwl_3 ...................................   Passed    0.04 sec
+        Start 289: sqrt9.btor
+492/933 Test #935: regmismatch.smt2 ...................................   Passed    0.04 sec
+        Start 572: rw124.btor_rwl_1
+493/933 Test #657: rw206.btor_rwl_3 ...................................   Passed    0.03 sec
+        Start 280: smtshl2.smt2
+494/933 Test #235: rwpropindexpluszero1.btor_rwl_0 ....................   Passed    0.04 sec
+495/933 Test #550: rw109.btor_rwl_1 ...................................   Passed    0.04 sec
+        Start 824: smtarraycond2.smt2
+        Start 841: sqrt31.btor
+496/933 Test #249: rwpropindexpluszero8.btor_rwl_0 ....................   Passed    0.04 sec
+        Start 583: rw130.btor_rwl_0
+497/933 Test #289: sqrt9.btor .........................................   Passed    0.04 sec
+498/933 Test #572: rw124.btor_rwl_1 ...................................   Passed    0.04 sec
+        Start 671: rw22.btor_rwl_0
+        Start 331: 3vl3.btor_rwl_0
+499/933 Test #280: smtshl2.smt2 .......................................   Passed    0.04 sec
+        Start 284: smtzeroextend.smt2
+500/933 Test #841: sqrt31.btor ........................................   Passed    0.04 sec
+        Start 875: substitute37.btor
+501/933 Test #824: smtarraycond2.smt2 .................................   Passed    0.04 sec
+        Start  45: ext14.btor
+502/933 Test #583: rw130.btor_rwl_0 ...................................   Passed    0.04 sec
+        Start 574: rw125.btor_rwl_3
+503/933 Test #671: rw22.btor_rwl_0 ....................................   Passed    0.04 sec
+504/933 Test #331: 3vl3.btor_rwl_0 ....................................   Passed    0.04 sec
+        Start 553: rw111.btor_rwl_0
+        Start 785: rw85.btor_rwl_1
+505/933 Test #284: smtzeroextend.smt2 .................................   Passed    0.04 sec
+        Start 903: write2.btor
+506/933 Test #875: substitute37.btor ..................................   Passed    0.04 sec
+        Start 535: rw102.btor_rwl_0
+507/933 Test  #45: ext14.btor .........................................   Passed    0.04 sec
+        Start 655: rw204.btor_rwl_3
+508/933 Test #785: rw85.btor_rwl_1 ....................................   Passed    0.03 sec
+        Start 521: regrmark2.btor_rwl_3
+509/933 Test #903: write2.btor ........................................   Passed    0.03 sec
+        Start 787: rw86.btor_rwl_1
+510/933 Test #553: rw111.btor_rwl_0 ...................................   Passed    0.04 sec
+        Start 777: rw81.btor_rwl_1
+511/933 Test #574: rw125.btor_rwl_3 ...................................   Passed    0.04 sec
+        Start 234: rwpropindexpluszero1.btor
+512/933 Test #535: rw102.btor_rwl_0 ...................................   Passed    0.03 sec
+513/933 Test #655: rw204.btor_rwl_3 ...................................   Passed    0.03 sec
+        Start 713: rw42.btor_rwl_0
+        Start 270: smtextarray3sat4.smt2
+514/933 Test #521: regrmark2.btor_rwl_3 ...............................   Passed    0.04 sec
+515/933 Test #787: rw86.btor_rwl_1 ....................................   Passed    0.03 sec
+        Start 857: substitute2.btor
+        Start 510: regrexpleak1.btor_rwl_1
+516/933 Test #777: rw81.btor_rwl_1 ....................................   Passed    0.03 sec
+        Start 843: sqrt5.btor
+517/933 Test #234: rwpropindexpluszero1.btor ..........................   Passed    0.03 sec
+        Start 929: normalize_add_incomplete.btor_db
+518/933 Test #713: rw42.btor_rwl_0 ....................................   Passed    0.03 sec
+        Start 926: getvalue3.smt2
+519/933 Test #270: smtextarray3sat4.smt2 ..............................   Passed    0.03 sec
+        Start 511: regrexpleak1.btor_rwl_2
+520/933 Test #857: substitute2.btor ...................................   Passed    0.03 sec
+        Start 516: regrexpleak2.btor_rwl_3
+521/933 Test #843: sqrt5.btor .........................................   Passed    0.03 sec
+        Start 112: regrdomabst2.btor
+522/933 Test #510: regrexpleak1.btor_rwl_1 ............................   Passed    0.04 sec
+        Start 499: regrembeddedconstraint14.btor_rwl_2
+523/933 Test #929: normalize_add_incomplete.btor_db ...................   Passed    0.04 sec
+        Start 649: rw20.btor_rwl_0
+524/933 Test #926: getvalue3.smt2 .....................................   Passed    0.03 sec
+        Start 784: rw85.btor_rwl_0
+525/933 Test #511: regrexpleak1.btor_rwl_2 ............................   Passed    0.04 sec
+        Start 203: rw142.btor_rwl_0
+526/933 Test #112: regrdomabst2.btor ..................................   Passed    0.03 sec
+        Start 293: substitute3.btor
+527/933 Test #516: regrexpleak2.btor_rwl_3 ............................   Passed    0.04 sec
+        Start 810: rw98.btor_rwl_0
+528/933 Test #499: regrembeddedconstraint14.btor_rwl_2 ................   Passed    0.04 sec
+        Start 241: rwpropindexpluszero4.btor_rwl_0
+529/933 Test #649: rw20.btor_rwl_0 ....................................   Passed    0.04 sec
+        Start 573: rw125.btor_rwl_0
+530/933 Test #784: rw85.btor_rwl_0 ....................................   Passed    0.04 sec
+        Start 474: read22.btor
+531/933 Test #203: rw142.btor_rwl_0 ...................................   Passed    0.03 sec
+        Start  49: ext4.btor
+532/933 Test #293: substitute3.btor ...................................   Passed    0.03 sec
+        Start 680: rw25.btor_rwl_1
+533/933 Test #241: rwpropindexpluszero4.btor_rwl_0 ....................   Passed    0.04 sec
+        Start 600: rw150.btor_rwl_3
+534/933 Test #810: rw98.btor_rwl_0 ....................................   Passed    0.04 sec
+        Start 204: rw142.btor_rwl_3
+535/933 Test #573: rw125.btor_rwl_0 ...................................   Passed    0.04 sec
+        Start 457: mulassoc6.smt2
+536/933 Test #474: read22.btor ........................................   Passed    0.04 sec
+        Start 768: rw77.btor_rwl_0
+537/933 Test  #49: ext4.btor ..........................................   Passed    0.04 sec
+        Start 940: regr6srem3.btor_m_d
+538/933 Test #680: rw25.btor_rwl_1 ....................................   Passed    0.04 sec
+        Start 782: rw84.btor_rwl_0
+539/933 Test #204: rw142.btor_rwl_3 ...................................   Passed    0.04 sec
+        Start  87: redand3twice.btor
+540/933 Test #600: rw150.btor_rwl_3 ...................................   Passed    0.04 sec
+541/933 Test #457: mulassoc6.smt2 .....................................   Passed    0.03 sec
+        Start 622: rw173.btor_rwl_1
+        Start 310: ultsubst7.btor_rwl_0
+542/933 Test #768: rw77.btor_rwl_0 ....................................   Passed    0.03 sec
+543/933 Test #940: regr6srem3.btor_m_d ................................   Passed    0.03 sec
+        Start 904: write21.btor
+        Start 387: ext11.btor
+544/933 Test #782: rw84.btor_rwl_0 ....................................   Passed    0.04 sec
+        Start 596: rw147.btor_rwl_3
+545/933 Test  #87: redand3twice.btor ..................................   Passed    0.04 sec
+546/933 Test #622: rw173.btor_rwl_1 ...................................   Passed    0.04 sec
+        Start 767: rw76.btor_rwl_3
+        Start 908: write3.btor
+547/933 Test #310: ultsubst7.btor_rwl_0 ...............................   Passed    0.04 sec
+        Start 309: ultsubst6.btor_rwl_2
+548/933 Test #387: ext11.btor .........................................   Passed    0.04 sec
+        Start 375: dec_rwl0.btor_rwl_0
+549/933 Test #904: write21.btor .......................................   Passed    0.04 sec
+        Start 659: rw208.btor_rwl_3
+550/933 Test #596: rw147.btor_rwl_3 ...................................   Passed    0.04 sec
+        Start 155: regrmodel4.btor
+551/933 Test #767: rw76.btor_rwl_3 ....................................   Passed    0.04 sec
+        Start 789: rw87.btor_rwl_1
+552/933 Test #309: ultsubst6.btor_rwl_2 ...............................   Passed    0.03 sec
+        Start 175: rw7.btor
+553/933 Test #908: write3.btor ........................................   Passed    0.04 sec
+        Start 342: andopt11.btor
+554/933 Test #375: dec_rwl0.btor_rwl_0 ................................   Passed    0.04 sec
+        Start 149: regrmark1.btor_rwl_0
+555/933 Test #659: rw208.btor_rwl_3 ...................................   Passed    0.04 sec
+        Start 358: arraycond12.btor
+556/933 Test #155: regrmodel4.btor ....................................   Passed    0.04 sec
+        Start 760: rw73.btor_rwl_0
+557/933 Test #342: andopt11.btor ......................................   Passed    0.03 sec
+        Start 670: rw219.smt2_rwl_3
+558/933 Test #175: rw7.btor ...........................................   Passed    0.03 sec
+        Start 778: rw82.btor_rwl_0
+559/933 Test #789: rw87.btor_rwl_1 ....................................   Passed    0.04 sec
+        Start 756: rw71.btor_rwl_0
+560/933 Test #149: regrmark1.btor_rwl_0 ...............................   Passed    0.03 sec
+        Start 592: rw145.btor_rwl_3
+561/933 Test #358: arraycond12.btor ...................................   Passed    0.03 sec
+        Start 240: rwpropindexpluszero4.btor
+562/933 Test #778: rw82.btor_rwl_0 ....................................   Passed    0.03 sec
+        Start 910: write6.btor
+563/933 Test #760: rw73.btor_rwl_0 ....................................   Passed    0.04 sec
+564/933 Test #670: rw219.smt2_rwl_3 ...................................   Passed    0.03 sec
+        Start 473: read21.btor
+        Start 616: rw163.btor_rwl_1
+565/933 Test #756: rw71.btor_rwl_0 ....................................   Passed    0.04 sec
+        Start  42: constarray.smt2
+566/933 Test #240: rwpropindexpluszero4.btor ..........................   Passed    0.04 sec
+        Start 124: regrembeddedconstraint3.btor_rwl_1
+567/933 Test #592: rw145.btor_rwl_3 ...................................   Passed    0.04 sec
+        Start 580: rw128.btor_rwl_3
+568/933 Test #910: write6.btor ........................................   Passed    0.04 sec
+        Start 364: arraycond6.btor
+569/933 Test #473: read21.btor ........................................   Passed    0.04 sec
+570/933 Test #616: rw163.btor_rwl_1 ...................................   Passed    0.04 sec
+        Start  47: ext20.btor
+        Start 347: andopt16.btor
+571/933 Test  #42: constarray.smt2 ....................................   Passed    0.04 sec
+        Start 239: rwpropindexpluszero3.btor_rwl_0
+572/933 Test #124: regrembeddedconstraint3.btor_rwl_1 .................   Passed    0.04 sec
+        Start 259: smtashr3.smt2
+573/933 Test #580: rw128.btor_rwl_3 ...................................   Passed    0.04 sec
+        Start 938: regr5srem3.btor_m_d
+574/933 Test #364: arraycond6.btor ....................................   Passed    0.04 sec
+        Start 819: rwpropindexplusconst3.btor_rwl_0
+575/933 Test  #47: ext20.btor .........................................   Passed    0.04 sec
+        Start 676: rw23.btor_rwl_1
+576/933 Test #347: andopt16.btor ......................................   Passed    0.04 sec
+        Start 759: rw72.btor_rwl_3
+577/933 Test #239: rwpropindexpluszero3.btor_rwl_0 ....................   Passed    0.04 sec
+        Start 282: smtsignextend.smt2
+578/933 Test #259: smtashr3.smt2 ......................................   Passed    0.03 sec
+        Start  35: arraycond10.btor
+579/933 Test #938: regr5srem3.btor_m_d ................................   Passed    0.04 sec
+        Start 279: smtshl1.smt2
+580/933 Test #759: rw72.btor_rwl_3 ....................................   Passed    0.03 sec
+        Start 628: rw181.btor_rwl_3
+581/933 Test #819: rwpropindexplusconst3.btor_rwl_0 ...................   Passed    0.03 sec
+        Start 821: rwpropindexplusconst4.btor_rwl_0
+582/933 Test #676: rw23.btor_rwl_1 ....................................   Passed    0.03 sec
+        Start 809: rw97.btor_rwl_1
+583/933 Test #282: smtsignextend.smt2 .................................   Passed    0.04 sec
+        Start 314: ultsubst9.btor_rwl_0
+584/933 Test  #35: arraycond10.btor ...................................   Passed    0.04 sec
+        Start 766: rw76.btor_rwl_0
+585/933 Test #279: smtshl1.smt2 .......................................   Passed    0.03 sec
+        Start 739: rw62.btor_rwl_1
+586/933 Test #628: rw181.btor_rwl_3 ...................................   Passed    0.03 sec
+587/933 Test #821: rwpropindexplusconst4.btor_rwl_0 ...................   Passed    0.03 sec
+        Start 612: rw159.btor_rwl_1
+        Start 461: prim8bugreduced.btor
+588/933 Test #809: rw97.btor_rwl_1 ....................................   Passed    0.04 sec
+        Start 315: ultsubst9.btor_rwl_2
+589/933 Test #314: ultsubst9.btor_rwl_0 ...............................   Passed    0.03 sec
+        Start 816: rwpropindexplusconst2.btor
+590/933 Test #766: rw76.btor_rwl_0 ....................................   Passed    0.04 sec
+591/933 Test #739: rw62.btor_rwl_1 ....................................   Passed    0.03 sec
+        Start  41: const1.btor
+        Start 211: rw157.btor
+592/933 Test #461: prim8bugreduced.btor ...............................   Passed    0.03 sec
+        Start 323: write19.btor
+593/933 Test #612: rw159.btor_rwl_1 ...................................   Passed    0.04 sec
+        Start 936: regnegadd1.btor_db
+594/933 Test #315: ultsubst9.btor_rwl_2 ...............................   Passed    0.03 sec
+        Start 122: regrembeddedconstraint11.btor_rwl_3
+595/933 Test #816: rwpropindexplusconst2.btor .........................   Passed    0.03 sec
+        Start 687: rw29.btor_rwl_0
+596/933 Test  #41: const1.btor ........................................   Passed    0.03 sec
+        Start 540: rw104.btor_rwl_1
+597/933 Test #211: rw157.btor .........................................   Passed    0.04 sec
+        Start 879: substitute7.btor
+598/933 Test #936: regnegadd1.btor_db .................................   Passed    0.03 sec
+        Start 206: rw143.btor_rwl_3
+599/933 Test #323: write19.btor .......................................   Passed    0.03 sec
+600/933 Test #122: regrembeddedconstraint11.btor_rwl_3 ................   Passed    0.03 sec
+        Start 594: rw146.btor_rwl_3
+        Start 217: rw169.btor_rwl_1
+601/933 Test #687: rw29.btor_rwl_0 ....................................   Passed    0.04 sec
+        Start  43: ext1.btor
+602/933 Test #540: rw104.btor_rwl_1 ...................................   Passed    0.04 sec
+603/933 Test #879: substitute7.btor ...................................   Passed    0.03 sec
+        Start 253: slicesubst1.btor_rwl_0
+        Start  71: lin4.btor
+604/933 Test #594: rw146.btor_rwl_3 ...................................   Passed    0.03 sec
+        Start 653: rw202.btor_rwl_3
+605/933 Test #217: rw169.btor_rwl_1 ...................................   Passed    0.03 sec
+        Start 881: substitute9.btor
+606/933 Test #206: rw143.btor_rwl_3 ...................................   Passed    0.04 sec
+        Start 354: andopt7.btor
+607/933 Test  #43: ext1.btor ..........................................   Passed    0.04 sec
+        Start 396: ext23.btor
+608/933 Test #253: slicesubst1.btor_rwl_0 .............................   Passed    0.04 sec
+        Start 931: normalize_mul_incomplete.btor_db
+609/933 Test  #71: lin4.btor ..........................................   Passed    0.04 sec
+        Start 779: rw82.btor_rwl_1
+610/933 Test #653: rw202.btor_rwl_3 ...................................   Passed    0.03 sec
+        Start 126: regrembeddedconstraint3.btor_rwl_3
+611/933 Test #354: andopt7.btor .......................................   Passed    0.03 sec
+        Start 185: rw132.btor_rwl_0
+612/933 Test #881: substitute9.btor ...................................   Passed    0.04 sec
+        Start 214: rw166.btor_rwl_1
+613/933 Test #396: ext23.btor .........................................   Passed    0.04 sec
+        Start 160: rol_same_bw.btor
+614/933 Test #931: normalize_mul_incomplete.btor_db ...................   Passed    0.04 sec
+        Start 374: dec_rwl3.btor
+615/933 Test #779: rw82.btor_rwl_1 ....................................   Passed    0.04 sec
+        Start 202: rw141.btor_rwl_3
+616/933 Test #185: rw132.btor_rwl_0 ...................................   Passed    0.03 sec
+        Start 352: andopt5.btor
+617/933 Test #126: regrembeddedconstraint3.btor_rwl_3 .................   Passed    0.04 sec
+        Start 316: upprop1.btor
+618/933 Test #214: rw166.btor_rwl_1 ...................................   Passed    0.03 sec
+        Start  88: redor3.btor
+619/933 Test #374: dec_rwl3.btor ......................................   Passed    0.04 sec
+        Start 395: ext22.btor
+620/933 Test #160: rol_same_bw.btor ...................................   Passed    0.04 sec
+        Start 242: rwpropindexpluszero5.btor
+621/933 Test #202: rw141.btor_rwl_3 ...................................   Passed    0.04 sec
+622/933 Test #352: andopt5.btor .......................................   Passed    0.03 sec
+        Start 172: rw4.btor
+        Start 584: rw130.btor_rwl_1
+623/933 Test #316: upprop1.btor .......................................   Passed    0.04 sec
+        Start  77: random1.btor2
+624/933 Test  #88: redor3.btor ........................................   Passed    0.04 sec
+        Start 128: regrembeddedconstraint5.btor_rwl_1
+625/933 Test #395: ext22.btor .........................................   Passed    0.04 sec
+        Start 165: rw11.btor
+626/933 Test #172: rw4.btor ...........................................   Passed    0.04 sec
+627/933 Test #584: rw130.btor_rwl_1 ...................................   Passed    0.03 sec
+628/933 Test #128: regrembeddedconstraint5.btor_rwl_1 .................   Passed    0.03 sec
+        Start 361: arraycond18.btor
+        Start 701: rw36.btor_rwl_0
+        Start 178: rw113.btor_rwl_1
+629/933 Test #242: rwpropindexpluszero5.btor ..........................   Passed    0.04 sec
+        Start 382: distri7.btor
+630/933 Test  #77: random1.btor2 ......................................   Passed    0.04 sec
+        Start 335: 3vl5.btor_rwl_0
+631/933 Test #165: rw11.btor ..........................................   Passed    0.03 sec
+        Start 870: substitute32.btor
+632/933 Test #178: rw113.btor_rwl_1 ...................................   Passed    0.03 sec
+        Start 400: ext27.btor
+633/933 Test #361: arraycond18.btor ...................................   Passed    0.03 sec
+634/933 Test #701: rw36.btor_rwl_0 ....................................   Passed    0.03 sec
+        Start 317: var1.btor
+        Start 256: smt2pushpop0.smt2_i
+635/933 Test #382: distri7.btor .......................................   Passed    0.03 sec
+        Start 611: rw158.btor_rwl_1
+636/933 Test #335: 3vl5.btor_rwl_0 ....................................   Passed    0.03 sec
+        Start 196: rw138.btor_rwl_3
+637/933 Test #870: substitute32.btor ..................................   Passed    0.03 sec
+        Start 590: rw144.btor_rwl_3
+638/933 Test #317: var1.btor ..........................................   Passed    0.04 sec
+639/933 Test #611: rw158.btor_rwl_1 ...................................   Passed    0.03 sec
+        Start 682: rw26.btor_rwl_1
+        Start 385: exactlyone.btor
+640/933 Test #256: smt2pushpop0.smt2_i ................................   Passed    0.04 sec
+        Start 340: andopt1.btor
+641/933 Test #400: ext27.btor .........................................   Passed    0.04 sec
+        Start 453: lambda2.btor
+642/933 Test #196: rw138.btor_rwl_3 ...................................   Passed    0.04 sec
+        Start 119: regrembeddedconstraint11.btor_rwl_0
+643/933 Test #590: rw144.btor_rwl_3 ...................................   Passed    0.05 sec
+        Start 957: nondestr_subst19.smt2_i_nondestrsubst_SE_cadical
+644/933 Test #682: rw26.btor_rwl_1 ....................................   Passed    0.05 sec
+645/933 Test #340: andopt1.btor .......................................   Passed    0.05 sec
+        Start 714: rw42.btor_rwl_1
+        Start 412: hd1.btor_rwl_1
+646/933 Test #385: exactlyone.btor ....................................   Passed    0.05 sec
+647/933 Test #453: lambda2.btor .......................................   Passed    0.05 sec
+648/933 Test #119: regrembeddedconstraint11.btor_rwl_0 ................   Passed    0.04 sec
+        Start 419: hd13.btor_rwl_0
+        Start 166: rw12.btor
+        Start 552: rw110.btor_rwl_1
+649/933 Test #957: nondestr_subst19.smt2_i_nondestrsubst_SE_cadical ...   Passed    0.03 sec
+        Start 174: rw6.btor
+650/933 Test #412: hd1.btor_rwl_1 .....................................   Passed    0.03 sec
+        Start 410: gtewithsub.btor
+651/933 Test #166: rw12.btor ..........................................   Passed    0.03 sec
+        Start 151: regrmark1.btor_rwl_2
+652/933 Test #714: rw42.btor_rwl_1 ....................................   Passed    0.03 sec
+        Start 201: rw141.btor_rwl_0
+653/933 Test #552: rw110.btor_rwl_1 ...................................   Passed    0.03 sec
+        Start 377: distri2.btor
+654/933 Test #419: hd13.btor_rwl_0 ....................................   Passed    0.04 sec
+        Start 874: substitute36.btor
+655/933 Test #410: gtewithsub.btor ....................................   Passed    0.03 sec
+        Start 161: ror_same_bw.btor
+656/933 Test #201: rw141.btor_rwl_0 ...................................   Passed    0.03 sec
+        Start 859: substitute21.btor
+657/933 Test #174: rw6.btor ...........................................   Passed    0.04 sec
+        Start 700: rw35.btor_rwl_1
+658/933 Test #151: regrmark1.btor_rwl_2 ...............................   Passed    0.04 sec
+        Start 383: distri8.btor
+659/933 Test #377: distri2.btor .......................................   Passed    0.04 sec
+        Start 120: regrembeddedconstraint11.btor_rwl_1
+660/933 Test #874: substitute36.btor ..................................   Passed    0.03 sec
+        Start 154: regrmodel3.btor
+661/933 Test #161: ror_same_bw.btor ...................................   Passed    0.03 sec
+        Start  52: extarraywrite3sat.smt2
+662/933 Test #859: substitute21.btor ..................................   Passed    0.04 sec
+        Start 771: rw78.btor_rwl_3
+663/933 Test #700: rw35.btor_rwl_1 ....................................   Passed    0.04 sec
+        Start 693: rw32.btor_rwl_0
+664/933 Test #383: distri8.btor .......................................   Passed    0.04 sec
+        Start 899: write13.btor
+665/933 Test #120: regrembeddedconstraint11.btor_rwl_1 ................   Passed    0.04 sec
+        Start 571: rw124.btor_rwl_0
+666/933 Test #154: regrmodel3.btor ....................................   Passed    0.04 sec
+        Start 555: rw112.btor_rwl_0
+667/933 Test  #52: extarraywrite3sat.smt2 .............................   Passed    0.03 sec
+        Start  48: ext3.btor
+668/933 Test #693: rw32.btor_rwl_0 ....................................   Passed    0.03 sec
+        Start  53: factor18446744073709551617const.btor
+669/933 Test #771: rw78.btor_rwl_3 ....................................   Passed    0.04 sec
+        Start 734: rw57.btor_rwl_3
+670/933 Test #899: write13.btor .......................................   Passed    0.04 sec
+        Start 475: read4.btor
+671/933 Test #571: rw124.btor_rwl_0 ...................................   Passed    0.04 sec
+        Start 442: hd6.btor_rwl_0
+672/933 Test #555: rw112.btor_rwl_0 ...................................   Passed    0.03 sec
+        Start 579: rw128.btor_rwl_0
+673/933 Test  #48: ext3.btor ..........................................   Passed    0.04 sec
+        Start 741: rw63.btor_rwl_1
+674/933 Test #475: read4.btor .........................................   Passed    0.03 sec
+        Start 597: rw149.btor_rwl_0
+675/933 Test  #53: factor18446744073709551617const.btor ...............   Passed    0.04 sec
+        Start 487: regrembeddedconstraint1.btor_rwl_2
+676/933 Test #734: rw57.btor_rwl_3 ....................................   Passed    0.04 sec
+        Start 123: regrembeddedconstraint3.btor_rwl_0
+677/933 Test #442: hd6.btor_rwl_0 .....................................   Passed    0.04 sec
+        Start 871: substitute33.btor
+678/933 Test #579: rw128.btor_rwl_0 ...................................   Passed    0.04 sec
+        Start 359: arraycond13.btor
+679/933 Test #741: rw63.btor_rwl_1 ....................................   Passed    0.04 sec
+        Start 699: rw35.btor_rwl_0
+680/933 Test #487: regrembeddedconstraint1.btor_rwl_2 .................   Passed    0.04 sec
+        Start 710: rw40.btor_rwl_1
+681/933 Test #123: regrembeddedconstraint3.btor_rwl_0 .................   Passed    0.04 sec
+        Start 492: regrembeddedconstraint12.btor_rwl_3
+682/933 Test #597: rw149.btor_rwl_0 ...................................   Passed    0.05 sec
+        Start 754: rw70.btor_rwl_0
+683/933 Test #871: substitute33.btor ..................................   Passed    0.04 sec
+        Start 408: extarraywrite3.smt2
+684/933 Test #359: arraycond13.btor ...................................   Passed    0.04 sec
+        Start 746: rw66.btor_rwl_0
+685/933 Test #699: rw35.btor_rwl_0 ....................................   Passed    0.04 sec
+        Start 711: rw41.btor_rwl_0
+686/933 Test #754: rw70.btor_rwl_0 ....................................   Passed    0.03 sec
+        Start 247: rwpropindexpluszero7.btor_rwl_0
+687/933 Test #710: rw40.btor_rwl_1 ....................................   Passed    0.04 sec
+        Start 549: rw109.btor_rwl_0
+688/933 Test #492: regrembeddedconstraint12.btor_rwl_3 ................   Passed    0.04 sec
+        Start 791: rw88.btor_rwl_1
+689/933 Test #408: extarraywrite3.smt2 ................................   Passed    0.04 sec
+        Start 441: hd5.btor_rwl_1
+690/933 Test #746: rw66.btor_rwl_0 ....................................   Passed    0.03 sec
+        Start 662: rw21.btor_rwl_1
+691/933 Test #711: rw41.btor_rwl_0 ....................................   Passed    0.04 sec
+        Start 388: ext13.btor
+692/933 Test #247: rwpropindexpluszero7.btor_rwl_0 ....................   Passed    0.03 sec
+        Start 171: rw3.btor
+693/933 Test #791: rw88.btor_rwl_1 ....................................   Passed    0.03 sec
+        Start 652: rw201.btor_rwl_3
+694/933 Test #549: rw109.btor_rwl_0 ...................................   Passed    0.03 sec
+        Start 356: andopt9.btor
+695/933 Test #441: hd5.btor_rwl_1 .....................................   Passed    0.03 sec
+        Start 528: regsmod1.smt2
+696/933 Test #662: rw21.btor_rwl_1 ....................................   Passed    0.03 sec
+        Start  37: arraycond16.btor
+697/933 Test #388: ext13.btor .........................................   Passed    0.03 sec
+        Start 246: rwpropindexpluszero7.btor
+698/933 Test #652: rw201.btor_rwl_3 ...................................   Passed    0.03 sec
+        Start 793: rw89.btor_rwl_1
+699/933 Test #356: andopt9.btor .......................................   Passed    0.03 sec
+        Start 399: ext26.btor
+700/933 Test #171: rw3.btor ...........................................   Passed    0.03 sec
+        Start 355: andopt8.btor
+701/933 Test  #37: arraycond16.btor ...................................   Passed    0.03 sec
+        Start  84: read15.btor
+702/933 Test #528: regsmod1.smt2 ......................................   Passed    0.03 sec
+        Start 609: rw156.btor_rwl_0
+703/933 Test #793: rw89.btor_rwl_1 ....................................   Passed    0.03 sec
+704/933 Test #399: ext26.btor .........................................   Passed    0.03 sec
+        Start 158: regrrwbinexpconcatzeroconst.btor
+        Start 348: andopt17.btor
+705/933 Test #246: rwpropindexpluszero7.btor ..........................   Passed    0.04 sec
+706/933 Test #355: andopt8.btor .......................................   Passed    0.03 sec
+        Start 288: sqrt49.btor
+        Start 360: arraycond14.btor
+707/933 Test  #84: read15.btor ........................................   Passed    0.03 sec
+        Start 125: regrembeddedconstraint3.btor_rwl_2
+708/933 Test #609: rw156.btor_rwl_0 ...................................   Passed    0.03 sec
+        Start 675: rw23.btor_rwl_0
+709/933 Test #158: regrrwbinexpconcatzeroconst.btor ...................   Passed    0.03 sec
+        Start 407: extarraywrite2.btor
+710/933 Test #348: andopt17.btor ......................................   Passed    0.03 sec
+        Start 898: write10.btor
+711/933 Test #360: arraycond14.btor ...................................   Passed    0.03 sec
+        Start 729: rw55.btor_rwl_0
+712/933 Test #288: sqrt49.btor ........................................   Passed    0.04 sec
+        Start  56: factor2209.btor
+713/933 Test #675: rw23.btor_rwl_0 ....................................   Passed    0.04 sec
+        Start 163: rw1.btor
+714/933 Test #125: regrembeddedconstraint3.btor_rwl_2 .................   Passed    0.04 sec
+        Start 923: echo.smt2
+715/933 Test #898: write10.btor .......................................   Passed    0.03 sec
+        Start 959: nondestr_subst20.smt2_i_nondestrsubst_SE_cadical
+716/933 Test #407: extarraywrite2.btor ................................   Passed    0.04 sec
+        Start 650: rw20.btor_rwl_1
+717/933 Test #729: rw55.btor_rwl_0 ....................................   Passed    0.04 sec
+        Start 918: concatslice2.btor_rwl_1_db
+718/933 Test  #56: factor2209.btor ....................................   Passed    0.04 sec
+        Start 444: hd7.btor_rwl_0
+719/933 Test #163: rw1.btor ...........................................   Passed    0.03 sec
+        Start 464: random5.btor_rwl_1
+720/933 Test #923: echo.smt2 ..........................................   Passed    0.04 sec
+        Start 336: 3vl5.btor_rwl_2
+721/933 Test #959: nondestr_subst20.smt2_i_nondestrsubst_SE_cadical ...   Passed    0.03 sec
+        Start 625: rw176.btor_rwl_1
+722/933 Test #918: concatslice2.btor_rwl_1_db .........................   Passed    0.03 sec
+        Start 674: rw221.smt2_rwl_3
+723/933 Test #650: rw20.btor_rwl_1 ....................................   Passed    0.04 sec
+        Start 319: write11.btor
+724/933 Test #444: hd7.btor_rwl_0 .....................................   Passed    0.03 sec
+        Start 586: rw131.btor_rwl_1
+725/933 Test #464: random5.btor_rwl_1 .................................   Passed    0.04 sec
+        Start 538: rw103.btor_rwl_1
+726/933 Test #336: 3vl5.btor_rwl_2 ....................................   Passed    0.03 sec
+        Start 238: rwpropindexpluszero3.btor
+727/933 Test #625: rw176.btor_rwl_1 ...................................   Passed    0.04 sec
+        Start 542: rw105.btor_rwl_1
+728/933 Test #674: rw221.smt2_rwl_3 ...................................   Passed    0.03 sec
+        Start 823: smtarraycond1.smt2
+729/933 Test #319: write11.btor .......................................   Passed    0.03 sec
+        Start 735: rw60.btor
+730/933 Test #586: rw131.btor_rwl_1 ...................................   Passed    0.03 sec
+        Start 736: rw61.btor_rwl_0
+731/933 Test #238: rwpropindexpluszero3.btor ..........................   Passed    0.03 sec
+        Start 210: rw153.btor_rwl_3
+732/933 Test #538: rw103.btor_rwl_1 ...................................   Passed    0.04 sec
+        Start 250: rwr1.btor_rwl_3_br_all
+733/933 Test #542: rw105.btor_rwl_1 ...................................   Passed    0.03 sec
+        Start 697: rw34.btor_rwl_0
+734/933 Test #735: rw60.btor ..........................................   Passed    0.03 sec
+        Start 690: rw30.btor_rwl_1
+735/933 Test #823: smtarraycond1.smt2 .................................   Passed    0.03 sec
+        Start 243: rwpropindexpluszero5.btor_rwl_0
+736/933 Test #736: rw61.btor_rwl_0 ....................................   Passed    0.03 sec
+        Start 530: regsubslapd149921red.btor
+737/933 Test #210: rw153.btor_rwl_3 ...................................   Passed    0.03 sec
+        Start 182: rw121.btor_rwl_1
+738/933 Test #250: rwr1.btor_rwl_3_br_all .............................   Passed    0.03 sec
+        Start 537: rw103.btor_rwl_0
+739/933 Test #697: rw34.btor_rwl_0 ....................................   Passed    0.03 sec
+        Start 749: rw67.btor_rwl_1
+740/933 Test #530: regsubslapd149921red.btor ..........................   Passed    0.03 sec
+        Start 631: rw184.btor_rwl_3
+741/933 Test #243: rwpropindexpluszero5.btor_rwl_0 ....................   Passed    0.03 sec
+        Start 740: rw63.btor_rwl_0
+742/933 Test #690: rw30.btor_rwl_1 ....................................   Passed    0.04 sec
+        Start 349: andopt2.btor
+743/933 Test #182: rw121.btor_rwl_1 ...................................   Passed    0.03 sec
+        Start 332: 3vl3.btor_rwl_2
+744/933 Test #537: rw103.btor_rwl_0 ...................................   Passed    0.03 sec
+        Start 312: ultsubst8.btor_rwl_0
+745/933 Test #749: rw67.btor_rwl_1 ....................................   Passed    0.03 sec
+        Start  83: read14.btor
+746/933 Test #740: rw63.btor_rwl_0 ....................................   Passed    0.03 sec
+        Start 236: rwpropindexpluszero2.btor
+747/933 Test #631: rw184.btor_rwl_3 ...................................   Passed    0.03 sec
+        Start 244: rwpropindexpluszero6.btor
+748/933 Test #349: andopt2.btor .......................................   Passed    0.03 sec
+        Start 737: rw61.btor_rwl_1
+749/933 Test #332: 3vl3.btor_rwl_2 ....................................   Passed    0.03 sec
+        Start 481: regrdistinct.smt2
+750/933 Test #312: ultsubst8.btor_rwl_0 ...............................   Passed    0.04 sec
+        Start 724: rw52.btor_rwl_1
+751/933 Test #244: rwpropindexpluszero6.btor ..........................   Passed    0.03 sec
+        Start 939: regr6smod3.btor_m_d
+752/933 Test  #83: read14.btor ........................................   Passed    0.03 sec
+        Start 624: rw175.btor_rwl_1
+753/933 Test #236: rwpropindexpluszero2.btor ..........................   Passed    0.04 sec
+        Start 393: ext2.btor
+754/933 Test #737: rw61.btor_rwl_1 ....................................   Passed    0.03 sec
+        Start 960: nondestr_subst3.smt2_i_nondestrsubst_SE_cadical
+755/933 Test #481: regrdistinct.smt2 ..................................   Passed    0.03 sec
+        Start 721: rw50.btor
+756/933 Test #939: regr6smod3.btor_m_d ................................   Passed    0.03 sec
+        Start 828: smtextarrayaxiom1.smt2
+757/933 Test #624: rw175.btor_rwl_1 ...................................   Passed    0.03 sec
+        Start 920: dumpbtor3.btor_db
+758/933 Test #724: rw52.btor_rwl_1 ....................................   Passed    0.04 sec
+        Start 717: rw46.btor
+759/933 Test #960: nondestr_subst3.smt2_i_nondestrsubst_SE_cadical ....   Passed    0.03 sec
+        Start 742: rw64.btor_rwl_0
+760/933 Test #393: ext2.btor ..........................................   Passed    0.03 sec
+        Start 833: smtextarrayaxiom3uf.smt2
+761/933 Test #721: rw50.btor ..........................................   Passed    0.03 sec
+        Start 927: getvalue4.smt2
+762/933 Test #828: smtextarrayaxiom1.smt2 .............................   Passed    0.03 sec
+        Start 937: regr5smod3.btor_m_d
+763/933 Test #920: dumpbtor3.btor_db ..................................   Passed    0.03 sec
+        Start 168: rw14.btor
+764/933 Test #742: rw64.btor_rwl_0 ....................................   Passed    0.03 sec
+        Start 720: rw49.btor
+765/933 Test #717: rw46.btor ..........................................   Passed    0.04 sec
+        Start 129: regrembeddedconstraint5.btor_rwl_2
+766/933 Test #833: smtextarrayaxiom3uf.smt2 ...........................   Passed    0.04 sec
+        Start 664: rw211.btor_rwl_3
+767/933 Test #927: getvalue4.smt2 .....................................   Passed    0.04 sec
+        Start 380: distri5.btor
+768/933 Test #168: rw14.btor ..........................................   Passed    0.04 sec
+        Start 869: substitute31.btor
+769/933 Test #937: regr5smod3.btor_m_d ................................   Passed    0.04 sec
+770/933 Test #720: rw49.btor ..........................................   Passed    0.04 sec
+        Start 248: rwpropindexpluszero8.btor
+        Start 757: rw71.btor_rwl_3
+771/933 Test #129: regrembeddedconstraint5.btor_rwl_2 .................   Passed    0.04 sec
+        Start 403: ext5.btor
+772/933 Test #664: rw211.btor_rwl_3 ...................................   Passed    0.04 sec
+        Start 761: rw73.btor_rwl_3
+773/933 Test #380: distri5.btor .......................................   Passed    0.04 sec
+        Start 715: rw43.btor_rwl_0
+774/933 Test #869: substitute31.btor ..................................   Passed    0.04 sec
+775/933 Test #248: rwpropindexpluszero8.btor ..........................   Passed    0.04 sec
+        Start 686: rw28.btor_rwl_1
+        Start 877: substitute39.btor
+776/933 Test #757: rw71.btor_rwl_3 ....................................   Passed    0.04 sec
+        Start 476: read5.btor
+777/933 Test #761: rw73.btor_rwl_3 ....................................   Passed    0.04 sec
+        Start 544: rw106.btor_rwl_1
+778/933 Test #403: ext5.btor ..........................................   Passed    0.04 sec
+        Start 554: rw111.btor_rwl_1
+779/933 Test #715: rw43.btor_rwl_0 ....................................   Passed    0.04 sec
+        Start 632: rw185.btor_rwl_3
+780/933 Test #877: substitute39.btor ..................................   Passed    0.03 sec
+781/933 Test #476: read5.btor .........................................   Passed    0.03 sec
+        Start 111: regrdomabst1.btor
+        Start 488: regrembeddedconstraint1.btor_rwl_3
+782/933 Test #686: rw28.btor_rwl_1 ....................................   Passed    0.04 sec
+        Start 372: const2.btor
+783/933 Test #554: rw111.btor_rwl_1 ...................................   Passed    0.03 sec
+        Start 608: rw155.btor_rwl_1
+784/933 Test #544: rw106.btor_rwl_1 ...................................   Passed    0.04 sec
+        Start  73: normaddneg0.btor
+785/933 Test #632: rw185.btor_rwl_3 ...................................   Passed    0.04 sec
+        Start  50: ext6.btor
+786/933 Test #111: regrdomabst1.btor ..................................   Passed    0.04 sec
+        Start 330: 3vl2.btor_rwl_2
+787/933 Test #488: regrembeddedconstraint1.btor_rwl_3 .................   Passed    0.04 sec
+        Start 237: rwpropindexpluszero2.btor_rwl_0
+788/933 Test #372: const2.btor ........................................   Passed    0.04 sec
+        Start 443: hd6.btor_rwl_1
+789/933 Test #608: rw155.btor_rwl_1 ...................................   Passed    0.04 sec
+        Start 762: rw74.btor_rwl_0
+790/933 Test  #73: normaddneg0.btor ...................................   Passed    0.04 sec
+        Start 529: regsmtparselet.smt2
+791/933 Test #330: 3vl2.btor_rwl_2 ....................................   Passed    0.04 sec
+        Start 363: arraycond5.btor
+792/933 Test  #50: ext6.btor ..........................................   Passed    0.04 sec
+        Start 651: rw200.btor_rwl_3
+793/933 Test #443: hd6.btor_rwl_1 .....................................   Passed    0.04 sec
+        Start 531: rw100.btor_rwl_0
+794/933 Test #237: rwpropindexpluszero2.btor_rwl_0 ....................   Passed    0.04 sec
+        Start 159: regrw8simp.btor
+795/933 Test #762: rw74.btor_rwl_0 ....................................   Passed    0.04 sec
+        Start 394: ext21.btor
+796/933 Test #529: regsmtparselet.smt2 ................................   Passed    0.05 sec
+        Start  76: random1.btor
+797/933 Test #651: rw200.btor_rwl_3 ...................................   Passed    0.04 sec
+        Start 536: rw102.btor_rwl_1
+798/933 Test #363: arraycond5.btor ....................................   Passed    0.04 sec
+799/933 Test #159: regrw8simp.btor ....................................   Passed    0.03 sec
+        Start 941: smtandvar.smt2_m
+        Start  78: random2.btor
+800/933 Test #531: rw100.btor_rwl_0 ...................................   Passed    0.04 sec
+        Start 753: rw69.btor_rwl_3
+801/933 Test #394: ext21.btor .........................................   Passed    0.03 sec
+        Start 405: ext9.btor
+802/933 Test  #76: random1.btor .......................................   Passed    0.03 sec
+        Start 328: 3vl1.btor_rwl_2
+803/933 Test #536: rw102.btor_rwl_1 ...................................   Passed    0.03 sec
+        Start 840: sqrt29.btor
+804/933 Test  #78: random2.btor .......................................   Passed    0.03 sec
+        Start 660: rw209.btor_rwl_3
+805/933 Test #941: smtandvar.smt2_m ...................................   Passed    0.03 sec
+        Start 722: rw51.btor
+806/933 Test #753: rw69.btor_rwl_3 ....................................   Passed    0.04 sec
+        Start 157: regprim11simp.btor
+807/933 Test #405: ext9.btor ..........................................   Passed    0.04 sec
+808/933 Test #328: 3vl1.btor_rwl_2 ....................................   Passed    0.03 sec
+        Start 164: rw10.btor
+        Start 539: rw104.btor_rwl_0
+809/933 Test #840: sqrt29.btor ........................................   Passed    0.03 sec
+        Start 325: write5.btor
+810/933 Test #660: rw209.btor_rwl_3 ...................................   Passed    0.03 sec
+        Start 672: rw22.btor_rwl_1
+811/933 Test #722: rw51.btor ..........................................   Passed    0.04 sec
+        Start 813: rw99.btor_rwl_1
+812/933 Test #157: regprim11simp.btor .................................   Passed    0.03 sec
+        Start 712: rw41.btor_rwl_1
+813/933 Test #164: rw10.btor ..........................................   Passed    0.03 sec
+        Start 811: rw98.btor_rwl_1
+814/933 Test #539: rw104.btor_rwl_0 ...................................   Passed    0.03 sec
+        Start 934: regaddnorm2.btor_db
+815/933 Test #672: rw22.btor_rwl_1 ....................................   Passed    0.03 sec
+        Start 770: rw78.btor_rwl_0
+816/933 Test #325: write5.btor ........................................   Passed    0.04 sec
+        Start 658: rw207.btor_rwl_3
+817/933 Test #712: rw41.btor_rwl_1 ....................................   Passed    0.03 sec
+        Start 156: regpicoprepsqrt4.btor
+818/933 Test #813: rw99.btor_rwl_1 ....................................   Passed    0.04 sec
+        Start 812: rw99.btor_rwl_0
+819/933 Test #811: rw98.btor_rwl_1 ....................................   Passed    0.04 sec
+        Start 732: rw56.btor_rwl_3
+820/933 Test #934: regaddnorm2.btor_db ................................   Passed    0.04 sec
+        Start 369: arraycondconstaig.btor_rwl_0
+821/933 Test #770: rw78.btor_rwl_0 ....................................   Passed    0.03 sec
+        Start 921: dumpsmt1.btor_rwl_0_ds
+822/933 Test #658: rw207.btor_rwl_3 ...................................   Passed    0.04 sec
+823/933 Test #156: regpicoprepsqrt4.btor ..............................   Passed    0.03 sec
+        Start 291: substcyclic1.btor
+        Start 933: regaddnorm1.btor_db
+824/933 Test #812: rw99.btor_rwl_0 ....................................   Passed    0.03 sec
+        Start 769: rw77.btor_rwl_3
+825/933 Test #732: rw56.btor_rwl_3 ....................................   Passed    0.04 sec
+        Start 648: rw199.btor_rwl_3
+826/933 Test #369: arraycondconstaig.btor_rwl_0 .......................   Passed    0.04 sec
+        Start 411: hd1.btor_rwl_0
+827/933 Test #921: dumpsmt1.btor_rwl_0_ds .............................   Passed    0.03 sec
+        Start 745: rw65.btor_rwl_1
+828/933 Test #291: substcyclic1.btor ..................................   Passed    0.03 sec
+        Start 755: rw70.btor_rwl_3
+829/933 Test #933: regaddnorm1.btor_db ................................   Passed    0.03 sec
+        Start 705: rw38.btor_rwl_0
+830/933 Test #769: rw77.btor_rwl_3 ....................................   Passed    0.03 sec
+        Start 390: ext16.btor
+831/933 Test #648: rw199.btor_rwl_3 ...................................   Passed    0.03 sec
+        Start 181: rw121.btor_rwl_0
+832/933 Test #411: hd1.btor_rwl_0 .....................................   Passed    0.04 sec
+        Start 765: rw75.btor_rwl_3
+833/933 Test #745: rw65.btor_rwl_1 ....................................   Passed    0.04 sec
+        Start 719: rw48.btor
+834/933 Test #755: rw70.btor_rwl_3 ....................................   Passed    0.03 sec
+        Start 820: rwpropindexplusconst4.btor
+835/933 Test #705: rw38.btor_rwl_0 ....................................   Passed    0.03 sec
+        Start 257: smtashr1.smt2
+836/933 Test #390: ext16.btor .........................................   Passed    0.03 sec
+        Start  39: arraycond2.btor
+837/933 Test #181: rw121.btor_rwl_0 ...................................   Passed    0.04 sec
+        Start 379: distri4.btor
+838/933 Test #765: rw75.btor_rwl_3 ....................................   Passed    0.04 sec
+        Start 702: rw36.btor_rwl_1
+839/933 Test #257: smtashr1.smt2 ......................................   Passed    0.03 sec
+        Start 689: rw30.btor_rwl_0
+840/933 Test #719: rw48.btor ..........................................   Passed    0.04 sec
+841/933 Test #820: rwpropindexplusconst4.btor .........................   Passed    0.04 sec
+        Start 707: rw39.btor_rwl_0
+        Start 694: rw32.btor_rwl_1
+842/933 Test  #39: arraycond2.btor ....................................   Passed    0.04 sec
+        Start 930: normalize_and_incomplete.btor_db
+843/933 Test #379: distri4.btor .......................................   Passed    0.04 sec
+        Start 401: ext28.btor
+844/933 Test #702: rw36.btor_rwl_1 ....................................   Passed    0.04 sec
+        Start 708: rw39.btor_rwl_1
+845/933 Test #694: rw32.btor_rwl_1 ....................................   Passed    0.03 sec
+        Start 723: rw52.btor_rwl_0
+846/933 Test #689: rw30.btor_rwl_0 ....................................   Passed    0.04 sec
+847/933 Test #707: rw39.btor_rwl_0 ....................................   Passed    0.04 sec
+        Start 588: rw136.btor_rwl_3
+        Start 873: substitute35.btor
+848/933 Test #930: normalize_and_incomplete.btor_db ...................   Passed    0.04 sec
+        Start 533: rw101.btor_rwl_0
+849/933 Test #401: ext28.btor .........................................   Passed    0.04 sec
+        Start 688: rw29.btor_rwl_1
+850/933 Test #708: rw39.btor_rwl_1 ....................................   Passed    0.04 sec
+        Start 378: distri3.btor
+851/933 Test #873: substitute35.btor ..................................   Passed    0.03 sec
+        Start 764: rw75.btor_rwl_0
+852/933 Test #588: rw136.btor_rwl_3 ...................................   Passed    0.03 sec
+        Start 428: hd17.btor_rwl_1
+853/933 Test #723: rw52.btor_rwl_0 ....................................   Passed    0.04 sec
+        Start 706: rw38.btor_rwl_1
+854/933 Test #533: rw101.btor_rwl_0 ...................................   Passed    0.03 sec
+        Start 747: rw66.btor_rwl_1
+855/933 Test #688: rw29.btor_rwl_1 ....................................   Passed    0.03 sec
+        Start  36: arraycond15.btor
+856/933 Test #378: distri3.btor .......................................   Passed    0.03 sec
+        Start 961: nondestr_subst4.smt2_i_nondestrsubst_SE_cadical
+857/933 Test #764: rw75.btor_rwl_0 ....................................   Passed    0.03 sec
+        Start 692: rw31.btor_rwl_1
+858/933 Test #428: hd17.btor_rwl_1 ....................................   Passed    0.04 sec
+859/933 Test #706: rw38.btor_rwl_1 ....................................   Passed    0.04 sec
+        Start 470: read19.btor
+        Start 451: inc.btor_rwl_0
+860/933 Test #747: rw66.btor_rwl_1 ....................................   Passed    0.04 sec
+        Start 557: rw115.btor_rwl_0
+861/933 Test  #36: arraycond15.btor ...................................   Passed    0.04 sec
+        Start 558: rw115.btor_rwl_1
+862/933 Test #961: nondestr_subst4.smt2_i_nondestrsubst_SE_cadical ....   Passed    0.04 sec
+        Start 627: rw180.btor_rwl_3
+863/933 Test #692: rw31.btor_rwl_1 ....................................   Passed    0.04 sec
+        Start 730: rw55.btor_rwl_3
+864/933 Test #451: inc.btor_rwl_0 .....................................   Passed    0.04 sec
+        Start 389: ext15.btor
+865/933 Test #470: read19.btor ........................................   Passed    0.04 sec
+        Start 386: ext10.btor
+866/933 Test #557: rw115.btor_rwl_0 ...................................   Passed    0.04 sec
+        Start 576: rw126.btor_rwl_3
+867/933 Test #558: rw115.btor_rwl_1 ...................................   Passed    0.04 sec
+        Start  82: read13.btor
+868/933 Test #627: rw180.btor_rwl_3 ...................................   Passed    0.04 sec
+        Start 751: rw68.btor_rwl_1
+869/933 Test #730: rw55.btor_rwl_3 ....................................   Passed    0.04 sec
+        Start 311: ultsubst7.btor_rwl_2
+870/933 Test #389: ext15.btor .........................................   Passed    0.04 sec
+        Start 366: arraycond8.btor
+871/933 Test #386: ext10.btor .........................................   Passed    0.04 sec
+        Start 254: slicesubst1.btor_rwl_2
+872/933 Test #576: rw126.btor_rwl_3 ...................................   Passed    0.04 sec
+        Start 290: srl_same_bw.btor
+873/933 Test #751: rw68.btor_rwl_1 ....................................   Passed    0.04 sec
+        Start 367: arraycond9.btor
+874/933 Test  #82: read13.btor ........................................   Passed    0.04 sec
+        Start 556: rw112.btor_rwl_1
+875/933 Test #311: ultsubst7.btor_rwl_2 ...............................   Passed    0.04 sec
+        Start 427: hd17.btor_rwl_0
+876/933 Test #254: slicesubst1.btor_rwl_2 .............................   Passed    0.03 sec
+        Start  72: nestedfun1.smt2_rwl_2
+877/933 Test #366: arraycond8.btor ....................................   Passed    0.04 sec
+        Start 598: rw149.btor_rwl_3
+878/933 Test #556: rw112.btor_rwl_1 ...................................   Passed    0.03 sec
+        Start 456: mulassoc5.smt2
+879/933 Test #290: srl_same_bw.btor ...................................   Passed    0.04 sec
+        Start 750: rw68.btor_rwl_0
+880/933 Test #367: arraycond9.btor ....................................   Passed    0.04 sec
+        Start 709: rw40.btor_rwl_0
+881/933 Test #427: hd17.btor_rwl_0 ....................................   Passed    0.04 sec
+        Start 924: getvalue1.smt2
+882/933 Test #598: rw149.btor_rwl_3 ...................................   Passed    0.04 sec
+        Start 397: ext24.btor
+883/933 Test  #72: nestedfun1.smt2_rwl_2 ..............................   Passed    0.04 sec
+        Start 445: hd7.btor_rwl_1
+884/933 Test #456: mulassoc5.smt2 .....................................   Passed    0.04 sec
+        Start 362: arraycond3.btor
+885/933 Test #750: rw68.btor_rwl_0 ....................................   Passed    0.04 sec
+        Start 763: rw74.btor_rwl_3
+886/933 Test #709: rw40.btor_rwl_0 ....................................   Passed    0.04 sec
+        Start 966: nondestr_subst9.smt2_i_nondestrsubst_SE_cadical
+887/933 Test #924: getvalue1.smt2 .....................................   Passed    0.04 sec
+        Start 585: rw131.btor_rwl_0
+888/933 Test #445: hd7.btor_rwl_1 .....................................   Passed    0.04 sec
+        Start 698: rw34.btor_rwl_1
+889/933 Test #397: ext24.btor .........................................   Passed    0.05 sec
+        Start 534: rw101.btor_rwl_1
+890/933 Test #763: rw74.btor_rwl_3 ....................................   Passed    0.04 sec
+        Start 351: andopt4.btor
+891/933 Test #362: arraycond3.btor ....................................   Passed    0.04 sec
+        Start 696: rw33.btor_rwl_1
+892/933 Test #966: nondestr_subst9.smt2_i_nondestrsubst_SE_cadical ....   Passed    0.04 sec
+        Start 704: rw37.btor_rwl_1
+893/933 Test #585: rw131.btor_rwl_0 ...................................   Passed    0.04 sec
+        Start 716: rw43.btor_rwl_1
+894/933 Test #698: rw34.btor_rwl_1 ....................................   Passed    0.03 sec
+        Start 318: var2.btor
+895/933 Test #534: rw101.btor_rwl_1 ...................................   Passed    0.04 sec
+        Start 381: distri6.btor
+896/933 Test #696: rw33.btor_rwl_1 ....................................   Passed    0.03 sec
+        Start 532: rw100.btor_rwl_1
+897/933 Test #351: andopt4.btor .......................................   Passed    0.04 sec
+        Start 630: rw183.btor_rwl_3
+898/933 Test #704: rw37.btor_rwl_1 ....................................   Passed    0.04 sec
+        Start 313: ultsubst8.btor_rwl_2
+899/933 Test #318: var2.btor ..........................................   Passed    0.04 sec
+        Start 663: rw210.btor_rwl_3
+900/933 Test #716: rw43.btor_rwl_1 ....................................   Passed    0.04 sec
+        Start 744: rw65.btor_rwl_0
+901/933 Test #381: distri6.btor .......................................   Passed    0.04 sec
+        Start 130: regrembeddedconstraint5.btor_rwl_3
+902/933 Test #532: rw100.btor_rwl_1 ...................................   Passed    0.04 sec
+        Start 404: ext7.btor
+903/933 Test #630: rw183.btor_rwl_3 ...................................   Passed    0.04 sec
+        Start 517: regrnormquant.smt2
+904/933 Test #663: rw210.btor_rwl_3 ...................................   Passed    0.03 sec
+        Start 398: ext25.btor
+905/933 Test #313: ultsubst8.btor_rwl_2 ...............................   Passed    0.04 sec
+        Start 678: rw24.btor_rwl_1
+906/933 Test #744: rw65.btor_rwl_0 ....................................   Passed    0.04 sec
+        Start 512: regrexpleak1.btor_rwl_3
+907/933 Test #130: regrembeddedconstraint5.btor_rwl_3 .................   Passed    0.04 sec
+        Start 726: rw53.btor_rwl_3
+908/933 Test #404: ext7.btor ..........................................   Passed    0.04 sec
+        Start  51: ext8.btor
+909/933 Test #517: regrnormquant.smt2 .................................   Passed    0.04 sec
+        Start 465: read1.btor
+910/933 Test #678: rw24.btor_rwl_1 ....................................   Passed    0.03 sec
+        Start 391: ext18.btor
+911/933 Test #512: regrexpleak1.btor_rwl_3 ............................   Passed    0.04 sec
+        Start 376: distri1.btor
+912/933 Test #398: ext25.btor .........................................   Passed    0.04 sec
+        Start 455: mulassoc4.smt2
+913/933 Test #726: rw53.btor_rwl_3 ....................................   Passed    0.04 sec
+        Start 665: rw213.smt2_rwl_3
+914/933 Test  #51: ext8.btor ..........................................   Passed    0.04 sec
+        Start 626: rw177.btor_rwl_1
+915/933 Test #465: read1.btor .........................................   Passed    0.04 sec
+        Start 691: rw31.btor_rwl_0
+916/933 Test #391: ext18.btor .........................................   Passed    0.04 sec
+        Start 728: rw54.btor_rwl_3
+917/933 Test #376: distri1.btor .......................................   Passed    0.04 sec
+        Start 718: rw47.btor
+918/933 Test #455: mulassoc4.smt2 .....................................   Passed    0.04 sec
+        Start 925: getvalue2.smt2
+919/933 Test #665: rw213.smt2_rwl_3 ...................................   Passed    0.04 sec
+        Start  81: read12.btor
+920/933 Test #626: rw177.btor_rwl_1 ...................................   Passed    0.04 sec
+        Start 406: extarraywrite1.btor
+921/933 Test #691: rw31.btor_rwl_0 ....................................   Passed    0.04 sec
+        Start 695: rw33.btor_rwl_0
+922/933 Test #718: rw47.btor ..........................................   Passed    0.03 sec
+        Start 368: arraycondconst.btor_rwl_0
+923/933 Test #728: rw54.btor_rwl_3 ....................................   Passed    0.04 sec
+        Start 629: rw182.btor_rwl_3
+924/933 Test #925: getvalue2.smt2 .....................................   Passed    0.04 sec
+        Start 919: dumpbtor1.btor_rwl_0_db
+925/933 Test  #81: read12.btor ........................................   Passed    0.04 sec
+        Start 743: rw64.btor_rwl_1
+926/933 Test #406: extarraywrite1.btor ................................   Passed    0.04 sec
+927/933 Test #695: rw33.btor_rwl_0 ....................................   Passed    0.04 sec
+928/933 Test #368: arraycondconst.btor_rwl_0 ..........................   Passed    0.04 sec
+929/933 Test #629: rw182.btor_rwl_3 ...................................   Passed    0.04 sec
+930/933 Test #919: dumpbtor1.btor_rwl_0_db ............................   Passed    0.04 sec
+931/933 Test #743: rw64.btor_rwl_1 ....................................   Passed    0.04 sec
+932/933 Test #947: nondestr_subst1.smt2_i_nondestrsubst_SE_cadical ....   Passed   13.39 sec
+933/933 Test #462: problem_130.smt2 ...................................   Passed   18.44 sec
+
+100% tests passed out of 933
+
+Label Time Summary:
+testcases    =  75.69 sec*proc (933 tests)
+
+Total Test time (real) =  18.49 sec

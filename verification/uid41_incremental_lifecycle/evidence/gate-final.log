@@ -1,0 +1,28 @@
+run.sh: using /home/life666/feedback/uid41/build/bin/boolector (python: /tmp/uid41-work/z3venv/bin/python)
+== array_levels.smt2
+   note: z3 semantic check: 6 block(s)
+   note: runs=5 seed=7 rc=10 statuses=['sat', 'sat', 'sat', 'sat', 'sat', 'sat'] blocks=6 raw_unique=1
+   PASS
+== illegal_pop_at_root.smt2
+   note: z3 semantic check: 2 block(s)
+   note: runs=5 seed=7 rc=10 statuses=['sat', 'sat'] blocks=2 raw_unique=1
+   PASS
+== level_error_recovery.smt2
+   note: z3 semantic check: 4 block(s)
+   note: runs=5 seed=7 rc=10 statuses=['sat', 'sat', 'sat', 'sat'] blocks=4 raw_unique=1
+   PASS
+== lifecycle_main.smt2
+   note: z3 semantic check: 6 block(s)
+   note: runs=5 seed=7 rc=10 statuses=['sat', 'sat', 'sat', 'sat', 'sat', 'sat'] blocks=6 raw_unique=1
+   PASS
+== noninc_compat.smt2
+   note: z3 semantic check: 1 block(s)
+   note: runs=5 seed=7 rc=10 statuses=['sat'] blocks=1 raw_unique=1
+   note: non-incremental output byte-identical to pristine baseline
+   PASS
+== unclosed_levels.smt2
+   note: z3 semantic check: 3 block(s)
+   note: runs=5 seed=7 rc=10 statuses=['sat', 'sat', 'sat'] blocks=3 raw_unique=1
+   PASS
+
+RESULT: PASS (all UID41 lifecycle gates satisfied)

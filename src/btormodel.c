@@ -375,6 +375,20 @@ recursively_compute_function_model (Btor *btor,
     else
     {
       assert (btor_node_is_uf (cur_fun));
+      /* A declared function/array input without any observed assignment (e.g.
+       * it is unconstrained, or its context was reset between checks) must
+       * still have a model entry. Otherwise model printing silently drops
+       * the symbol, forcing consumers to invent a default. Register an empty
+       * model so the printer emits the zero default for every index. */
+      if (!btor_hashint_map_contains (fun_model, fun->id))
+      {
+        BtorPtrHashTable *empty_model;
+        empty_model = btor_hashptr_table_new (btor->mm,
+                                             (BtorHashPtr) btor_bv_hash_tuple,
+                                             (BtorCmpPtr) btor_bv_compare_tuple);
+        btor_node_copy (btor, fun);
+        btor_hashint_map_add (fun_model, fun->id)->as_ptr = empty_model;
+      }
       cur_fun = 0;
     }
   }

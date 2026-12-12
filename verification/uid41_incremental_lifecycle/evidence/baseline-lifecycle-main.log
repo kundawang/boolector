@@ -1,0 +1,45 @@
+# pristine baseline (43dae91c) on lifecycle_main.smt2 — stdout+stderr
+# cmd: /tmp/uid41-base/build/bin/boolector --seed=7 lifecycle_main.smt2
+rc=10
+--- stdout (first 60 lines)
+sat
+(
+  (define-fun a () (_ BitVec 8) #b00000001)
+  (define-fun BTOR_1@b () (_ BitVec 8) #b00010000)
+)
+sat
+(
+  (define-fun a () (_ BitVec 8) #b00000001)
+  (define-fun BTOR_1@b () (_ BitVec 8) #b00010000)
+  (define-fun BTOR_2@c () (_ BitVec 8) #b00100000)
+)
+sat
+(
+  (define-fun a () (_ BitVec 8) #b00000001)
+  (define-fun BTOR_1@b () (_ BitVec 8) #b00010000)
+  (define-fun BTOR_2@c () (_ BitVec 8) #b00100000)
+  (define-fun BTOR_3@d () (_ BitVec 8) #b00110000)
+)
+sat
+(
+  (define-fun a () (_ BitVec 8) #b00000001)
+  (define-fun BTOR_1@b () (_ BitVec 8) #b00010000)
+  (define-fun BTOR_2@c () (_ BitVec 8) #b00100000)
+  (define-fun BTOR_3@d () (_ BitVec 8) #b00110000)
+)
+sat
+(
+  (define-fun a () (_ BitVec 8) #b00000001)
+  (define-fun BTOR_1@b () (_ BitVec 8) #b00010000)
+  (define-fun BTOR_2@c () (_ BitVec 8) #b00100000)
+  (define-fun BTOR_3@d () (_ BitVec 8) #b00110000)
+)
+sat
+(
+  (define-fun a () (_ BitVec 8) #b00000001)
+  (define-fun BTOR_1@b () (_ BitVec 8) #b11111111)
+  (define-fun BTOR_2@c () (_ BitVec 8) #b11111111)
+  (define-fun BTOR_3@d () (_ BitVec 8) #b11111111)
+  (define-fun BTOR_6@e () (_ BitVec 8) #b01000000)
+)
+--- stderr

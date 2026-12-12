@@ -142,6 +142,46 @@ btor_print_node_model (Btor *btor,
   }
 }
 
+static void
+print_bv_model_smt2_named (Btor *btor,
+                           BtorNode *node,
+                           uint32_t base,
+                           FILE *file,
+                           const char *name_override)
+{
+  int32_t id;
+  const char *symbol;
+  const BtorBitVector *ass;
+  BtorPtrHashBucket *b;
+
+  ass    = btor_model_get_bv (btor, node);
+  symbol = name_override ? name_override : btor_node_get_symbol (btor, node);
+
+  if (symbol)
+    fprintf (file, "%2c(define-fun %s () ", ' ', symbol);
+  else
+  {
+    id = btor_node_get_btor_id (node);
+    fprintf (file,
+             "%2c(define-fun v%d () ",
+             ' ',
+             id ? id : btor_node_get_id (node));
+  }
+
+  b = btor_hashptr_table_get (btor->inputs, node);
+  if (b && b->data.flag)
+  {
+    fprintf (file, "Bool %s", btor_bv_is_true (ass) ? "true" : "false");
+  }
+  else
+  {
+    btor_dumpsmt_dump_sort_node (node, file);
+    fprintf (file, " ");
+    btor_dumpsmt_dump_const_value (btor, ass, base, file);
+  }
+  fprintf (file, ")\n");
+}
+
 void
 btor_print_bv_model (
     Btor *btor, BtorNode *node, const char *format, uint32_t base, FILE *file)
@@ -154,7 +194,6 @@ btor_print_bv_model (
   int32_t id;
   char *symbol;
   const BtorBitVector *ass;
-  BtorPtrHashBucket *b;
 
   ass    = btor_model_get_bv (btor, node);
   symbol = btor_node_get_symbol (btor, node);
@@ -168,36 +207,14 @@ btor_print_bv_model (
   }
   else
   {
-    if (symbol)
-      fprintf (file, "%2c(define-fun %s () ", ' ', symbol);
-    else
-    {
-      id = btor_node_get_btor_id (node);
-      fprintf (file,
-               "%2c(define-fun v%d () ",
-               ' ',
-               id ? id : btor_node_get_id (node));
-    }
-
-    b = btor_hashptr_table_get (btor->inputs, node);
-    if (b && b->data.flag)
-    {
-      fprintf (file, "Bool %s", btor_bv_is_true (ass) ? "true" : "false");
-    }
-    else
-    {
-      btor_dumpsmt_dump_sort_node (node, file);
-      fprintf (file, " ");
-      btor_dumpsmt_dump_const_value (btor, ass, base, file);
-    }
-    fprintf (file, ")\n");
+    print_bv_model_smt2_named (btor, node, base, file, NULL);
   }
 }
 
 /*------------------------------------------------------------------------*/
 
 static void
-print_param_smt2 (char *symbol,
+print_param_smt2 (const char *symbol,
                   uint32_t param_index,
                   BtorSort *sort,
                   FILE *file)
@@ -212,14 +229,19 @@ print_param_smt2 (char *symbol,
 }
 
 static void
-print_fun_model_smt2 (Btor *btor, BtorNode *node, uint32_t base, FILE *file)
+print_fun_model_smt2_named (Btor *btor,
+                            BtorNode *node,
+                            uint32_t base,
+                            FILE *file,
+                            const char *name_override)
 {
   assert (btor);
   assert (node);
   assert (btor_node_is_regular (node));
   assert (file);
 
-  char *s, *symbol;
+  const char *s;
+  char *fallback = 0;
   uint32_t i, x, nparens = 0;
   int32_t id;
   BtorPtrHashTable *fun_model;
@@ -233,16 +255,20 @@ print_fun_model_smt2 (Btor *btor, BtorNode *node, uint32_t base, FILE *file)
       btor, btor_simplify_exp (btor, node));
   if (!fun_model && !btor_node_is_const_array (node)) return;
 
-  if ((symbol = btor_node_get_symbol (btor, node)))
-    s = symbol;
+  if (name_override)
+    s = name_override;
   else
+    s = btor_node_get_symbol (btor, node);
+
+  if (!s)
   {
-    BTOR_NEWN (btor->mm, s, 40);
+    BTOR_NEWN (btor->mm, fallback, 40);
     id = btor_node_get_btor_id (node);
-    sprintf (s,
+    sprintf (fallback,
              "%s%d",
              btor_node_is_uf_array (node) ? "a" : "uf",
              id ? id : node->id);
+    s = fallback;
   }
 
   fprintf (file, "%2c(define-fun %s (", ' ', s);
@@ -330,7 +356,13 @@ print_fun_model_smt2 (Btor *btor, BtorNode *node, uint32_t base, FILE *file)
   for (i = 0; i < nparens; i++) fprintf (file, ")");
   fprintf (file, ")\n");
 
-  if (!symbol) BTOR_DELETEN (btor->mm, s, 40);
+  if (fallback) BTOR_DELETEN (btor->mm, fallback, 40);
+}
+
+static void
+print_fun_model_smt2 (Btor *btor, BtorNode *node, uint32_t base, FILE *file)
+{
+  print_fun_model_smt2_named (btor, node, base, file, NULL);
 }
 
 static void
@@ -424,6 +456,35 @@ btor_print_model_aufbv (Btor *btor, const char *format, FILE *file)
   }
 
   if (!strcmp (format, "smt2")) fprintf (file, ")\n");
+}
+
+void
+btor_print_model_smt2_for_symbols (Btor *btor,
+                                   BtorNode *const *nodes,
+                                   const char *const *names,
+                                   uint32_t num_nodes,
+                                   FILE *file)
+{
+  uint32_t i, base;
+
+  assert (btor);
+  assert (file);
+  assert (num_nodes == 0 || (nodes && names));
+
+  base = btor_opt_get (btor, BTOR_OPT_OUTPUT_NUMBER_FORMAT);
+
+  fprintf (file, "(\n");
+  for (i = 0; i < num_nodes; i++)
+  {
+    BtorNode *node      = nodes[i];
+    BtorNode *simplified = btor_simplify_exp (btor, node);
+    assert (btor_node_is_regular (node));
+    if (btor_node_is_fun (simplified))
+      print_fun_model_smt2_named (btor, node, base, file, names[i]);
+    else
+      print_bv_model_smt2_named (btor, node, base, file, names[i]);
+  }
+  fprintf (file, ")\n");
 }
 
 void

@@ -1,0 +1,2 @@
+fuzz cases=100 binary=/home/life666/feedback/uid41/build/bin/boolector
+ALL FUZZ CASES PASSED

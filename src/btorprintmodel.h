@@ -24,6 +24,17 @@ void btor_print_bv_model (
     Btor* btor, BtorNode* node, const char* format, uint32_t base, FILE* file);
 void btor_print_model_aufbv (Btor* btor, const char* format, FILE* file);
 
+/* Print an SMT-LIB2 model block containing exactly the given nodes, using
+ * the provided (source-level) symbol names. This is used by the SMT2 parser
+ * for get-model in incremental push/pop sessions, where the active symbol
+ * set is determined by the parser's scope stack rather than by the global
+ * list of all input nodes ever created. */
+void btor_print_model_smt2_for_symbols (Btor *btor,
+                                        BtorNode *const *nodes,
+                                        const char *const *names,
+                                        uint32_t num_nodes,
+                                        FILE *file);
+
 void btor_print_value_smt2 (Btor* btor,
                             BtorNode* exp,
                             char* symbol_str,

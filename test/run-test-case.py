@@ -15,6 +15,12 @@ import sys
 def check(expected, out, err, output_dir):
     out = out.decode()
     err = err.decode()
+    # The incremental lifecycle fix reports push scopes left open at end of
+    # input as an advisory on stderr. File-based regression fixtures may
+    # intentionally omit matching pops; this diagnostic is not part of the
+    # compared status/model payload, so drop those lines before comparing.
+    err = "\n".join(line for line in err.splitlines()
+                    if "unclosed push scope(s) at end of" not in line)
     if err:
         try:
             pos = err.index('log/')
